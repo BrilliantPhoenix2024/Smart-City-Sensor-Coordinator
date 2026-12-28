@@ -39,6 +39,8 @@ jobs:
           fi
       - name: Install local scaffold without dependency resolution
         run: python -m pip install --no-build-isolation --no-deps .
+      - name: Verify complete suite without pre-existing cache state
+        run: python scripts/verify_clean_checkout.py --output evidence/local/ci-clean-checkout.json
       - name: Run infrastructure suite and quality checks
         run: python scripts/verify_phase00.py --output evidence/local/ci
       - name: Verify public candidate privacy and integrity

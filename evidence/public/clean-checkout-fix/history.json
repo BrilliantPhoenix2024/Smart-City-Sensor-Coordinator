@@ -1,0 +1,45 @@
+{
+  "recorded_utc": "2026-12-28T14:30:54.693501+00:00",
+  "initial_commit": "d21d3a9c1b2f5e46489b4640e8d299e20994a55d",
+  "original_parent": "ba5c296396b0acf82217fe6dfc6d599972d87469",
+  "failed_run_url": "https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52313917270",
+  "run_id": 52313917270,
+  "event": "push",
+  "conclusion": "failure",
+  "jobs": [
+    {
+      "id": 161791157942,
+      "os": "ubuntu-latest",
+      "python": "3.13.18",
+      "collected": 11,
+      "passed": 8,
+      "failed": 0,
+      "errors": 3,
+      "skipped": 0,
+      "pytest_exit_code": 1
+    },
+    {
+      "id": 161791158283,
+      "os": "windows-latest",
+      "python": "3.13.17",
+      "collected": 11,
+      "passed": 8,
+      "failed": 0,
+      "errors": 3,
+      "skipped": 0,
+      "pytest_exit_code": 1
+    }
+  ],
+  "failure_classification": "tmp_path fixture initialization FileNotFoundError: absent .cache parent for configured .cache/pytest basetemp",
+  "correction": "Remove unnecessary global basetemp option; full cache-free source-export verification on both hosted OS jobs",
+  "previous_failure_preserved": true,
+  "hosted_privacy_step": "skipped; not verified",
+  "local_masking": "Existing ignored .cache parent in reused workspace",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/f8c6814e98f7455e864c632f45b7e4bb",
+    "original_sha256": "b4d771c73aaf845c1fec63e05bce2633fbc9ae87f542d7e4abd02fc008d8d4c2",
+    "redaction_categories": [],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

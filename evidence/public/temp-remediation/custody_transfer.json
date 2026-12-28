@@ -1,0 +1,14 @@
+{
+  "originals": 3,
+  "all_source_and_destination_hashes_verified": true,
+  "source_originals_retained": true,
+  "basis": "Documented default private temporary custody transferred to approved durable private archive before closure; private mappings remain private.",
+  "lookup_attempt": "Initial centralized lookup did not include default temporary custody; no bytes missing or changed.",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/bab0cc4a6cdf487c84434bfdffb325ae",
+    "original_sha256": "06ca591c249d6bf11bb138b317eff4a3bcf8ac1c461bde86a9c78fc7461ef350",
+    "redaction_categories": [],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

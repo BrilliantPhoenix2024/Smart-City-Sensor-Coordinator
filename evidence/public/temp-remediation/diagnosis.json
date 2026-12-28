@@ -1,0 +1,40 @@
+{
+  "recorded_utc": "2026-12-28T14:38:10.189495+00:00",
+  "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "environment": {
+    "TMP": "<TEMP_ROOT>",
+    "TEMP": "<TEMP_ROOT>",
+    "TMPDIR": null,
+    "PYTEST_DEBUG_TEMPROOT": null,
+    "PYTEST_ADDOPTS": null
+  },
+  "python_temp_resolution": "<TEMP_ROOT>",
+  "pytest_default_root": "<TEMP_ROOT>\\pytest-of-<USER>",
+  "default_root_inspection": {
+    "exists": true,
+    "os_access_read": true,
+    "os_access_write": true,
+    "directory_enumeration": "failed",
+    "error_type": "PermissionError",
+    "winerror": 5,
+    "error": "[WinError 5] Access is denied: '<TEMP_ROOT>\\\\pytest-of-<USER>'"
+  },
+  "new_probe": {
+    "path": "<TEMP_ROOT>\\smartcity-temp-probe-fd16094b2c0a4f2687e92369fa3bae5a",
+    "absent_before_creation": true,
+    "exclusive_create_read_write_and_enumeration": true,
+    "retained": true
+  },
+  "limitations": "Observed access denial does not independently establish ownership/ACL/sandbox cause. No ACL or ownership change, privilege request, security change, existing directory deletion or persistent environment modification.",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/65e3222cc4c24ffba3ed42ac66bfbf48",
+    "original_sha256": "d257087e37545ee83443b618d4f3f6da61d978627e54285e8482057ee1f2cdc9",
+    "redaction_categories": [
+      "private_path_root",
+      "temporary_user_identifier"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

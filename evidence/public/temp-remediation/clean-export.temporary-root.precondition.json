@@ -1,0 +1,16 @@
+{
+  "checked_utc": "2026-12-28T14:39:56.616126+00:00",
+  "root": "<TEMP_ROOT>\\smartcity-pytest-aacfc6aa04a24e25a8a2d5750d4ca592",
+  "root_absent_before_creation": true,
+  "inherited_pytest_debug_temproot": null,
+  "strategy": "Unique process-local PYTEST_DEBUG_TEMPROOT; no explicit basetemp",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/6ea9ddd308994b2db79863f3df5f49d7",
+    "original_sha256": "b4331f6768af3fd6930ca1e0f543ecbcde794f01dec27ee624921d8534037345",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

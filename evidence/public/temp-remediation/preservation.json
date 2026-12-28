@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-12-28T14:38:10.343799+00:00",
+  "head": "d21d3a9c1b2f5e46489b4640e8d299e20994a55d",
+  "branch": "main",
+  "index_empty": true,
+  "locks_byte_identical": true,
+  "originals_verified": 218,
+  "draft_files_preserved": 286,
+  "historical_failures": [
+    "Hosted FileNotFoundError run 52313917270",
+    "Local PermissionError WinError 5, evidence/public/clean-checkout-fix/clean-export.command.json"
+  ],
+  "current_process_only": true,
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/7e7bbbf651c849dc828dcc2fa19b5aa0",
+    "original_sha256": "2ba137d7cdb522ce19114e1ae2028d512b9531b4b7effd7efcafdd962a3b3617",
+    "redaction_categories": [],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

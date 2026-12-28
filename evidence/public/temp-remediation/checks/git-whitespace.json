@@ -1,0 +1,26 @@
+{
+  "command": [
+    "git",
+    "-c",
+    "core.fsmonitor=false",
+    "--git-dir=.git",
+    "--work-tree=.",
+    "diff",
+    "--check"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-28T14:40:03.832025+00:00",
+  "duration_seconds": 0.04824,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/17482ef2f6d54c7399b6c0038eb86361",
+    "original_sha256": "cdd15cc3cdeb8d894891986aa3198c623ef86288f599c449cac6b86ebdb56bea",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

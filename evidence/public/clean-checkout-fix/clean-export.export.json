@@ -1,0 +1,15 @@
+{
+  "recorded_utc": "2026-12-28T14:30:57.134027+00:00",
+  "cache_parent_absent_after_export": true,
+  "source_export_byte_identical": true,
+  "source_files": 279,
+  "inventory_sha256": "61d1c5a0ef4b08463fcabf2601765b289c8581b2dbfbdf26a03c106a320cbb46",
+  "exit_code": 0,
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/2e9a1589beae4b54a1aa2e3df4f03b2a",
+    "original_sha256": "925a91acd0f5a58e395a3348d5896cfe0f2303a6dd4611296ce55d25429770bf",
+    "redaction_categories": [],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

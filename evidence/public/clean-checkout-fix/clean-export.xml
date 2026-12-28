@@ -1,0 +1,334 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="3" failures="0" skipped="0" tests="11" time="1.036" timestamp="2026-12-28T18:00:58.302007+03:30" hostname="&lt;HOST_IDENTIFIER&gt;"><testcase classname="tests.smoke.test_installed_package" name="test_installed_package_imports_without_source_path" time="0.006"><error message="failed on setup with &quot;PermissionError: [WinError 5] Access is denied: '&lt;TEMP_ROOT&gt;\\pytest-of-&lt;USER&gt;'&quot;">cls = &lt;class '_pytest.runner.CallInfo'&gt;
+func = &lt;function call_and_report.&lt;locals&gt;.&lt;lambda&gt; at 0x0000019781569DA0&gt;
+when = 'setup'
+reraise = (&lt;class '_pytest.outcomes.Exit'&gt;, &lt;class 'KeyboardInterrupt'&gt;)
+
+    @classmethod
+    def from_call(
+        cls,
+        func: Callable[[], TResult],
+        when: Literal["collect", "setup", "call", "teardown"],
+        reraise: type[BaseException] | tuple[type[BaseException], ...] | None = None,
+    ) -&gt; CallInfo[TResult]:
+        """Call func, wrapping the result in a CallInfo.
+&#32;&#32;&#32;&#32;
+        :param func:
+            The function to call. Called without arguments.
+        :type func: Callable[[], _pytest.runner.TResult]
+        :param when:
+            The phase in which the function is called.
+        :param reraise:
+            Exception or exceptions that shall propagate if raised by the
+            function, instead of being wrapped in the CallInfo.
+        """
+        excinfo = None
+        instant = timing.Instant()
+        try:
+&gt;           result: TResult | None = func()
+                                     ^^^^^^
+
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:361:&#32;
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:250: in &lt;lambda&gt;
+    lambda: runtest_hook(item=item, **kwds),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_caller.py:197: in __call__
+    return self._hookexec(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_manager.py:183: in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\logging.py:871: in pytest_runtest_setup
+    yield
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\capture.py:901: in pytest_runtest_setup
+    return (yield)
+            ^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:170: in pytest_runtest_setup
+    item.session._setupstate.setup(item)
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:536: in setup
+    col.setup()
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\python.py:1801: in setup
+    self._request._fillfixtures()
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:877: in _fillfixtures
+    item.funcargs[argname] = self.getfixturevalue(argname)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:701: in getfixturevalue
+    fixturedef = self._get_active_fixturedef(argname)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:797: in _get_active_fixturedef
+    fixturedef.execute(request=subrequest)
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:1301: in execute
+    result: FixtureValue = ihook.pytest_fixture_setup(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_caller.py:197: in __call__
+    return self._hookexec(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_manager.py:183: in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\setuponly.py:36: in pytest_fixture_setup
+    return (yield)
+            ^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:1407: in pytest_fixture_setup
+    result = call_fixture_func(fixturefunc, request, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:1067: in call_fixture_func
+    fixture_result = next(generator)
+                     ^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:338: in tmp_path
+    path = _mk_tmp(request, tmp_path_factory)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:325: in _mk_tmp
+    return factory.mktemp(name, numbered=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:138: in mktemp
+    basename = self._ensure_relative_to_basetemp(basename)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:118: in _ensure_relative_to_basetemp
+    if (self.getbasetemp() / basename).resolve().parent != self.getbasetemp():
+        ^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:253: in getbasetemp
+    basetemp = make_numbered_dir_with_cleanup(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:464: in make_numbered_dir_with_cleanup
+    raise e
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:445: in make_numbered_dir_with_cleanup
+    p = make_numbered_dir(root, prefix, mode)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:272: in make_numbered_dir
+    max_existing = max(map(parse_num, find_suffixes(root, prefix)), default=-1)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:231: in extract_suffixes
+    for entry in iter:
+                 ^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('&lt;TEMP_ROOT&gt;/pytest-of-&lt;USER&gt;')
+prefix = 'pytest-'
+
+    def find_prefixed(root: Path, prefix: str) -&gt; Iterator[os.DirEntry[str]]:
+        """Find all elements in root that begin with the prefix, case-insensitive."""
+        l_prefix = prefix.lower()
+&gt;       for x in os.scandir(root):
+                 ^^^^^^^^^^^^^^^^
+E       PermissionError: [WinError 5] Access is denied: '&lt;TEMP_ROOT&gt;\\pytest-of-&lt;USER&gt;'
+
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:219: PermissionError</error></testcase><testcase classname="tests.unit.test_evidence_privacy" name="test_nested_json_preserves_creation_relationship_and_outcomes" time="0.002"><error message="failed on setup with &quot;PermissionError: [WinError 5] Access is denied: '&lt;TEMP_ROOT&gt;\\pytest-of-&lt;USER&gt;'&quot;">cls = &lt;class '_pytest.runner.CallInfo'&gt;
+func = &lt;function call_and_report.&lt;locals&gt;.&lt;lambda&gt; at 0x0000019781569A80&gt;
+when = 'setup'
+reraise = (&lt;class '_pytest.outcomes.Exit'&gt;, &lt;class 'KeyboardInterrupt'&gt;)
+
+    @classmethod
+    def from_call(
+        cls,
+        func: Callable[[], TResult],
+        when: Literal["collect", "setup", "call", "teardown"],
+        reraise: type[BaseException] | tuple[type[BaseException], ...] | None = None,
+    ) -&gt; CallInfo[TResult]:
+        """Call func, wrapping the result in a CallInfo.
+&#32;&#32;&#32;&#32;
+        :param func:
+            The function to call. Called without arguments.
+        :type func: Callable[[], _pytest.runner.TResult]
+        :param when:
+            The phase in which the function is called.
+        :param reraise:
+            Exception or exceptions that shall propagate if raised by the
+            function, instead of being wrapped in the CallInfo.
+        """
+        excinfo = None
+        instant = timing.Instant()
+        try:
+&gt;           result: TResult | None = func()
+                                     ^^^^^^
+
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:361:&#32;
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:250: in &lt;lambda&gt;
+    lambda: runtest_hook(item=item, **kwds),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_caller.py:197: in __call__
+    return self._hookexec(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_manager.py:183: in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\logging.py:871: in pytest_runtest_setup
+    yield
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\capture.py:901: in pytest_runtest_setup
+    return (yield)
+            ^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:170: in pytest_runtest_setup
+    item.session._setupstate.setup(item)
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:536: in setup
+    col.setup()
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\python.py:1801: in setup
+    self._request._fillfixtures()
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:877: in _fillfixtures
+    item.funcargs[argname] = self.getfixturevalue(argname)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:701: in getfixturevalue
+    fixturedef = self._get_active_fixturedef(argname)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:797: in _get_active_fixturedef
+    fixturedef.execute(request=subrequest)
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:1301: in execute
+    result: FixtureValue = ihook.pytest_fixture_setup(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_caller.py:197: in __call__
+    return self._hookexec(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_manager.py:183: in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\setuponly.py:36: in pytest_fixture_setup
+    return (yield)
+            ^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:1407: in pytest_fixture_setup
+    result = call_fixture_func(fixturefunc, request, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:1067: in call_fixture_func
+    fixture_result = next(generator)
+                     ^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:338: in tmp_path
+    path = _mk_tmp(request, tmp_path_factory)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:325: in _mk_tmp
+    return factory.mktemp(name, numbered=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:138: in mktemp
+    basename = self._ensure_relative_to_basetemp(basename)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:118: in _ensure_relative_to_basetemp
+    if (self.getbasetemp() / basename).resolve().parent != self.getbasetemp():
+        ^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:253: in getbasetemp
+    basetemp = make_numbered_dir_with_cleanup(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:464: in make_numbered_dir_with_cleanup
+    raise e
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:445: in make_numbered_dir_with_cleanup
+    p = make_numbered_dir(root, prefix, mode)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:272: in make_numbered_dir
+    max_existing = max(map(parse_num, find_suffixes(root, prefix)), default=-1)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:231: in extract_suffixes
+    for entry in iter:
+                 ^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('&lt;TEMP_ROOT&gt;/pytest-of-&lt;USER&gt;')
+prefix = 'pytest-'
+
+    def find_prefixed(root: Path, prefix: str) -&gt; Iterator[os.DirEntry[str]]:
+        """Find all elements in root that begin with the prefix, case-insensitive."""
+        l_prefix = prefix.lower()
+&gt;       for x in os.scandir(root):
+                 ^^^^^^^^^^^^^^^^
+E       PermissionError: [WinError 5] Access is denied: '&lt;TEMP_ROOT&gt;\\pytest-of-&lt;USER&gt;'
+
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:219: PermissionError</error></testcase><testcase classname="tests.unit.test_evidence_privacy" name="test_screen_rejects_paths_and_credential_shapes" time="0.001"></testcase><testcase classname="tests.unit.test_evidence_privacy" name="test_public_placeholders_and_reference_urls_are_not_private_paths" time="0.000"></testcase><testcase classname="tests.unit.test_format_aware_evidence" name="test_xml_values_namespaces_order_special_characters_and_idempotence" time="0.001"><error message="failed on setup with &quot;PermissionError: [WinError 5] Access is denied: '&lt;TEMP_ROOT&gt;\\pytest-of-&lt;USER&gt;'&quot;">cls = &lt;class '_pytest.runner.CallInfo'&gt;
+func = &lt;function call_and_report.&lt;locals&gt;.&lt;lambda&gt; at 0x000001978156AAC0&gt;
+when = 'setup'
+reraise = (&lt;class '_pytest.outcomes.Exit'&gt;, &lt;class 'KeyboardInterrupt'&gt;)
+
+    @classmethod
+    def from_call(
+        cls,
+        func: Callable[[], TResult],
+        when: Literal["collect", "setup", "call", "teardown"],
+        reraise: type[BaseException] | tuple[type[BaseException], ...] | None = None,
+    ) -&gt; CallInfo[TResult]:
+        """Call func, wrapping the result in a CallInfo.
+&#32;&#32;&#32;&#32;
+        :param func:
+            The function to call. Called without arguments.
+        :type func: Callable[[], _pytest.runner.TResult]
+        :param when:
+            The phase in which the function is called.
+        :param reraise:
+            Exception or exceptions that shall propagate if raised by the
+            function, instead of being wrapped in the CallInfo.
+        """
+        excinfo = None
+        instant = timing.Instant()
+        try:
+&gt;           result: TResult | None = func()
+                                     ^^^^^^
+
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:361:&#32;
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:250: in &lt;lambda&gt;
+    lambda: runtest_hook(item=item, **kwds),
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_caller.py:197: in __call__
+    return self._hookexec(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_manager.py:183: in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\logging.py:871: in pytest_runtest_setup
+    yield
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\capture.py:901: in pytest_runtest_setup
+    return (yield)
+            ^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:170: in pytest_runtest_setup
+    item.session._setupstate.setup(item)
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\runner.py:536: in setup
+    col.setup()
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\python.py:1801: in setup
+    self._request._fillfixtures()
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:877: in _fillfixtures
+    item.funcargs[argname] = self.getfixturevalue(argname)
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:701: in getfixturevalue
+    fixturedef = self._get_active_fixturedef(argname)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:797: in _get_active_fixturedef
+    fixturedef.execute(request=subrequest)
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:1301: in execute
+    result: FixtureValue = ihook.pytest_fixture_setup(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_caller.py:197: in __call__
+    return self._hookexec(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\pluggy\_manager.py:183: in _hookexec
+    return self._inner_hookexec(hook_name, methods, kwargs, firstresult)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\setuponly.py:36: in pytest_fixture_setup
+    return (yield)
+            ^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:1407: in pytest_fixture_setup
+    result = call_fixture_func(fixturefunc, request, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\fixtures.py:1067: in call_fixture_func
+    fixture_result = next(generator)
+                     ^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:338: in tmp_path
+    path = _mk_tmp(request, tmp_path_factory)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:325: in _mk_tmp
+    return factory.mktemp(name, numbered=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:138: in mktemp
+    basename = self._ensure_relative_to_basetemp(basename)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:118: in _ensure_relative_to_basetemp
+    if (self.getbasetemp() / basename).resolve().parent != self.getbasetemp():
+        ^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\tmpdir.py:253: in getbasetemp
+    basetemp = make_numbered_dir_with_cleanup(
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:464: in make_numbered_dir_with_cleanup
+    raise e
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:445: in make_numbered_dir_with_cleanup
+    p = make_numbered_dir(root, prefix, mode)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:272: in make_numbered_dir
+    max_existing = max(map(parse_num, find_suffixes(root, prefix)), default=-1)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:231: in extract_suffixes
+    for entry in iter:
+                 ^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+root = WindowsPath('&lt;TEMP_ROOT&gt;/pytest-of-&lt;USER&gt;')
+prefix = 'pytest-'
+
+    def find_prefixed(root: Path, prefix: str) -&gt; Iterator[os.DirEntry[str]]:
+        """Find all elements in root that begin with the prefix, case-insensitive."""
+        l_prefix = prefix.lower()
+&gt;       for x in os.scandir(root):
+                 ^^^^^^^^^^^^^^^^
+E       PermissionError: [WinError 5] Access is denied: '&lt;TEMP_ROOT&gt;\\pytest-of-&lt;USER&gt;'
+
+&lt;REPOSITORY_ROOT&gt;\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\Lib\site-packages\_pytest\pathlib.py:219: PermissionError</error></testcase><testcase classname="tests.unit.test_format_aware_evidence" name="test_xml_literal_entities_cdata_and_attribute_character_references" time="0.012"></testcase><testcase classname="tests.unit.test_format_aware_evidence" name="test_xml_rejects_doctype_and_external_entity_declarations" time="0.001"></testcase><testcase classname="tests.unit.test_format_aware_evidence" name="test_markdown_and_diagnostic_whitespace_carrier_is_lossless" time="0.001"></testcase><testcase classname="tests.unit.test_format_aware_evidence" name="test_format_validator_rejects_malformed_xml_and_unclassified_text" time="0.001"></testcase><testcase classname="tests.unit.test_format_aware_evidence" name="test_carrier_refuses_private_content_instead_of_hiding_it" time="0.001"></testcase><testcase classname="tests.unit.test_format_aware_evidence" name="test_json_newline_escape_is_not_a_drive_path_but_real_scalar_path_is_detected" time="0.001"></testcase></testsuite></testsuites>

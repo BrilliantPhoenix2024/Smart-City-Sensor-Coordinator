@@ -1,5 +1,49 @@
 # Phase status tracker
 
+## Process-local temporary-root remediation — later authorization, 2026-12-28
+
+The user explicitly authorized bounded non-destructive temp diagnostics, unique
+process-local writable pytest roots, scoped retries, full gates and resumption of
+the previously authorized single corrective commit/push/exact-SHA hosted sequence.
+Both earlier failures below remain history. Default-root enumeration was observed
+to fail while a new synthetic root supported create/write/read/enumeration.
+ACL/ownership/sandbox cause is not independently established. No security change,
+privilege request, existing directory deletion or persistent environment change.
+See [current remediation report](../../reports/phases/phase_00_temp_remediation.md).
+Phase 00 remains REVIEW PENDING; AC00-04 remains PARTIAL until actual new hosted
+success. Phase 01 remains unauthorized. Older blocker entries describe their dated
+checkpoints and do not override this later limited authorization.
+
+Current controlled-root verification recorded two complete successful 11-test
+runs (cache-free export and ordinary workspace), Ruff lint/format (46 files), pip
+consistency, docs/links, static workflow and ten wheel/lock checks, all exit 0.
+The default inaccessible root remains unrepaired. Original bytes and earlier
+failures are preserved; generated originals are checked and diagnostic temporary
+custody was transferred by verified copy. Final privacy/manifests/index gates and
+the new corrective hosted run remain mandatory before closure.
+
+## Prospective clean-checkout correction — 2026-12-28
+
+Initial Phase 00 commit `d21d3a9c1b2f5e46489b4640e8d299e20994a55d` was
+committed/pushed as authorized and genuinely failed hosted run 52313917270 on both
+OS jobs (8 passed, 3 setup errors each). Phase 00 remains REVIEW PENDING;
+AC00-04 is PARTIAL. The user has now explicitly authorized the minimal cache-parent
+correction, fresh-source regression, one separate corrective commit with message
+`fix(ci): make pytest temporary directories clean-checkout safe`, origin/main push
+and independent exact-new-SHA push-event verification after all mandatory gates.
+See [corrective checkpoint](../../reports/phases/phase_00_clean_checkout_fix.md).
+Final approval remains pending. Earlier entries below preserve their dated status;
+they do not override this later authorization. Phase 01 is unauthorized.
+
+The first mandatory cache-free regression on 2026-12-28 failed locally: 11
+collected, 8 passed, 3 setup errors, 0 assertion failures/skips, exit 1. Target and
+`.cache` absence and export-byte identity were verified; pytest's default existing
+OS temporary root denied directory enumeration (`PermissionError`, WinError 5).
+This differs from the original hosted missing-parent error. Execution stopped;
+no permissions, temporary-root override, retry, stage, commit or push followed.
+Remaining gates and manifest refresh are pending; current manifests still describe
+the previous committed candidate. The uncommitted correction is BLOCKED for review.
+
 **Current process state:** Phase 00 CONDITIONALLY APPROVED by the user on
 2026-12-28, subject to final pre-commit/privacy/integrity gates and independently
 verified hosted CI. Final Phase 00 approval has not been granted. Technical checks,

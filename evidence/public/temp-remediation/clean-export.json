@@ -1,0 +1,27 @@
+{
+  "recorded_utc": "2026-12-28T14:39:58.394830+00:00",
+  "method": "Byte-verified Git-eligible export without Git metadata or ignored state",
+  "cache_parent_absent_before_pytest": true,
+  "export_verified": true,
+  "source_files": 291,
+  "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+  "isolated_environment": true,
+  "pytest_exit_code": 0,
+  "controlled_temporary_root_override": "PYTEST_DEBUG_TEMPROOT for pytest child only",
+  "counts": {
+    "tests": 11,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 11
+  },
+  "limitation": "Fresh source export reuses the installed isolated interpreter and tools",
+  "retention": "Unique temporary export retained; existing caches/evidence never deleted",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/4dea4a7fd73340638aec52bce4d2b2c8",
+    "original_sha256": "df05426690dd12dece13cb5e518dd513849a474e9ec878e5e21ff03f80072008",
+    "redaction_categories": [],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "format",
+    "--check",
+    "."
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-28T14:40:00.990178+00:00",
+  "duration_seconds": 0.158306,
+  "exit_code": 0,
+  "stdout": "46 files already formatted\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/6c5b95ce9a4b45c2a00f87b2209444a3",
+    "original_sha256": "27f7ffb57819ee4219e08833f467b439b9f6289ca9697f4d1479bda50b0d8a0a",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

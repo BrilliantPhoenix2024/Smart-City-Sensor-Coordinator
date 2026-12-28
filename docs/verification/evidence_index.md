@@ -1,5 +1,44 @@
 # Evidence index and retention proposal
 
+## Process-local pytest temporary-root remediation — 2026-12-28
+
+The latest authorization permits bounded temp diagnostics and retries, preserving
+both earlier failures. Current records live in `evidence/public/temp-remediation/`:
+`preservation.json` identifies the retained starting state; `diagnosis.json` and
+`diagnostic-command.json` record default-root access and a new writable probe;
+`clean-export.*` records the new isolated export, root preconditions and actual
+full-suite outcomes; `checks/` records the ordinary complete quality suite.
+Additional lock, static workflow and scope records describe current gates only.
+See [current A-I checkpoint](../../reports/phases/phase_00_temp_remediation.md).
+Previous `clean-checkout-fix/` records and blocker report retain their failed meaning.
+Current public manifests are refreshed prospectively only after gates, never by
+rewriting an original historical checksum claim. Final corrective SHA/hosted results
+will be reported after execution outside the committed pre-hosted checkpoint.
+
+## Clean-checkout corrective evidence — 2026-12-28
+
+The initial committed revision `d21d3a9c1b2f5e46489b4640e8d299e20994a55d`
+failed [push run 52313917270](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52313917270).
+The later authorized correction is prospective; no historical outcome is rewritten.
+
+| Evidence ID | Location | Meaning |
+|---|---|---|
+| EV00-CLEAN-HISTORY | evidence/public/clean-checkout-fix/history.json | Exact initial commit/run, fixture-setup classification and root cause |
+| EV00-CLEAN-REGRESSION | evidence/public/clean-checkout-fix/clean-export.json and associated records | Target/cache absence, byte-identical fresh export, full pytest command/counts/XML |
+| EV00-CLEAN-GATES | evidence/public/clean-checkout-fix/checks/ and other command records | Complete local quality checks; separate staged-byte gate required |
+| EV00-CLEAN-REPORT | reports/phases/phase_00_clean_checkout_fix.md | Authorized correction and precommit verification checkpoint |
+
+The current candidate/redaction manifests cover these new public records. Exact
+private originals, mappings, isolated export and old committed manifests remain
+outside public Git. The final corrective SHA and actual hosted outcome are
+reported after execution, without silently editing the committed checkpoint.
+
+The first cache-free regression returned exit 1 (8 passed, 3 setup errors) due
+to local OS-temp `PermissionError`/WinError 5, despite verified `.cache` absence.
+Execution stopped before later gates. The `checks/` records above are planned and
+were not generated; no corrective commit/new hosted run exists. Existing manifests
+remain the previous committed inventory and do not verify this uncommitted draft.
+
 ## Approved public publication layer — 2026-12-28
 
 The user approved **Private Original Evidence + Sanitized Public Evidence** for all

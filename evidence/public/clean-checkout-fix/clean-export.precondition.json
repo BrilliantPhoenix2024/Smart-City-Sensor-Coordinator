@@ -1,0 +1,18 @@
+{
+  "recorded_utc": "2026-12-28T14:30:55.811361+00:00",
+  "target": "<TEMP_ROOT>\\smartcity-clean-checkout-5rfjt6ya\\checkout",
+  "target_absent": true,
+  "cache_parent": "<TEMP_ROOT>\\smartcity-clean-checkout-5rfjt6ya\\checkout\\.cache",
+  "cache_parent_absent": true,
+  "verification": "os.path.lexists before exclusive checkout creation",
+  "exit_code": 0,
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/1dcd626c1afc4421bd21416f61108e36",
+    "original_sha256": "573688ac1b37decb455f49d60954f72c6dab6eb559fed3e138ad77a20709bf49",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

@@ -16,7 +16,7 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
-addopts = "-ra --strict-config --strict-markers --import-mode=importlib --basetemp=.cache/pytest"
+addopts = "-ra --strict-config --strict-markers --import-mode=importlib"
 filterwarnings = ["error"]
 
 [tool.ruff]

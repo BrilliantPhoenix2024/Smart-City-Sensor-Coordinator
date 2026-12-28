@@ -1,0 +1,27 @@
+{
+  "checked_utc": "2026-12-28T14:39:58.881312+00:00",
+  "root": "<TEMP_ROOT>\\smartcity-pytest-52ab3c0cfdb540c3a245fd2cb8d8e1f9",
+  "root_absent_before_creation": true,
+  "inherited_pytest_debug_temproot": null,
+  "strategy": "Unique process-local PYTEST_DEBUG_TEMPROOT; no explicit basetemp",
+  "verified_utc": "2026-12-28T14:39:58.897957+00:00",
+  "exclusive_creation": true,
+  "synthetic_write_read_enumeration": true,
+  "child_environment_override": {
+    "PYTEST_DEBUG_TEMPROOT": "<TEMP_ROOT>\\smartcity-pytest-52ab3c0cfdb540c3a245fd2cb8d8e1f9"
+  },
+  "parent_environment_unchanged": true,
+  "existing_user_directories_changed": false,
+  "original_default_root_repaired": false,
+  "retention": "New root retained; existing user caches/temp directories untouched",
+  "exit_code": 0,
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/d218127f16294767b3598341020360ce",
+    "original_sha256": "67a7589144e01fecdc2a9a256b1ba5c6b8b43164770001e79f4951578b408313",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "classification": "public_original_to_derivative_traceability",
   "source_count": 214,
-  "generated_derivative_count": 46,
+  "generated_derivative_count": 85,
   "private_values_and_location": "Not published; bindings retained only in private custody.",
   "derivatives": [
     {
@@ -31,7 +31,7 @@
       "redaction_categories": [],
       "transformation": "Consistent path-root and unnecessary host/user substitution; public metadata added where applicable; authorized prospective maintenance is separately disclosed.",
       "scientific_meaning": "Requirements and actual outcomes preserved; original commands require private local placeholder bindings to execute.",
-      "public_sha256": "c6a8481509d8917a780cda8f332ed5cda835b197181ee0cb530eb0ae5e263bf1",
+      "public_sha256": "92fa439db72795e93191e05957d87282ecca2f8a84eb45f17927b2828315483b",
       "classification": "public_derivative_or_authorized_maintenance_revision"
     },
     {
@@ -185,8 +185,8 @@
       "redaction_categories": [],
       "transformation": "Consistent path-root and unnecessary host/user substitution; public metadata added where applicable; authorized prospective maintenance is separately disclosed.",
       "scientific_meaning": "Requirements and actual outcomes preserved; original commands require private local placeholder bindings to execute.",
-      "public_sha256": "895476652f8d23f00e9d01d8cd365c8ed9aa4eb0825e0ffeb44891c31648facb",
-      "classification": "byte_identical_public_source"
+      "public_sha256": "d27aabc6d4cf936f526ad58ea7603ea614f69ffd7b9b9812d827eada3eee22b3",
+      "classification": "public_derivative_or_authorized_maintenance_revision"
     },
     {
       "original_id": "phase00-original/docs/formal/.gitkeep",
@@ -245,7 +245,7 @@
       "redaction_categories": [],
       "transformation": "Consistent path-root and unnecessary host/user substitution; public metadata added where applicable; authorized prospective maintenance is separately disclosed.",
       "scientific_meaning": "Requirements and actual outcomes preserved; original commands require private local placeholder bindings to execute.",
-      "public_sha256": "e12b5197a33b12f648169c529fb2cf240f1c481b5266049ec8917c7b49915fb3",
+      "public_sha256": "546af60c511223b11951bbbd741a9ef061f912c8a708cbc463d1567fb1df865e",
       "classification": "public_derivative_or_authorized_maintenance_revision"
     },
     {
@@ -305,7 +305,7 @@
       "redaction_categories": [],
       "transformation": "Consistent path-root and unnecessary host/user substitution; public metadata added where applicable; authorized prospective maintenance is separately disclosed.",
       "scientific_meaning": "Requirements and actual outcomes preserved; original commands require private local placeholder bindings to execute.",
-      "public_sha256": "0920338b82553c48d4e19819a03026208d64942196daaee6050cefb8296dd653",
+      "public_sha256": "0af549a49001ab5813f618330ba88ac737a69f9b78b1a0658dc5870ab8064ad7",
       "classification": "public_derivative_or_authorized_maintenance_revision"
     },
     {
@@ -2272,8 +2272,8 @@
       "redaction_categories": [],
       "transformation": "Consistent path-root and unnecessary host/user substitution; public metadata added where applicable; authorized prospective maintenance is separately disclosed.",
       "scientific_meaning": "Requirements and actual outcomes preserved; original commands require private local placeholder bindings to execute.",
-      "public_sha256": "6e786935c10b02725b45934a51e37ef1e989103fbc1b8102f38ffe3faac009dc",
-      "classification": "byte_identical_public_source"
+      "public_sha256": "ba26d8b1e5302527dc24077f4cb2266e0a1c6d75e2deb49c3e23ad87748bd0d1",
+      "classification": "public_derivative_or_authorized_maintenance_revision"
     },
     {
       "original_id": "phase00-original/reports/phases/phase_00_corrective_actions.md",
@@ -2354,7 +2354,7 @@
       "redaction_categories": [],
       "transformation": "Consistent path-root and unnecessary host/user substitution; public metadata added where applicable; authorized prospective maintenance is separately disclosed.",
       "scientific_meaning": "Requirements and actual outcomes preserved; original commands require private local placeholder bindings to execute.",
-      "public_sha256": "bad861c1856b8717500805c49c060b5c508c7c0fe20df5fa4d1ee52fc9795a62",
+      "public_sha256": "88d6176674df13b41b0f7decb484ae57426fde84d59a072d741d2c09174bb461",
       "classification": "public_derivative_or_authorized_maintenance_revision"
     },
     {
@@ -2384,7 +2384,7 @@
       "redaction_categories": [],
       "transformation": "Consistent path-root and unnecessary host/user substitution; public metadata added where applicable; authorized prospective maintenance is separately disclosed.",
       "scientific_meaning": "Requirements and actual outcomes preserved; original commands require private local placeholder bindings to execute.",
-      "public_sha256": "8440db69bbc7bf53028413281ecca404ca9dc6ed3daa9957e78bd9310cfa5bb1",
+      "public_sha256": "34a89f10fb7b7c4282b09051da0fa296fe438a7b00e7c4167e1922c74a514de9",
       "classification": "public_derivative_or_authorized_maintenance_revision"
     },
     {
@@ -2456,6 +2456,463 @@
       "scientific_meaning": "Requirements and actual outcomes preserved; original commands require private local placeholder bindings to execute.",
       "public_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "classification": "byte_identical_public_source"
+    },
+    {
+      "original_id": "generated/0afa0be3c71e4040b4d7530f16340e25",
+      "public_id": "evidence/public/clean-checkout-fix/clean-export-run.json",
+      "original_sha256": "7d6303a975dde4e7a6232faa85bc0965aa4b33aec1fa3710f3113f6c06454eeb",
+      "public_sha256": "fa4f8338fb5cc21dfb6f53917639b5b8e75e25e44d549d1bf83e0969c56d90a3",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/966983bcd392471fb5d238f3dc34e219",
+      "public_id": "evidence/public/clean-checkout-fix/clean-export.command.json",
+      "original_sha256": "92b15722efaa93eed8ec43b5e0deb7d77ba4dfada2e13a4243bbea929a97efca",
+      "public_sha256": "65592e07eb467e7077bb851d408f30009ab690870c5f569bcfc1b4e7510497c3",
+      "redaction_categories": [
+        "private_path_root",
+        "temporary_user_identifier"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/2e9a1589beae4b54a1aa2e3df4f03b2a",
+      "public_id": "evidence/public/clean-checkout-fix/clean-export.export.json",
+      "original_sha256": "925a91acd0f5a58e395a3348d5896cfe0f2303a6dd4611296ce55d25429770bf",
+      "public_sha256": "c419e11224a44547a24e52b7fc981e5137d05fab055a9241a1352c2acc1eefc5",
+      "redaction_categories": [],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/4af480dd16c248dd84da9683995e3614",
+      "public_id": "evidence/public/clean-checkout-fix/clean-export.json",
+      "original_sha256": "7b044210b983b7152e6bc6851d3202048c6bce32d2b2870975d5245b763e1a1d",
+      "public_sha256": "2ed17ba4201fbff7b6c15656e19e19c3bfb4ddf050cf9acffda00ef8f64e9fdf",
+      "redaction_categories": [],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/1dcd626c1afc4421bd21416f61108e36",
+      "public_id": "evidence/public/clean-checkout-fix/clean-export.precondition.json",
+      "original_sha256": "573688ac1b37decb455f49d60954f72c6dab6eb559fed3e138ad77a20709bf49",
+      "public_sha256": "0e83af39f42487067c17873713eef91e427d21f5757c2f1092707097e0825ddd",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/50bac5eae45c4bb7a15c25d25941a87d",
+      "public_id": "evidence/public/clean-checkout-fix/clean-export.xml.publication.json",
+      "original_sha256": "800c245a589ca5771d179316e530f3d16173b12153470f95ce1673327f1f3ff8",
+      "public_sha256": "f0cdfb11cacddbb650b36c2f54308944bf20847f3e824f9318429c19f5fb3622",
+      "redaction_categories": [],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/d385646ad5c540339b7a0634350ba13c",
+      "public_id": "evidence/public/clean-checkout-fix/clean-export.xml",
+      "original_sha256": "d5c0ceab6b0e48b4c3005c666f10841a7298b3deee5c91a7cf63ad55e6a848cd",
+      "public_sha256": "848785179bc268f719a44129d0592683bb02e823e258871af42133ccb8ee712b",
+      "redaction_categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "private_path_root",
+        "temporary_user_identifier",
+        "xml_value_aware_sanitization"
+      ],
+      "classification": "generated_public_text_derivative",
+      "transformation": "Privacy-safe XML representation; original retained privately",
+      "scientific_meaning": "Test counts and outcomes unchanged"
+    },
+    {
+      "original_id": "generated/f8c6814e98f7455e864c632f45b7e4bb",
+      "public_id": "evidence/public/clean-checkout-fix/history.json",
+      "original_sha256": "b4d771c73aaf845c1fec63e05bce2633fbc9ae87f542d7e4abd02fc008d8d4c2",
+      "public_sha256": "f809970c1fb4f1103c88f523ecbb59f6ebc4c400b4f867ae9df63d68ebdda711",
+      "redaction_categories": [],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/265a8a58aed44b0bafe1c0e159a80f54",
+      "public_id": "evidence/public/temp-remediation/actionlint.json",
+      "original_sha256": "a0f238a7c3e5220c3724344c347fe4e4d46e7c2ea0a30abacac690f03171bbe2",
+      "public_sha256": "eb0fdbff79d74452b0668519e435a77d8a984c1d931a6491b1c5e46672e14c60",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/a7043c905dc44a26a7a39d3b9b56f103",
+      "public_id": "evidence/public/temp-remediation/checks/environment.json",
+      "original_sha256": "b49aabf7eb7883e0d82bcc377ef01e2b9dd96f30ab5fee8df68a1610379c54e4",
+      "public_sha256": "3202d6467d0d587644023d49ce2e7e21d24a681c74aebd21ce1b8bf67bac07b7",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/17482ef2f6d54c7399b6c0038eb86361",
+      "public_id": "evidence/public/temp-remediation/checks/git-whitespace.json",
+      "original_sha256": "cdd15cc3cdeb8d894891986aa3198c623ef86288f599c449cac6b86ebdb56bea",
+      "public_sha256": "70d998b9044eb228a5f21bab61177e71921e3717d8e35244472330e48b8904d5",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/948ca08aa4bb43359626c0331daf43e5",
+      "public_id": "evidence/public/temp-remediation/checks/pip-check.json",
+      "original_sha256": "d6105e5174026677b52afe7586d60ba401b2dffd423c2955b32f5fc5912fefbe",
+      "public_sha256": "fdeee5497013a390391268a4d0b770fa30001202773bf3d5b659508d7b88849e",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/d218127f16294767b3598341020360ce",
+      "public_id": "evidence/public/temp-remediation/checks/pytest-temporary-root.json",
+      "original_sha256": "67a7589144e01fecdc2a9a256b1ba5c6b8b43164770001e79f4951578b408313",
+      "public_sha256": "8322682d1f7715b938d6420e891f3886ceffab7e830eae5d945bc113dd4ab706",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/37cb476298994d2c9cbee8efb9d6a6ba",
+      "public_id": "evidence/public/temp-remediation/checks/pytest-temporary-root.precondition.json",
+      "original_sha256": "fe4d48437b1ff0e30c3039769c52982278052e35a80b885040adec828daf1188",
+      "public_sha256": "c9b15c51bc8fe056af87f53613de27a79a79a2c73bc370b61c89743818b402bd",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/daff631e84aa4aafb974181fc884eb9b",
+      "public_id": "evidence/public/temp-remediation/checks/pytest.json",
+      "original_sha256": "238a0b6e496e10dd6a4c9320ab4c1701367d6bb12d982b983cbec7cf03d83e96",
+      "public_sha256": "e06618cc54f77f8f5a6427004b09872a000452b25d56b51bd7432b01240b6c59",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/e02c8df1e2364254877578ad0c35cd4c",
+      "public_id": "evidence/public/temp-remediation/checks/pytest.xml.publication.json",
+      "original_sha256": "ef9b62e01250e8b894a679a2ea60174ac1e43a4c4e4e0cfc2497b88a2378f12b",
+      "public_sha256": "128b3ef21d424ba91e0bff7e54781f1f5d4eb47427632eff13c115a226c69aa7",
+      "redaction_categories": [],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/66eeca7b262641d1a8f0958e074a163d",
+      "public_id": "evidence/public/temp-remediation/checks/pytest.xml",
+      "original_sha256": "47cdbb14576acc736af174e6a98a09761784dccb9f87f7efa3929f4282a2a994",
+      "public_sha256": "76bab14c75500a3675577c042da7c9c7b03c6a71820169c51a6dc11661503485",
+      "redaction_categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "xml_value_aware_sanitization"
+      ],
+      "classification": "generated_public_text_derivative",
+      "transformation": "Privacy-safe XML representation; original retained privately",
+      "scientific_meaning": "Test counts and outcomes unchanged"
+    },
+    {
+      "original_id": "generated/195cf6aa3d69486b8d4bbd561335d828",
+      "public_id": "evidence/public/temp-remediation/checks/repository-check.json",
+      "original_sha256": "81accbd843fc343bd43024d4c1d80d5fff5ad86502d3a2b4bdc1b7875b2ce63b",
+      "public_sha256": "fcd5c4f72426086d1c639715dac33014bb2559c6d32737a67b4056d775d5a6b1",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/6c5b95ce9a4b45c2a00f87b2209444a3",
+      "public_id": "evidence/public/temp-remediation/checks/ruff-format.json",
+      "original_sha256": "27f7ffb57819ee4219e08833f467b439b9f6289ca9697f4d1479bda50b0d8a0a",
+      "public_sha256": "4650e941eea1ae2451806b06e5b97ada548a74fad0472b51f1862c79810828d7",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/c6aa721a8503472f8c977692abe89c3e",
+      "public_id": "evidence/public/temp-remediation/checks/ruff-lint.json",
+      "original_sha256": "98cd88fd4be052c45ac80be048c906c446fca774e1318555f7a735da321386dc",
+      "public_sha256": "7266cec3ce6e7c69d244edfc1cc628890f56cacb4d04dda09399fe1e67032bea",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/2606930365454cc781d894b9ad56f276",
+      "public_id": "evidence/public/temp-remediation/clean-export-run.json",
+      "original_sha256": "a679583791014898d713db33815f5332ad61fabb97f6c2006089aaee874ae368",
+      "public_sha256": "8add747d8ff5bda983eb341c97e84e72872d256f8d78de18f2c9791eae3af3e5",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/95e487d0fa2041afb7616715dc236196",
+      "public_id": "evidence/public/temp-remediation/clean-export.command.json",
+      "original_sha256": "0728c9b583e8036537f83792eee3c452cc356002688bf1630b168c4ffcdeea99",
+      "public_sha256": "6d40de6234826e291a5b509cf0507fda16f8e091abd96b21c3537dd9f8c46a88",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/3c238f5026ae492a9858e0d79a27da87",
+      "public_id": "evidence/public/temp-remediation/clean-export.export.json",
+      "original_sha256": "e116db56d84d5bb84d26c6692e348718fae45c16185d0f7cdee02a25daff93d0",
+      "public_sha256": "aceb5eadba809dcad207dd238d4eb3b42d65b72cd9f1c7422dd44d4e69f954eb",
+      "redaction_categories": [],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/4dea4a7fd73340638aec52bce4d2b2c8",
+      "public_id": "evidence/public/temp-remediation/clean-export.json",
+      "original_sha256": "df05426690dd12dece13cb5e518dd513849a474e9ec878e5e21ff03f80072008",
+      "public_sha256": "78a010c9e03b12f2ff4e13b88571bfc2824374cd5c00b202bb69a3ac67e7dfe4",
+      "redaction_categories": [],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/10058781ded24e369f5418db611f78c2",
+      "public_id": "evidence/public/temp-remediation/clean-export.precondition.json",
+      "original_sha256": "36b2cea705f1b3f5d22c22803a9984edea9fee43faf058b881f278732f690599",
+      "public_sha256": "5b58738d1521afb5e9e766cf2d4fca7630990456b5e43316f280302c5ee581ef",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/f56bfd73004c45d3aaa4cbe2cfcc1e57",
+      "public_id": "evidence/public/temp-remediation/clean-export.temporary-root.json",
+      "original_sha256": "387d2d1aec9180f48e0bb7fb719bf153200a4383c96a5b4444686181af90bdaa",
+      "public_sha256": "ffac196367eb65bba95cf2d1474f14902dbc075d00c94aaf6a519437008ff263",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/6ea9ddd308994b2db79863f3df5f49d7",
+      "public_id": "evidence/public/temp-remediation/clean-export.temporary-root.precondition.json",
+      "original_sha256": "b4331f6768af3fd6930ca1e0f543ecbcde794f01dec27ee624921d8534037345",
+      "public_sha256": "89221f3e998557eba1589cb9176ecc45e9b17b6f59a5adeaa032f49e2d22ddf5",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/bf58fb715a144bd297067ccc9547d13e",
+      "public_id": "evidence/public/temp-remediation/clean-export.xml.publication.json",
+      "original_sha256": "2993eef3dffc80d09cbbeb79b3ca2c56f62232aaf26a7d4514a5a34fb9f4146a",
+      "public_sha256": "a05dd2472d50bb848016b809edc34f0a94b335d508b266873a30188ec80ed84b",
+      "redaction_categories": [],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/733a1197752f4a74a083dfa05a3807cd",
+      "public_id": "evidence/public/temp-remediation/clean-export.xml",
+      "original_sha256": "54667665726b3d2c8047a667f3318e87e00e2f237206f5da982253eef3cc4f08",
+      "public_sha256": "de1be47c6340c0e6e8cb2de988e5e058d9499f4178a6353fa14f950fe5b5b7c7",
+      "redaction_categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "xml_value_aware_sanitization"
+      ],
+      "classification": "generated_public_text_derivative",
+      "transformation": "Privacy-safe XML representation; original retained privately",
+      "scientific_meaning": "Test counts and outcomes unchanged"
+    },
+    {
+      "original_id": "generated/510175bc6ee4425cb7921e749ee0c6fb",
+      "public_id": "evidence/public/temp-remediation/complete-suite.json",
+      "original_sha256": "1e16d41f9323055d1d7ab2dc1431f7523098d4d0d612bc98771d7f4da6887acb",
+      "public_sha256": "0877627bbdad3dbe6df6e6e6fc6dcc562d66d9742251f61106d7cdaed7d857e0",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/bab0cc4a6cdf487c84434bfdffb325ae",
+      "public_id": "evidence/public/temp-remediation/custody_transfer.json",
+      "original_sha256": "06ca591c249d6bf11bb138b317eff4a3bcf8ac1c461bde86a9c78fc7461ef350",
+      "public_sha256": "d9693348e42f6e72b5e9d2b3267f660da08666e58d35b9580150221d13f518f3",
+      "redaction_categories": [],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/65e3222cc4c24ffba3ed42ac66bfbf48",
+      "public_id": "evidence/public/temp-remediation/diagnosis.json",
+      "original_sha256": "d257087e37545ee83443b618d4f3f6da61d978627e54285e8482057ee1f2cdc9",
+      "public_sha256": "7e2c0adea146b53203356b6cd1c1ebeab57ab8e8d7ade3d509e36c574021d652",
+      "redaction_categories": [
+        "private_path_root",
+        "temporary_user_identifier"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/17da159bfb7e43d6a45016b68a9f2a00",
+      "public_id": "evidence/public/temp-remediation/diagnostic-command.json",
+      "original_sha256": "182a7b94f1ecc3f2bd6ae7ff88173e416aa7524d993dedcf48b5800033648dad",
+      "public_sha256": "06d4638714672a0f6675b92ac8bc05be652be4926a0e9823484c221f43652bca",
+      "redaction_categories": [
+        "private_path_root",
+        "temporary_user_identifier"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/36f7590d384b4067abbc0087ccaa6a02",
+      "public_id": "evidence/public/temp-remediation/documentation-final.json",
+      "original_sha256": "a734e250b0ae198014be72e6515eea209592e75ead599d9c753350e7cc05cf72",
+      "public_sha256": "087a64b0515ba55b93d7cc533e455669acf8c65c138ce4f24bf5f48f8e915873",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/133f17fc3c2149c5b3c73d7ce3ce850c",
+      "public_id": "evidence/public/temp-remediation/lock-and-wheel.json",
+      "original_sha256": "03adfeb2f500e5dfbddcd1c68fb403780d87e57eb22403d5442a3ef0b1c042cf",
+      "public_sha256": "72fc667b0b66674efed53655363f5066a7a06e691a785785a14beef4b5c3d91f",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/7e7bbbf651c849dc828dcc2fa19b5aa0",
+      "public_id": "evidence/public/temp-remediation/preservation.json",
+      "original_sha256": "2ba137d7cdb522ce19114e1ae2028d512b9531b4b7effd7efcafdd962a3b3617",
+      "public_sha256": "093f453695850812565fc3cba5a4d1d9377da4c9c10dc87324dc7cd8f1e6d33f",
+      "redaction_categories": [],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/7946746219974b58894b39d86fc2562d",
+      "public_id": "evidence/public/temp-remediation/privacy-final.json",
+      "original_sha256": "7f3b12f354d079ef92a60e796de8fcc7b3c4401ee6e646d8ea6ef082f061627c",
+      "public_sha256": "72ec90ec45ad243d75900abd8364c161b6f356c21db2146963c488810a314cbb",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/b080a13aff884955880bd593a1419421",
+      "public_id": "evidence/public/temp-remediation/scope.json",
+      "original_sha256": "9b283077603cca160afd87e558db5ad6a3f801fcba735b6fbbb42c4a17a569b1",
+      "public_sha256": "c7315b1d4393026a84e5a3ba3f77e92440f886be3a74ff9c418a809a09f5c4a5",
+      "redaction_categories": [],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
+    },
+    {
+      "original_id": "generated/d4c4af6d7fc443fc87c90a790f1886b6",
+      "public_id": "evidence/public/temp-remediation/whitespace-final.json",
+      "original_sha256": "c3b1122f14cc7bf76f3554b9f6098be3cb2e98f7e496fb1aa666c67dc3e745b4",
+      "public_sha256": "5ed61cff8a961d863623dbefed2e1ce726a9419fe84ff1975e913245d63a3e34",
+      "redaction_categories": [
+        "private_path_root"
+      ],
+      "classification": "generated_public_derivative",
+      "transformation": "Privacy-safe command recording with private raw original retained",
+      "scientific_meaning": "Actual recorded outcomes preserved"
     },
     {
       "original_id": "generated/16ba8da3354a4fd9baaecc2b9ae3ad7f",

@@ -1,0 +1,44 @@
+{
+  "recorded_utc": "2026-12-28T14:40:49.801224+00:00",
+  "private_originals_verified": 218,
+  "generated_original_receipts_verified": 81,
+  "protected_files": [
+    "docs/acceptance_criteria.md",
+    "docs/decisions/ADR-0001-requirements-provenance.md",
+    "docs/decisions/ADR-0002-python-tooling.md",
+    "docs/decisions/README.md",
+    "docs/governance/Smart_City_Master_Prompt_01_Governance.md",
+    "docs/governance/Smart_City_Master_Prompt_02_Phased_Roadmap.md",
+    "docs/project_roadmap.md",
+    "docs/research_proposal.md",
+    "docs/risk_register.md",
+    "reports/phases/phase_00_corrective_actions.md",
+    "reports/phases/phase_00_format_remediation.md",
+    "reports/phases/phase_00_privacy_remediation.md",
+    "reports/phases/phase_00_report.md",
+    "requirements-dev.in",
+    "requirements-dev.lock",
+    "src/smart_city/__init__.py"
+  ],
+  "all_protected_bytes_unchanged": true,
+  "previous_local_failure_files_verified": 9,
+  "authorized_existing_changes": [
+    ".github/workflows/ci.yml",
+    "docs/environment.md",
+    "docs/progress/phase_status.md",
+    "docs/verification/evidence_index.md",
+    "pyproject.toml",
+    "scripts/record_command.py",
+    "scripts/verify_phase00.py"
+  ],
+  "no_application_logic": true,
+  "open_scientific_decisions_unchanged": true,
+  "contextual_review": "Only temporary-root/clean-checkout infrastructure, prospective status/report/evidence and manifests; no user caches, secrets, environments, private mappings or archive content included.",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/b080a13aff884955880bd593a1419421",
+    "original_sha256": "9b283077603cca160afd87e558db5ad6a3f801fcba735b6fbbb42c4a17a569b1",
+    "redaction_categories": [],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

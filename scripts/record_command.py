@@ -9,13 +9,14 @@ from time import perf_counter
 from evidence_privacy import public_record, sanitize
 
 
-def record(command, output, cwd=None):
+def record(command, output, cwd=None, *, env=None):
     started = datetime.now(UTC).isoformat()
     start = perf_counter()
     try:
         result = subprocess.run(
             command,
             cwd=cwd,
+            env=env,
             capture_output=True,
             text=True,
             encoding="utf-8",

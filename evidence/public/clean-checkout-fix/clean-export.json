@@ -1,0 +1,26 @@
+{
+  "recorded_utc": "2026-12-28T14:30:59.598485+00:00",
+  "method": "Byte-verified Git-eligible export without Git metadata or ignored state",
+  "cache_parent_absent_before_pytest": true,
+  "export_verified": true,
+  "source_files": 279,
+  "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+  "isolated_environment": true,
+  "pytest_exit_code": 1,
+  "counts": {
+    "tests": 11,
+    "failures": 0,
+    "errors": 3,
+    "skipped": 0,
+    "passed": 8
+  },
+  "limitation": "Fresh source export reuses the installed isolated interpreter and tools",
+  "retention": "Unique temporary export retained; existing caches/evidence never deleted",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/4af480dd16c248dd84da9683995e3614",
+    "original_sha256": "7b044210b983b7152e6bc6851d3202048c6bce32d2b2870975d5245b763e1a1d",
+    "redaction_categories": [],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

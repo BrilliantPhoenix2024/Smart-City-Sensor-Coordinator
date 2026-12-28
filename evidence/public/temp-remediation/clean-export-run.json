@@ -1,0 +1,23 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "scripts/verify_clean_checkout.py",
+    "--output",
+    "<REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\clean-export.json"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-28T14:39:54.453230+00:00",
+  "duration_seconds": 3.977302,
+  "exit_code": 0,
+  "stdout": "<REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\clean-export.command.json: exit 0\n============================= test session starts =============================\nplatform win32 -- Python 3.13.16, pytest-9.2.0, pluggy-1.7.0\nrootdir: <TEMP_ROOT>\\smartcity-clean-checkout-j3e1ct7v\\checkout\nconfigfile: pyproject.toml\ntestpaths: tests\ncollected 11 items\n\ntests\\smoke\\test_installed_package.py .                                  [  9%]\ntests\\unit\\test_evidence_privacy.py ...                                  [ 36%]\ntests\\unit\\test_format_aware_evidence.py .......                         [100%]\n\n- generated xml file: <TEMP_ROOT>\\smartcity-clean-checkout-j3e1ct7v\\pytest.xml -\n============================= 11 passed in 0.77s ==============================\n{\"clean_checkout_pytest_exit_code\": 0, \"counts\": {\"tests\": 11, \"failures\": 0, \"errors\": 0, \"skipped\": 0, \"passed\": 11}}\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/2606930365454cc781d894b9ad56f276",
+    "original_sha256": "a679583791014898d713db33815f5332ad61fabb97f6c2006089aaee874ae368",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

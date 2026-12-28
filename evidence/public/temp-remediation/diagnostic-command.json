@@ -1,0 +1,21 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "-c",
+    "import json,os,tempfile,sys,platform\nfrom pathlib import Path\nfrom uuid import uuid4\nfrom datetime import datetime,timezone\nfrom _pytest.tmpdir import get_user\nbase=Path(tempfile.gettempdir())\nselected=Path(os.environ.get(\"PYTEST_DEBUG_TEMPROOT\") or base)\nexisting=selected/('pytest-of-'+(get_user() or 'unknown'))\ninspection={'exists':os.path.lexists(existing),'os_access_read':os.access(existing,os.R_OK),'os_access_write':os.access(existing,os.W_OK)}\ntry:\n with os.scandir(existing) as stream: next(stream,None)\n inspection['directory_enumeration']='success'\nexcept OSError as error:\n inspection['directory_enumeration']='failed';inspection['error_type']=type(error).__name__;inspection['winerror']=getattr(error,'winerror',None);inspection['error']=str(error)\nprobe=base/('smartcity-temp-probe-'+uuid4().hex)\nabsent=not os.path.lexists(probe)\nprobe.mkdir(mode=0o700)\ntarget=probe/'synthetic-probe.txt'\nwith target.open('xb') as stream:stream.write(b'synthetic-temp-access-probe')\nwith os.scandir(probe) as stream:enumerable=next(stream,None) is not None\nwritable=target.read_bytes()==b'synthetic-temp-access-probe' and enumerable\nprint(json.dumps({'recorded_utc':datetime.now(timezone.utc).isoformat(),'python':sys.version,'platform':platform.platform(),'environment':{key:os.environ.get(key) for key in ['TMP','TEMP','TMPDIR','PYTEST_DEBUG_TEMPROOT','PYTEST_ADDOPTS']},'python_temp_resolution':str(base),'pytest_default_root':str(existing),'default_root_inspection':inspection,'new_probe':{'path':str(probe),'absent_before_creation':absent,'exclusive_create_read_write_and_enumeration':writable,'retained':True},'limitations':'Observed access denial does not independently establish ownership/ACL/sandbox cause. No ACL or ownership change, privilege request, security change, existing directory deletion or persistent environment modification.'},indent=2))\nraise SystemExit(0 if absent and writable else 1)\n"
+  ],
+  "captured_utc": "2026-12-28T14:38:10.317218+00:00",
+  "exit_code": 0,
+  "stdout": "{\n  \"recorded_utc\": \"2026-12-28T14:38:10.189495+00:00\",\n  \"python\": \"3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]\",\n  \"platform\": \"Windows-10-10.0.19045-SP0\",\n  \"environment\": {\n    \"TMP\": \"<TEMP_ROOT>\",\n    \"TEMP\": \"<TEMP_ROOT>\",\n    \"TMPDIR\": null,\n    \"PYTEST_DEBUG_TEMPROOT\": null,\n    \"PYTEST_ADDOPTS\": null\n  },\n  \"python_temp_resolution\": \"<TEMP_ROOT>\",\n  \"pytest_default_root\": \"<TEMP_ROOT>\\\\pytest-of-<USER>\",\n  \"default_root_inspection\": {\n    \"exists\": true,\n    \"os_access_read\": true,\n    \"os_access_write\": true,\n    \"directory_enumeration\": \"failed\",\n    \"error_type\": \"PermissionError\",\n    \"winerror\": 5,\n    \"error\": \"[WinError 5] Access is denied: '<TEMP_ROOT>\\\\\\\\pytest-of-<USER>'\"\n  },\n  \"new_probe\": {\n    \"path\": \"<TEMP_ROOT>\\\\smartcity-temp-probe-fd16094b2c0a4f2687e92369fa3bae5a\",\n    \"absent_before_creation\": true,\n    \"exclusive_create_read_write_and_enumeration\": true,\n    \"retained\": true\n  },\n  \"limitations\": \"Observed access denial does not independently establish ownership/ACL/sandbox cause. No ACL or ownership change, privilege request, security change, existing directory deletion or persistent environment modification.\"\n}\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/17da159bfb7e43d6a45016b68a9f2a00",
+    "original_sha256": "182a7b94f1ecc3f2bd6ae7ff88173e416aa7524d993dedcf48b5800033648dad",
+    "redaction_categories": [
+      "private_path_root",
+      "temporary_user_identifier"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

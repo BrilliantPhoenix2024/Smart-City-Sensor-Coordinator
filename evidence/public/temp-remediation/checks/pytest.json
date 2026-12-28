@@ -1,0 +1,24 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "--junitxml",
+    "<REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\checks\\pytest.xml"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-28T14:39:58.910538+00:00",
+  "duration_seconds": 1.669161,
+  "exit_code": 0,
+  "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.13.16, pytest-9.2.0, pluggy-1.7.0\nrootdir: <REPOSITORY_ROOT>\nconfigfile: pyproject.toml\ntestpaths: tests\ncollected 11 items\n\ntests\\smoke\\test_installed_package.py .                                  [  9%]\ntests\\unit\\test_evidence_privacy.py ...                                  [ 36%]\ntests\\unit\\test_format_aware_evidence.py .......                         [100%]\n\n- generated xml file: <REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\checks\\pytest.xml -\n============================= 11 passed in 0.86s ==============================\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/daff631e84aa4aafb974181fc884eb9b",
+    "original_sha256": "238a0b6e496e10dd6a4c9320ab4c1701367d6bb12d982b983cbec7cf03d83e96",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

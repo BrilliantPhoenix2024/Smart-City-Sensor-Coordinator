@@ -10,6 +10,7 @@ from datetime import UTC, datetime
 from pathlib import Path
 
 from evidence_privacy import public_record, public_text
+from pytest_environment import prepare_pytest_environment
 from record_command import record
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -62,7 +63,12 @@ def main():
     }
     results = {}
     for name, command in commands.items():
-        results[name] = record(command, output / f"{name}.json", cwd=ROOT)
+        environment = (
+            prepare_pytest_environment(output / "pytest-temporary-root.json")
+            if name == "pytest"
+            else None
+        )
+        results[name] = record(command, output / f"{name}.json", cwd=ROOT, env=environment)
         if name == "pytest" and (output / "pytest.xml").exists():
             public_text((output / "pytest.xml").read_bytes(), output / "pytest.xml")
     (output / "summary.json").write_text(

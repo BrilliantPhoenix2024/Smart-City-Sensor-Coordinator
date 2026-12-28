@@ -1,0 +1,23 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "scripts/verify_phase00.py",
+    "--output",
+    "<REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\checks"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-28T14:39:58.449439+00:00",
+  "duration_seconds": 5.480532,
+  "exit_code": 0,
+  "stdout": "<REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\checks\\pytest.json: exit 0\n============================= test session starts =============================\nplatform win32 -- Python 3.13.16, pytest-9.2.0, pluggy-1.7.0\nrootdir: <REPOSITORY_ROOT>\nconfigfile: pyproject.toml\ntestpaths: tests\ncollected 11 items\n\ntests\\smoke\\test_installed_package.py .                                  [  9%]\ntests\\unit\\test_evidence_privacy.py ...                                  [ 36%]\ntests\\unit\\test_format_aware_evidence.py .......                         [100%]\n\n- generated xml file: <REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\checks\\pytest.xml -\n============================= 11 passed in 0.86s ==============================\n<REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\checks\\ruff-lint.json: exit 0\nAll checks passed!\n<REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\checks\\ruff-format.json: exit 0\n46 files already formatted\n<REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\checks\\pip-check.json: exit 0\nNo broken requirements found.\n<REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\checks\\repository-check.json: exit 0\nInspected 309 reviewable repository files (Git ignored caches excluded).\nText/link errors: 0\n<REPOSITORY_ROOT>\\evidence\\public\\temp-remediation\\checks\\git-whitespace.json: exit 0\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/510175bc6ee4425cb7921e749ee0c6fb",
+    "original_sha256": "1e16d41f9323055d1d7ab2dc1431f7523098d4d0d612bc98771d7f4da6887acb",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

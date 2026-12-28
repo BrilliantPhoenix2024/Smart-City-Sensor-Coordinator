@@ -79,10 +79,26 @@ results and scope limits are in the corrective-action and updated phase reports.
 The complete current suite contains the installed-distribution smoke test.
 It invokes an isolated Python process from a temporary directory, detecting
 accidental reliance on repository-path imports. It makes no FSM/actor claims.
-Pytest temporary files are confined to the ignored repository `.cache/pytest`
-directory: the shared host temporary directory was inaccessible during the first
-run. Pytest owns and may clean this dedicated directory; do not store user data
-there. The initial setup error is retained rather than counted as a passing test.
+Historical setup used `--basetemp=.cache/pytest` after an initial host temporary
+directory access error. Hosted run 52313917270 subsequently demonstrated that this
+setting failed in clean checkouts lacking the `.cache` parent. Both failures remain
+historical evidence. The authorized 2026-12-28 correction removes that global option;
+pytest manages its own numbered directories rather than a fixed basetemp.
+The subsequent local attempt exposed denied enumeration of the existing default
+pytest OS-temp root (WinError 5); that failure remains unchanged in the evidence.
+The later authorized remediation uses `scripts/pytest_environment.py` to create
+a unique root, record its prior absence, and prove synthetic write/read/enumeration
+before passing `PYTEST_DEBUG_TEMPROOT` in the pytest child environment only. Both
+ordinary and clean-export verification use this helper. The parent environment,
+existing user directories, Windows ACLs and ownership are unchanged. This does
+not repair or establish the underlying cause of the original inaccessible root.
+No user cache is deleted. Plain `python -m pytest` outside these verification
+wrappers still uses the caller's ordinary OS-temp settings and may encounter the
+same local restriction; use the documented verification scripts on this host.
+`scripts/verify_clean_checkout.py` exports byte-verified Git-eligible source to a
+unique temporary checkout, records `.cache` absence before the complete test suite,
+and retains sanitized command/count/XML evidence. It reuses the isolated installed
+interpreter; it is a fresh source export, not another dependency installation.
 Ruff lint and format, pip check, LF/UTF-8 hygiene and local Markdown link checks
 cover the scaffold. Git diff checks supplement checks of new untracked files.
 Coverage and type checking are not configured in Phase 00; broker/API tests are
@@ -91,8 +107,10 @@ existed at baseline.
 
 CI config uses GitHub-hosted Windows/Ubuntu with Python 3.13, creates a venv,
 installs the same lock, installs the package without dependency/build resolution,
-and runs the checks. No workflow has been pushed or dispatched in this phase;
-local validation is not hosted execution. See report for precise validation scope.
+and runs both cache-free regression and ordinary checks. The initial pushed commit
+failed both hosted jobs; the original failure is not replaced by a corrected run.
+See `../reports/phases/phase_00_clean_checkout_fix.md` for the corrective checkpoint;
+only independently verified success on the corrective SHA can close AC00-04.
 
 ## Troubleshooting
 
