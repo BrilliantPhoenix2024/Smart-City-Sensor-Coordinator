@@ -1,5 +1,23 @@
 # Phase status tracker
 
+## Phase 01 — approved formal reference and authorized closure
+
+Starting baseline: `98606be576a5ce557fd08977a8ef8b64fb3cd346` on main, clean at entry.
+The user accepted the formal design subject to three minor clarifications, now
+incorporated in [FSM v1.0](../formal/fsm_specification.md). DEC-01–06 and only the
+Phase 01 subsets of DEC-07/DEC-12 are APPROVED. All later-phase decisions remain OPEN.
+The five-state graph is unchanged; OPEN explicitly sets the new current slot.
+Publication fencing is a binding Phase 02 obligation, not an implemented service.
+
+Formal status: ACCEPTED by the user's closure approval; technical publication
+verification is a separate checkpoint. The same authorization permits final local
+checks, the exact Phase 01 commit, origin/main push and actual two-OS hosted checks
+if all mandatory criteria pass. See [Phase 01 report](../../reports/phases/phase_01_report.md).
+Postcommit SHA/hosted results are reported with direct links in the completion
+summary; this committed record must not invent a future run. No application logic,
+new dependency, release/visibility change or Phase 02 execution is authorized.
+The historical entries below do not override this later approval/authorization.
+
 ## Current status — final approval and Lean v2.0 migration
 
 **Phase 00: ACCEPTED.** The user explicitly accepted all six AC00 criteria and
@@ -73,7 +91,7 @@ conditional authorization and final acceptance remain distinct.
 | Phase | Title | Process status | Accepted commit / evidence |
 |---|---|---|---|
 | 00 | Project Setup & Research Planning | ACCEPTED | c410191bab0a4e93269bb77729699e08e562598d; hosted run 52318121240 |
-| 01 | Formal FSM Specification | NOT STARTED | None |
+| 01 | Formal FSM Specification | ACCEPTED | docs/formal/fsm_specification.md v1.0; explicit user closure approval |
 | 02 | System Architecture & Communication Protocol | NOT STARTED | None |
 | 03 | MQTT Infrastructure & Sensor Simulation | NOT STARTED | None |
 | 04 | Asyncio Actor Framework | NOT STARTED | None |

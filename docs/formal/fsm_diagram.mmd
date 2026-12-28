@@ -1,0 +1,22 @@
+stateDiagram-v2
+    %% Approved formal reference v1.0; transition table is authoritative.
+    direction LR
+    state "INITIALISING" as I
+    state "COLLECTING" as C
+    state "COMPUTING" as M
+    state "PUBLISHING" as P
+    state "DEGRADED" as D
+
+    I --> I: T02 / T03 / T90
+    I --> C: T01
+    C --> C: T04 / T05 / T06 / T18 / T90
+    C --> M: T08
+    C --> D: T07 / T09
+    D --> D: T04 / T05 / T09 / T10 / T18 / T90
+    D --> M: T08
+    M --> M: T18 / T90
+    M --> P: T11
+    M --> D: T12 / T13 / T14
+    P --> P: T18 / T90
+    P --> C: T15
+    P --> D: T16 / T17
