@@ -1,8 +1,9 @@
 # Project roadmap
 
-All fourteen phases are sequential and individually approval-gated. Only Phase 00
-implementation is authorized. All future deliverables and checks remain PLANNED.
-The preserved Master Prompt 02 is the authoritative detailed roadmap.
+All fourteen phases are sequential and individually approval-gated. Phase 00 is
+ACCEPTED at `c410191bab0a4e93269bb77729699e08e562598d`; Phase 01 is not authorized.
+Future deliverables and checks remain PLANNED. The Lean v2.0 Master Prompt 02 at
+the existing canonical path is the authoritative detailed roadmap.
 
 | Phase | Title | Objective |
 |---|---|---|
@@ -24,10 +25,14 @@ The preserved Master Prompt 02 is the authoritative detailed roadmap.
 ## Common phase closure
 
 Reconfirm branch, HEAD, worktree/index, remotes and prior approvals before work.
-Stop on unexpected drift. Evaluate all criteria with exact evidence and run the
-existing regression suite plus applicable checks. Write the mandatory English A-I
-report and Persian summary, then stop for review before staging. Commit/push/CI
-closure, next-phase execution, tags and release require explicit authorization.
+Respect user changes. One phase authorization covers ordinary in-scope fixes and
+bounded retries. Evaluate the original criteria, run the existing regression suite
+and applicable quality/privacy checks, and write one concise English phase report
+with actual results and evidence links plus a Persian summary. Obtain explicit
+authorization for staging/commit/push, verify actual staged content and exact-SHA
+hosted CI after approved publication. Next-phase execution, tags, release and
+visibility changes require explicit authorization. Preserve dated history rather
+than restarting accepted work or producing a separate report for every correction.
 No mandatory scientific failure can be hidden behind a conditional waiver.
 
 ## Academic and release planning

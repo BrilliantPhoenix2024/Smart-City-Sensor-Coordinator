@@ -1,45 +1,58 @@
 # Contribution and approval contract
 
-Read both governance documents in `docs/governance/`, the current authorization,
-phase tracker, acceptance matrix and actual Git state before work. Section 2 of
-Master Prompt 01 is the user-confirmed working requirements baseline, not an
-authenticated university document. A later explicit user instruction controls
-the authorized scope; preserve its provenance.
+Read the latest authorization, the two canonical Lean v2.0 governance documents,
+phase tracker and original acceptance criteria; inspect the actual repository
+before work. Master Prompt 01 section 2 is the user-confirmed working academic
+baseline, not an independently authenticated or verbatim university proposal.
+Preserve all fourteen phases, 88 criterion IDs/text, six mandatory deliverables,
+research questions and approved formal requirements.
 
-The user-approved governing publication model is **Private Original Evidence +
-Sanitized Public Evidence** for all phases. Follow
-`docs/verification/evidence_publication_policy.md`. Preserve originals outside
-public Git, verify custody/hashes, and publish classified derivatives only.
-Working-tree and actual staged-byte privacy/integrity gates are both required.
+## Lean implementation and approval
 
-Only Phase 00 implementation is authorized. Stop on a changed baseline or
-unexpected user edits. Do not reset, stash, overwrite or silently amend accepted
-work. Do not stage, commit, push, tag, release, change visibility or begin another
-phase without explicit permission for that action. The repository is already
-public and must remain so unless the user separately changes that instruction.
+Work within one explicitly authorized phase or migration. That authorization
+covers ordinary in-scope technical fixes, bounded retries, meaningful tests and
+necessary documentation. Prefer standard tools and existing compatible dependencies;
+add abstractions, scripts or documents only for a concrete engineering need.
+Stop for new requirements, normative model changes, material architecture/dependency
+choices, publication/privacy/access/security concerns, destructive actions or an
+unresolved mandatory blocker. Never change ACLs or weaken checks to obtain PASS.
+Respect user edits; do not reset, stash or overwrite unrelated work.
 
 Use English for code, comments, specifications, reports and commit messages;
-communicate with the user in Persian. Use UTF-8 and LF. Before a future authorized
-commit, review index/worktree, intended files, whitespace and content checksums;
-record any normalization and obtain approval of the concrete commit scope/message.
+communicate in Persian. Use UTF-8 and LF. Decisions changing formal behavior need
+explicit approval and impacted requirements/tests; update model and code together.
+Passing tests do not approve model semantics or a phase.
 
-Decisions affecting formal behaviour require a proposed ADR, impacted requirement
-and test IDs, and user approval before model and implementation change together.
-Infrastructure decisions are documented for Phase 00 review; they do not approve
-formal semantics. Never treat a passing test as user approval.
+The prospective process is NOT STARTED -> IN PROGRESS -> REVIEW PENDING -> ACCEPTED,
+with BLOCKED or REVISION REQUIRED when appropriate. Keep technical results separate
+from user acceptance. Preserve earlier process states as dated history.
 
-Process states: NOT STARTED -> AUTHORIZED -> IN PROGRESS -> REVIEW PENDING ->
-APPROVED (or REVISION REQUIRED/BLOCKED) -> COMMITTED -> PUSHED -> VERIFIED/ACCEPTED.
-CONDITIONAL closure requires an explicit approved limitation. Hosted CI pending
-does not become PASS. Every phase report follows Master Prompt 01 sections A-I.
+## Verification and concise evidence
 
-Evidence statuses: VERIFIED (with scope), PARTIAL, NOT VERIFIED, FAILED, PLANNED,
-NOT APPLICABLE and BLOCKED. Keep failed attempts and qualification notes. Never
-invent numbers, approvals, commits, coverage, citations or proof claims. Track
-requirement -> formal ID -> implementation -> test/experiment -> raw evidence ->
-bounded claim. Preserve original raw measurements, units, seeds and missing data.
+Run relevant targeted tests and the complete existing regression suite, Ruff
+lint/format, dependency consistency and required real broker/HTTP integrations.
+Use isolated environments and hash-locked dependencies. Review scope, documentation,
+privacy, structured evidence and Git whitespace. Preserve failures, experimental
+raw data, units, seeds and missing observations; never invent metrics or results.
 
-Run the complete existing regression suite and relevant quality/integration checks
-for each authorized phase. Broker tests must actually use a broker. Use clean
-virtual environments; do not install globally. No application logic is allowed in
-Phase 00. Release, license and academic publication decisions remain separate.
+Write one concise English phase report with the unchanged criterion IDs, actual
+results/evidence, meaningful limitations, Git/CI status and next action; give a
+Persian summary. Detailed scientific artifacts remain detailed where required.
+No mandatory A-I layout or new report for each small correction. Existing reports
+and evidence remain history. Follow `docs/verification/evidence_publication_policy.md`:
+protect private originals, keep historical manifests verifiable, and use current
+privacy/structured checks rather than regenerating whole-source checksum ledgers.
+
+Stage/commit/push requires explicit scoped authorization. Before committing,
+review actual staged content and require staged privacy/structured checks plus
+`git diff --cached --check` exit 0. After an authorized push verify the exact remote
+SHA and successful required hosted jobs; queued, skipped, failed or unavailable
+CI is not PASS. Do not force-push, amend accepted history or bypass checks.
+Starting another phase, tags/releases and visibility changes need explicit permission.
+
+## Current authorization
+
+Phase 00 is ACCEPTED at `c410191bab0a4e93269bb77729699e08e562598d`.
+Do not repeat or reopen it because governance is changing. The approved eleven-file
+migration permits implementation and local verification only. No staging, commit,
+push, application logic, Phase 01 or visibility change is currently authorized.

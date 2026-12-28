@@ -1,5 +1,34 @@
 # Evidence index and retention proposal
 
+## Active Lean v2.0 evidence scope
+
+Phase 00 is ACCEPTED at `c410191bab0a4e93269bb77729699e08e562598d`; all six
+criteria, including AC00-04, were accepted by the user after
+[successful hosted push run 52318121240](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52318121240).
+Both operating-system jobs passed the clean-export and ordinary 11-test suites
+and all required quality/privacy/integrity steps. This is the completed baseline,
+not an instruction to rerun its historical audits.
+
+The existing candidate/redaction manifests and original receipts are immutable
+historical snapshots of that revision, not inventories of later mutable source.
+Their checksum verification remains reproducible against that pinned Git snapshot
+using the retained verifier. Do not refresh old digests to describe future changes.
+Current working and actual staged bytes use privacy plus structured validation:
+`python scripts/evidence_privacy.py --validate-formats` and, when staging is
+authorized, the same command with `--staged`. See the
+[publication policy](evidence_publication_policy.md) for the approved transition.
+
+Future evidence is one concise phase report, actual test results, relevant raw
+scientific data/trace links and direct CI/commit links. Sensitive originals remain
+private. No new per-command derivative ledger or whole-source checksum manifest
+is required by default. Dependency locks, justified immutable-evidence hashes and
+scientific dataset/release integrity remain required where relevant.
+
+All entries below are retained historical descriptions. Their former "current"
+scopes, pending statuses, A-I formats and refresh rules apply to those checkpoints;
+they do not override the active policy above. No prior failure or original hash
+claim is rewritten by this migration.
+
 ## Process-local pytest temporary-root remediation — 2026-12-28
 
 The latest authorization permits bounded temp diagnostics and retries, preserving

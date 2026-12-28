@@ -1,7 +1,7 @@
 # Smart City Sensor Coordinator
 
 **Author:** Atefeh Mohammadi Dinani  
-**Stage:** Phase 00 infrastructure and research planning; review pending.
+**Stage:** Phase 00 ACCEPTED at `c410191bab0a4e93269bb77729699e08e562598d`; Phase 01 not started.
 
 A local academic simulation investigating a formally specified five-state,
 synchronous-reactive sensor coordinator. Planned inputs are traffic, air quality

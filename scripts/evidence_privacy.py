@@ -392,9 +392,19 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--staged", action="store_true")
     parser.add_argument("--verify-manifests", action="store_true")
+    parser.add_argument(
+        "--validate-formats",
+        action="store_true",
+        help="screen privacy and validate structured evidence",
+    )
     args = parser.parse_args()
     files = candidate(args.staged)
-    findings = verify(files) if args.verify_manifests else screen(files)
+    if args.verify_manifests:
+        findings = verify(files)
+    else:
+        findings = screen(files)
+        if args.validate_formats:
+            findings += validate_formats(files)
     print(
         json.dumps(
             {

@@ -1,7 +1,7 @@
 # Phase acceptance criteria
 
 Normative criterion text below is preserved from Master Prompt 02. Phase 00 actual
-results and evidence are in the A-I phase report; this document defines the gates.
+results and evidence are in the phase report; this document defines the gates.
 Phases 01-13 are PLANNED and NOT STARTED; no acceptance or waiver is implied.
 All criteria are mandatory unless explicitly amended. Hosted CI pending is not PASS.
 

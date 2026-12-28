@@ -1,5 +1,24 @@
 # Phase status tracker
 
+## Current status — final approval and Lean v2.0 migration
+
+**Phase 00: ACCEPTED.** The user explicitly accepted all six AC00 criteria and
+closed Phase 00 at `c410191bab0a4e93269bb77729699e08e562598d`.
+[Hosted push run 52318121240](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52318121240)
+passed both Windows and Ubuntu jobs, including cache-free and ordinary 11-test
+suites, quality and privacy/integrity checks. AC00-04 is PASS. Do not reopen or
+repeat this completed verification because governance changes.
+
+The user approved implementation and local verification of the eleven-file
+Lean v2.0 migration only. No staging, commit, push or Phase 01 is authorized.
+The active process is NOT STARTED -> IN PROGRESS -> REVIEW PENDING -> ACCEPTED,
+with BLOCKED or REVISION REQUIRED when appropriate. Technical verification and
+explicit user acceptance remain distinct. All phases 01–13 remain NOT STARTED.
+
+The dated entries below preserve their original checkpoints and approval states;
+earlier references to "current", pending CI or blockers are historical and do not
+override this accepted closure or the latest authorization.
+
 ## Process-local temporary-root remediation — later authorization, 2026-12-28
 
 The user explicitly authorized bounded non-destructive temp diagnostics, unique
@@ -53,7 +72,7 @@ conditional authorization and final acceptance remain distinct.
 
 | Phase | Title | Process status | Accepted commit / evidence |
 |---|---|---|---|
-| 00 | Project Setup & Research Planning | CONDITIONALLY APPROVED; final verification pending | No final accepted phase revision; reports/phases/phase_00_privacy_remediation.md |
+| 00 | Project Setup & Research Planning | ACCEPTED | c410191bab0a4e93269bb77729699e08e562598d; hosted run 52318121240 |
 | 01 | Formal FSM Specification | NOT STARTED | None |
 | 02 | System Architecture & Communication Protocol | NOT STARTED | None |
 | 03 | MQTT Infrastructure & Sensor Simulation | NOT STARTED | None |

@@ -44,4 +44,4 @@ jobs:
       - name: Run infrastructure suite and quality checks
         run: python scripts/verify_phase00.py --output evidence/local/ci
       - name: Verify public candidate privacy and integrity
-        run: python scripts/evidence_privacy.py --verify-manifests
+        run: python scripts/evidence_privacy.py --validate-formats
