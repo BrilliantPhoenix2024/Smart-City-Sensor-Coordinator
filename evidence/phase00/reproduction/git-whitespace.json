@@ -1,0 +1,25 @@
+{
+  "command": [
+    "git",
+    "--git-dir=.git",
+    "--work-tree=.",
+    "diff",
+    "--check"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:50:48.684566+00:00",
+  "duration_seconds": 0.052298,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "hint: core.useBuiltinFSMonitor=true is deprecated;please set core.fsmonitor=true instead\nhint: Disable this message with \"git config advice.useCoreFSMonitorConfig false\"\n",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/reproduction/git-whitespace.json",
+    "original_sha256": "82424b26bcd6ecaa5ecd82eef1222d76a481bdf4a34aac13dfa0d0a9cf22f187",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

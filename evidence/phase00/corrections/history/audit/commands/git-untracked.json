@@ -1,0 +1,30 @@
+{
+  "command": [
+    "git",
+    "-c",
+    "core.fsmonitor=false",
+    "--git-dir=.git",
+    "--work-tree=.",
+    "--no-optional-locks",
+    "ls-files",
+    "--others",
+    "--exclude-standard",
+    "-z"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "recorded_utc": "2026-12-27T00:41:33.417496+00:00",
+  "duration_seconds": 0.035629,
+  "exit_code": 0,
+  "stdout": ".editorconfig\u0000.gitattributes\u0000.github/workflows/ci.yml\u0000.gitignore\u0000AGENTS.md\u0000CONTRIBUTING.md\u0000academic/demonstration/.gitkeep\u0000academic/examination/.gitkeep\u0000academic/presentation/.gitkeep\u0000academic/report/.gitkeep\u0000academic/study_guides/.gitkeep\u0000docs/acceptance_criteria.md\u0000docs/architecture/.gitkeep\u0000docs/decisions/ADR-0001-requirements-provenance.md\u0000docs/decisions/ADR-0002-python-tooling.md\u0000docs/decisions/README.md\u0000docs/environment.md\u0000docs/formal/.gitkeep\u0000docs/governance/Smart_City_Master_Prompt_01_Governance.md\u0000docs/governance/Smart_City_Master_Prompt_02_Phased_Roadmap.md\u0000docs/progress/phase_00_authorization.md\u0000docs/progress/phase_status.md\u0000docs/project_roadmap.md\u0000docs/protocols/.gitkeep\u0000docs/research_proposal.md\u0000docs/risk_register.md\u0000docs/sources.md\u0000docs/verification/evidence_index.md\u0000evidence/phase00/01-lock-generation.json\u0000evidence/phase00/02-create-environment.json\u0000evidence/phase00/03-install-locked-tools.json\u0000evidence/phase00/04-install-project.json\u0000evidence/phase00/05-fetch-validator.json\u0000evidence/phase00/06-create-reproduction.json\u0000evidence/phase00/07-initial-lint.json\u0000evidence/phase00/08-initial-format.json\u0000evidence/phase00/09-reproduction-tools.json\u0000evidence/phase00/10-text-check-initial.json\u0000evidence/phase00/11-main-suite.json\u0000evidence/phase00/12-reproduction-project.json\u0000evidence/phase00/13-main-corrected-suite.json\u0000evidence/phase00/14-reproduction-suite.json\u0000evidence/phase00/15-final-suite.json\u0000evidence/phase00/actionlint-tool.json\u0000evidence/phase00/baseline.json\u0000evidence/phase00/checks-corrected/environment.json\u0000evidence/phase00/checks-corrected/git-whitespace.json\u0000evidence/phase00/checks-corrected/pip-check.json\u0000evidence/phase00/checks-corrected/pytest.json\u0000evidence/phase00/checks-corrected/pytest.xml\u0000evidence/phase00/checks-corrected/repository-check.json\u0000evidence/phase00/checks-corrected/ruff-format.json\u0000evidence/phase00/checks-corrected/ruff-lint.json\u0000evidence/phase00/checks-corrected/summary.json\u0000evidence/phase00/checks-final/environment.json\u0000evidence/phase00/checks-final/git-whitespace.json\u0000evidence/phase00/checks-final/pip-check.json\u0000evidence/phase00/checks-final/pytest.json\u0000evidence/phase00/checks-final/pytest.xml\u0000evidence/phase00/checks-final/repository-check.json\u0000evidence/phase00/checks-final/ruff-format.json\u0000evidence/phase00/checks-final/ruff-lint.json\u0000evidence/phase00/checks-final/summary.json\u0000evidence/phase00/checks-initial/environment.json\u0000evidence/phase00/checks-initial/git-whitespace.json\u0000evidence/phase00/checks-initial/pip-check.json\u0000evidence/phase00/checks-initial/pytest.json\u0000evidence/phase00/checks-initial/pytest.xml\u0000evidence/phase00/checks-initial/repository-check.json\u0000evidence/phase00/checks-initial/ruff-format.json\u0000evidence/phase00/checks-initial/ruff-lint.json\u0000evidence/phase00/checks-initial/summary.json\u0000evidence/phase00/ci-static-validation.json\u0000evidence/phase00/dependency_sources.json\u0000evidence/phase00/document_audit.json\u0000evidence/phase00/file_manifest.json\u0000evidence/phase00/final_git.json\u0000evidence/phase00/reproduction/environment.json\u0000evidence/phase00/reproduction/git-whitespace.json\u0000evidence/phase00/reproduction/pip-check.json\u0000evidence/phase00/reproduction/pytest.json\u0000evidence/phase00/reproduction/pytest.xml\u0000evidence/phase00/reproduction/repository-check.json\u0000evidence/phase00/reproduction/ruff-format.json\u0000evidence/phase00/reproduction/ruff-lint.json\u0000evidence/phase00/reproduction/summary.json\u0000evidence/phase00/text_normalization.json\u0000experiments/figures/.gitkeep\u0000experiments/results/.gitkeep\u0000experiments/scenarios/.gitkeep\u0000experiments/scripts/.gitkeep\u0000infrastructure/mosquitto/.gitkeep\u0000pyproject.toml\u0000reports/phases/phase_00_report.md\u0000requirements-dev.in\u0000requirements-dev.lock\u0000scripts/check_repository.py\u0000scripts/fetch_actionlint.py\u0000scripts/lock_dependencies.py\u0000scripts/record_command.py\u0000scripts/snapshot_phase00.py\u0000scripts/verify_phase00.py\u0000src/smart_city/__init__.py\u0000tests/determinism/.gitkeep\u0000tests/formal/.gitkeep\u0000tests/integration/.gitkeep\u0000tests/resilience/.gitkeep\u0000tests/smoke/test_installed_package.py\u0000tests/unit/.gitkeep\u0000",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/commands/git-untracked.json",
+    "original_sha256": "7e22e58400280f390103df56d64b08fa26448be9efa16054bd441463e8468422",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

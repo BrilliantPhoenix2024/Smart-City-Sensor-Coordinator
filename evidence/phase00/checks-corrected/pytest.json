@@ -1,0 +1,25 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pytest",
+    "--junitxml",
+    "<REPOSITORY_ROOT>\\evidence\\phase00\\checks-corrected\\pytest.xml"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:50:16.688760+00:00",
+  "duration_seconds": 0.887187,
+  "exit_code": 0,
+  "stdout": "============================= test session starts =============================\nplatform win32 -- Python 3.13.16, pytest-9.2.0, pluggy-1.7.0\nrootdir: <REPOSITORY_ROOT>\nconfigfile: pyproject.toml\ntestpaths: tests\ncollected 1 item\n\ntests\\smoke\\test_installed_package.py .                                  [100%]\n\n- generated xml file: <REPOSITORY_ROOT>\\evidence\\phase00\\checks-corrected\\pytest.xml -\n============================== 1 passed in 0.31s ==============================\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/checks-corrected/pytest.json",
+    "original_sha256": "a78fccf189ad4865d07c3c6f057fdae7460449b8abb5eebc21cf19f7bf16c3d4",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

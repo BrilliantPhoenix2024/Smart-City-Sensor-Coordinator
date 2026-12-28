@@ -1,0 +1,23 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-28T14:14:21.044563+00:00",
+  "duration_seconds": 3.185803,
+  "exit_code": 0,
+  "stdout": "No broken requirements found.\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/d5e91f40780b406bb97f0abba522a28e",
+    "original_sha256": "ba847e50afc126e9573050fac5a6be727f1b4ad34c14c2036759305324296620",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

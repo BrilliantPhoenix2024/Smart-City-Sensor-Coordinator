@@ -1,0 +1,25 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "check",
+    "."
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-27T00:55:30.224729+00:00",
+  "duration_seconds": 0.128879,
+  "exit_code": 0,
+  "stdout": "All checks passed!\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/regression/checks/ruff-lint.json",
+    "original_sha256": "d05891ae500c0e37eb93028486072268a014fdfcee5583bc90ea64c65a32f4fd",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

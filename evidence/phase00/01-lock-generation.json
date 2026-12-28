@@ -1,0 +1,22 @@
+{
+  "command": [
+    "python",
+    "scripts/lock_dependencies.py"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:43:12.378278+00:00",
+  "duration_seconds": 11.656222,
+  "exit_code": 0,
+  "stdout": "Collecting pip==26.3.1 (from -r <REPOSITORY_ROOT>\\requirements-dev.in (line 2))\n  Downloading pip-26.3.1-py3-none-any.whl.metadata (4.6 kB)\nCollecting pytest==9.2.0 (from -r <REPOSITORY_ROOT>\\requirements-dev.in (line 3))\n  Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)\nCollecting ruff==0.17.8 (from -r <REPOSITORY_ROOT>\\requirements-dev.in (line 4))\n  Downloading ruff-0.17.8-py3-none-win_amd64.whl.metadata (21 kB)\nCollecting setuptools==84.2.1 (from -r <REPOSITORY_ROOT>\\requirements-dev.in (line 5))\n  Downloading setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)\nCollecting wheel==0.48.0 (from -r <REPOSITORY_ROOT>\\requirements-dev.in (line 6))\n  Downloading wheel-0.48.0-py3-none-any.whl.metadata (2.3 kB)\nCollecting colorama>=0.4 (from pytest==9.2.0->-r <REPOSITORY_ROOT>\\requirements-dev.in (line 3))\n  Downloading colorama-0.4.6-py2.py3-none-any.whl.metadata (17 kB)\nCollecting iniconfig>=2 (from pytest==9.2.0->-r <REPOSITORY_ROOT>\\requirements-dev.in (line 3))\n  Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)\nCollecting packaging>=24 (from pytest==9.2.0->-r <REPOSITORY_ROOT>\\requirements-dev.in (line 3))\n  Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)\nCollecting pluggy<2,>=1.6 (from pytest==9.2.0->-r <REPOSITORY_ROOT>\\requirements-dev.in (line 3))\n  Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)\nCollecting pygments>=2.15 (from pytest==9.2.0->-r <REPOSITORY_ROOT>\\requirements-dev.in (line 3))\n  Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)\nDownloading pip-26.3.1-py3-none-any.whl (2.0 MB)\n   ---------------------------------------- 2.0/2.0 MB 6.4 MB/s  0:00:00\nDownloading pytest-9.2.0-py3-none-any.whl (411 kB)\nDownloading ruff-0.17.8-py3-none-win_amd64.whl (10.5 MB)\n   ---------------------------------------- 10.5/10.5 MB 3.9 MB/s  0:00:02\nDownloading setuptools-84.2.1-py3-none-any.whl (876 kB)\n   ---------------------------------------- 876.3/876.3 kB 3.5 MB/s  0:00:00\nDownloading wheel-0.48.0-py3-none-any.whl (33 kB)\nDownloading pluggy-1.7.0-py3-none-any.whl (27 kB)\nDownloading colorama-0.4.6-py2.py3-none-any.whl (25 kB)\nDownloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)\nDownloading packaging-26.4-py3-none-any.whl (140 kB)\nDownloading pygments-2.21.0-py3-none-any.whl (1.3 MB)\n   ---------------------------------------- 1.3/1.3 MB 4.5 MB/s  0:00:00\nSaved .\\.cache\\lock-wheels\\pip-26.3.1-py3-none-any.whl\nSaved .\\.cache\\lock-wheels\\pytest-9.2.0-py3-none-any.whl\nSaved .\\.cache\\lock-wheels\\ruff-0.17.8-py3-none-win_amd64.whl\nSaved .\\.cache\\lock-wheels\\setuptools-84.2.1-py3-none-any.whl\nSaved .\\.cache\\lock-wheels\\wheel-0.48.0-py3-none-any.whl\nSaved .\\.cache\\lock-wheels\\pluggy-1.7.0-py3-none-any.whl\nSaved .\\.cache\\lock-wheels\\colorama-0.4.6-py2.py3-none-any.whl\nSaved .\\.cache\\lock-wheels\\iniconfig-2.3.1-py3-none-any.whl\nSaved .\\.cache\\lock-wheels\\packaging-26.4-py3-none-any.whl\nSaved .\\.cache\\lock-wheels\\pygments-2.21.0-py3-none-any.whl\nSuccessfully downloaded pip pytest ruff setuptools wheel pluggy colorama iniconfig packaging pygments\nLocked 10 resolved distributions; official wheel hashes verified.\n",
+  "stderr": "\n[notice] A new release of pip is available: 26.2.2 -> 26.3.1\n[notice] To update, run: python.exe -m pip install --upgrade pip\n",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/01-lock-generation.json",
+    "original_sha256": "1fed4c261915fd82be3e902e30e2ac7056eb992ff1b5e5ffd5841cc9efd64eb0",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

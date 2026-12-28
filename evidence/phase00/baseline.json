@@ -1,0 +1,106 @@
+{
+  "record_type": "Transcribed pre-edit tool observations and connector responses; not a new clean-worktree observation",
+  "user_date": "2026-12-21",
+  "user_timezone": "Asia/Tehran",
+  "approved_head": "ba5c296396b0acf82217fe6dfc6d599972d87469",
+  "local": {
+    "head": "ba5c296396b0acf82217fe6dfc6d599972d87469",
+    "branch": "main",
+    "pre_edit_status_porcelain": "",
+    "tracked_files": [
+      "README.md"
+    ],
+    "origin": "https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator.git"
+  },
+  "pre_edit_commands": [
+    [
+      "git",
+      "--git-dir=.git",
+      "--work-tree=.",
+      "--no-optional-locks",
+      "status",
+      "--porcelain=v1",
+      "--untracked-files=all"
+    ],
+    [
+      "git",
+      "--git-dir=.git",
+      "--work-tree=.",
+      "rev-parse",
+      "HEAD"
+    ],
+    [
+      "git",
+      "--git-dir=.git",
+      "--work-tree=.",
+      "branch",
+      "--show-current"
+    ],
+    [
+      "git",
+      "--git-dir=.git",
+      "--work-tree=.",
+      "remote",
+      "-v"
+    ]
+  ],
+  "remote": {
+    "method": "GitHub connector read-only fetch",
+    "repo_url": "https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator",
+    "default_branch": "main",
+    "visibility": "public",
+    "private": false,
+    "commit_query": "https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/commit/main",
+    "observed_sha": "ba5c296396b0acf82217fe6dfc6d599972d87469",
+    "comparison": "IDENTICAL",
+    "baseline_workflow_query": {
+      "tool": "fetch_commit_workflow_runs",
+      "repo_full_name": "BrilliantPhoenix2024/Smart-City-Sensor-Coordinator",
+      "commit_sha": "ba5c296396b0acf82217fe6dfc6d599972d87469",
+      "event_scope": "default push event",
+      "workflow_runs": []
+    }
+  },
+  "user_supplied_independent_observation": {
+    "ahead": 0,
+    "behind": 0,
+    "visibility": "PUBLIC",
+    "hosted_baseline_runs": "none returned"
+  },
+  "action_refs": {
+    "actions/checkout@v6": "d23441a48e516b6c34aea4fa41551a30e30af803",
+    "actions/setup-python@v6": "ece7cb06caefa5fff74198d8649806c4678c61a1",
+    "method": "GitHub connector fetch /commit/v6 for each official repository"
+  },
+  "governance_copies": [
+    {
+      "path": "docs/governance/Smart_City_Master_Prompt_01_Governance.md",
+      "source": "<REPOSITORY_ROOT>-Docs\\Smart_City_Master_Prompt_01_Governance.md",
+      "sha256": "294692f7eb0257d6f1ca04bfeab98fdd884c663d0abd09ebd7aa4a5616541c36",
+      "byte_identical": true
+    },
+    {
+      "path": "docs/governance/Smart_City_Master_Prompt_02_Phased_Roadmap.md",
+      "source": "<REPOSITORY_ROOT>-Docs\\Smart_City_Master_Prompt_02_Phased_Roadmap.md",
+      "sha256": "53d56840a38478612e80092b072453ee89547f961eff60eb12ea4ebffae4b996",
+      "byte_identical": true
+    }
+  ],
+  "limitations": [
+    "Remote query is a point-in-time observation, not an ongoing synchronization guarantee.",
+    "User reported ahead/behind 0/0; matching live remote and local main SHA reconfirmed before edits.",
+    "Initial shell PyPI socket access failed with WinError 10013; approved escalated read/download then succeeded.",
+    "One initial workflow connector request used the wrong parameter name and failed schema validation; corrected repo_full_name request returned an empty push-event run list.",
+    "Git ownership errors on ordinary commands were avoided by specifying explicit git-dir/work-tree, without changing global or repository Git configuration."
+  ],
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/baseline.json",
+    "original_sha256": "e80fcb3e2b796bb5a8166d19834f817e96bcd6f0d194e129be6ad4c26f43b553",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

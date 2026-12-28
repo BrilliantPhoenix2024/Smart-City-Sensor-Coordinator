@@ -1,0 +1,28 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "install",
+    "--no-index",
+    "--no-build-isolation",
+    "--no-deps",
+    "."
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-27T00:53:42.234603+00:00",
+  "duration_seconds": 8.872849,
+  "exit_code": 0,
+  "stdout": "Processing .\\.\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: smart-city-sensor-coordinator\n  Building wheel for smart-city-sensor-coordinator (pyproject.toml): started\n  Building wheel for smart-city-sensor-coordinator (pyproject.toml): finished with status 'done'\n  Created wheel for smart-city-sensor-coordinator: filename=smart_city_sensor_coordinator-0.0.0-py3-none-any.whl size=3209 sha256=487736fb75e82ce670634c8a20c48ef6e751dad5b10ff4263d862f0d6538bceb\n  Stored in directory: <TEMP_ROOT>\\pip-ephem-wheel-cache-nwb863fb\\wheels\\0b\\98\\e7\\b8062c5d1f194ba0bee93a7aa96c5d269f0dad7c57d046c866\nSuccessfully built smart-city-sensor-coordinator\nInstalling collected packages: smart-city-sensor-coordinator\nSuccessfully installed smart-city-sensor-coordinator-0.0.0\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/fresh-environment/06-install-project.json",
+    "original_sha256": "492d64f1819d50c691e27d1a4028925c66bfda4aba0c9c4634cd2a7f2ff2cd6c",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

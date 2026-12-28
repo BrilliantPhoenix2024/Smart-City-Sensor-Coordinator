@@ -1,0 +1,17 @@
+{
+  "recorded_utc": "2026-12-27T00:52:22.195861+00:00",
+  "target": "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403",
+  "base_executable": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+  "unique_name_source": "uuid4",
+  "reuse_or_clear": false,
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/fresh-environment/plan.json",
+    "original_sha256": "d8c7937b0f95fca2ad578562cd8dee99250dc17f12da021870ed22f1e1675169",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

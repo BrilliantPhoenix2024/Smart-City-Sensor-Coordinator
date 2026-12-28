@@ -1,0 +1,92 @@
+# Evidence index and retention proposal
+
+## Approved public publication layer — 2026-12-28
+
+The user approved **Private Original Evidence + Sanitized Public Evidence** for all
+phases. Follow `evidence_publication_policy.md`. Original raw bytes and manifests
+are now held in restricted private custody outside Git; their public counterparts
+are explicitly classified derivatives, not unchanged originals. Earlier claims
+about raw records being present at public relative paths describe the historical
+candidate and must be read with this dated publication revision.
+
+| Current publication evidence | Purpose |
+|---|---|
+| evidence/public/private_archive_receipt.json | Non-sensitive custody/completeness/access-control/hash verification receipt |
+| evidence/public/redaction_manifest.json | Original identifiers/hashes, public derivative hashes, categories and meaning assessment; no sensitive mappings |
+| evidence/public/candidate_manifest.json | Sole current public candidate byte inventory; self excluded, redaction manifest included |
+| evidence/public/verification/ | New privacy-safe local regression and publication evidence |
+| reports/phases/phase_00_privacy_remediation.md | Findings, authorized actions, checks, limitations and gate conclusion |
+| evidence/public/format_remediation.json | Original/previous/corrected digests, XML semantic round trips and reversible sanitized-text representations; superseded bytes privately preserved |
+| evidence/public/verification-format/ | Actual regression and quality checks after the user's format-aware remediation authorization |
+| reports/phases/phase_00_format_remediation.md | XML defect root cause, corrective scope, lossless whitespace, checks and pre-commit limitations |
+
+Historical `file_manifest.json`, inventory and hash receipts refer to private
+original bytes; their publication metadata states that scope. They must not be
+used to verify the sanitized current files. Public placeholder bindings preserve
+the target-absence/creation relationship, while exact private paths remain in
+custody only. No scientific requirement, outcome, failure or approval is invented.
+
+Evidence is scoped to the current uncommitted Phase 00 candidate on the approved
+baseline. No accepted phase commit exists. Updated 2026-12-27 for the explicitly
+authorized C00-01/C00-02 corrections; the prior index is archived byte-for-byte
+under `evidence/phase00/corrections/history/project/`. Phase 00 remains REVIEW
+PENDING. See the current phase and corrective-action reports for results.
+
+| Evidence ID | Location | Purpose |
+|---|---|---|
+| EV00-AUTH | docs/progress/phase_00_authorization.md | Faithful user-authorization record |
+| EV00-BASE | evidence/phase00/baseline.json | Original pre-edit record, unchanged; its historical event-scope label is superseded by the dated C00-01 erratum below |
+| EV00-DEPS | evidence/phase00/dependency_sources.json; requirements-dev.lock | Exact tools, transitive versions, metadata and wheel hashes |
+| EV00-INSTALL | evidence/phase00/01-lock-generation.json through numbered installation records | Actual setup commands/output/exit status, including qualifications |
+| EV00-CHECKS | evidence/phase00/checks-final/ | Main venv tests, lint, formatting, dependency/text/Git checks and environment |
+| EV00-REPRO | evidence/phase00/reproduction/ plus numbered reproduction installation records | Second clean same-host environment; not another machine/platform |
+| EV00-CI | evidence/phase00/actionlint-tool.json; evidence/phase00/ci-static-validation.json | Validator provenance/checksum and static workflow result |
+| EV00-REVIEW | evidence/phase00/final_git.json; evidence/phase00/file_manifest.json | Historical pre-correction candidate snapshot; retained, not a current-candidate manifest |
+| EV00-REPORT | reports/phases/phase_00_report.md | Mandatory A-I report and acceptance matrix |
+| EV00-CORR-AUTH | docs/progress/phase_00_corrections_authorization.md | Exact authorized correction scope and mandatory stopping condition |
+| EV00-CORR-HISTORY | evidence/phase00/corrections/history/archive_receipt.json | Byte-preserved report/index/environment/tracker versions and independent-audit artifacts with source hashes |
+| EV00-CORR-ERRATUM | docs/verification/phase_00_ci_query_erratum.md | Dated correction of unsupported historical push-event attribution; original record remains unchanged |
+| EV00-CORR-PUSH | evidence/phase00/corrections/push_query.json | New read-only explicit event=push request, UTC timestamps, complete response/error state and limits; empty is not CI success |
+| EV00-CORR-FRESH | evidence/phase00/corrections/fresh-environment/ | Unique target plan, pre-creation absence/OS/Python command, creation, isolation, wheel hashes, sequential hash-enforced installs and full checks |
+| EV00-CORR-REGRESSION | evidence/phase00/corrections/regression/ | Post-correction Phase 00 regression, static CI and scope/requirements checks |
+| EV00-CORR-REVIEW | evidence/phase00/corrections/final_git.json; evidence/phase00/corrections/file_manifest.json | Corrective candidate's current Git inventory and bytes, separate from historical snapshots |
+| EV00-CORR-REPORT | reports/phases/phase_00_corrective_actions.md | Findings/root causes, authorized actions, files/commands, before-after acceptance and recommendation |
+
+## Historical interpretation and current closure
+
+The original connector request omitted `event`; omission at a connector does not
+establish that the underlying API query was unfiltered, and does not establish an
+explicit push filter. Read EV00-BASE with EV00-CORR-ERRATUM. The new push query is
+new evidence and must not be retroactively substituted for the old request.
+Earlier failed attempts, audit findings and original approvals remain history.
+
+The original two environments and their setup logs are retained. The third venv
+has a UUID-based path and a recorded nonexistence precondition; this establishes
+fresh creation for the new run without inventing retrospective evidence for the
+old runs. All environments use the same host, so no cross-platform inference is
+permitted. AC00-04 remains PARTIAL until actual successful hosted candidate CI
+is independently verified. An approval recommendation is not user approval.
+
+## Proposed retention and integrity policy
+
+Retain small text records, source/configuration, tool-source metadata, commands,
+exit codes, failed attempts, raw scientific results and analysis scripts under
+version control after separate approval to commit. Do not retain secrets,
+environment-variable dumps, account payloads, venvs, caches or uncontrolled large
+artifacts. `.cache/lock-wheels` and validator binaries are ignored and disposable.
+`evidence/local/` is for repeat runs, not silent replacement of reviewed records.
+Large datasets/release assets require an explicit retention/distribution decision
+before collection or publication. This proposal awaits Phase 00 review (DEC-15).
+
+Each verification run uses a new directory and records command array, cwd, UTC
+timestamp, monotonic duration, stdout/stderr and exit code. Generated pytest XML
+may use platform-native line endings and is treated as raw tool evidence, not
+hand-normalized result content. Preserve failures and annotate corrections.
+Checksums identify actual bytes, not correctness or user approval. The final file
+manifest excludes itself to avoid self-reference, ignored caches and virtual
+environments. It identifies copied governance source bytes and the uncommitted
+candidate; a later commit requires a fresh approved index/worktree check.
+
+Claims must use VERIFIED (with environment/evidence), PARTIAL, NOT VERIFIED,
+FAILED, PLANNED, NOT APPLICABLE or BLOCKED. Formal verification, experiments,
+coverage and hosted CI must never be inferred from scaffold smoke checks.

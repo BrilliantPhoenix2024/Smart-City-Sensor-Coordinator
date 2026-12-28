@@ -1,0 +1,23 @@
+{
+  "classification": "sanitized_public_text_derivative",
+  "original_id": "generated/3067e1561ea648f6b45857ad0bd3d58f",
+  "original_sha256": "e88079c523b956dfa6c9829513760ccd1c20d3b9228d83210f0e7d6c6f599892",
+  "public_sha256": "52a9d142570756994c2fa6beee5d0be5ab9c47efb451a0983cb0462d5418a185",
+  "categories": [
+    "host_identifier"
+  ],
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/bd6493d4bbe54e18a23fcdf83f43e029",
+    "original_sha256": "0bbc6d3794d3040defa4b06eb3f2c80f3d321fb789333bb716060b12b396e0ff",
+    "redaction_categories": [],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  },
+  "previous_public_sha256": "97ae795bbf407515b270e93ac96f6044cd29569b24e2303c115030e9597d2c36",
+  "format_revision": {
+    "authority": "Format-aware remediation authorization",
+    "XML_semantic_round_trip": true,
+    "meaningful_whitespace": "Lossless numeric references",
+    "previous_receipt_retained_privately": true
+  }
+}

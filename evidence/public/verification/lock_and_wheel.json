@@ -1,0 +1,22 @@
+{
+  "command": [
+    "<PYTHON_BASE>\\python.exe",
+    "scripts/verify_fresh_environment.py",
+    "--wheel-check"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-28T09:22:15.011284+00:00",
+  "duration_seconds": 1.058593,
+  "exit_code": 0,
+  "stdout": "{\n  \"recorded_utc\": \"2026-12-28T09:22:16.037344+00:00\",\n  \"wheels\": [\n    {\n      \"name\": \"colorama\",\n      \"version\": \"0.4.6\",\n      \"wheel\": \"colorama-0.4.6-py2.py3-none-any.whl\",\n      \"sha256\": \"4f1d9991f5acc0ca119f9d443620b77f9d6b33703e51011c16baf57afb285fc6\",\n      \"matches_source_receipt_and_lock\": true\n    },\n    {\n      \"name\": \"iniconfig\",\n      \"version\": \"2.3.1\",\n      \"wheel\": \"iniconfig-2.3.1-py3-none-any.whl\",\n      \"sha256\": \"9121e2c1fdb355232495be3194c8dfe87ccc2d5dee45947b78e68f499790d7a7\",\n      \"matches_source_receipt_and_lock\": true\n    },\n    {\n      \"name\": \"packaging\",\n      \"version\": \"26.4\",\n      \"wheel\": \"packaging-26.4-py3-none-any.whl\",\n      \"sha256\": \"81383611a09c1bc0b08b76e0fd5829d7c6824c65b27a6aee339da133f4233ea2\",\n      \"matches_source_receipt_and_lock\": true\n    },\n    {\n      \"name\": \"pip\",\n      \"version\": \"26.3.1\",\n      \"wheel\": \"pip-26.3.1-py3-none-any.whl\",\n      \"sha256\": \"5a08f47025d7d2502ca1434017098ba9ad26ab253cbfde8065aa4accc0d22afb\",\n      \"matches_source_receipt_and_lock\": true\n    },\n    {\n      \"name\": \"pluggy\",\n      \"version\": \"1.7.0\",\n      \"wheel\": \"pluggy-1.7.0-py3-none-any.whl\",\n      \"sha256\": \"7dd7b0d8832ba3cb632c306926ded123429211b83641b35dc5c41ad2d34f9bec\",\n      \"matches_source_receipt_and_lock\": true\n    },\n    {\n      \"name\": \"pygments\",\n      \"version\": \"2.21.0\",\n      \"wheel\": \"pygments-2.21.0-py3-none-any.whl\",\n      \"sha256\": \"2363c69b61c4a97c838da3b130dcd6468f4848992b21a82f2a63ec34377137d9\",\n      \"matches_source_receipt_and_lock\": true\n    },\n    {\n      \"name\": \"pytest\",\n      \"version\": \"9.2.0\",\n      \"wheel\": \"pytest-9.2.0-py3-none-any.whl\",\n      \"sha256\": \"07acdcf88ec174f907dc01af70bf52d49b014bbab03faeeade31c96b18c2e588\",\n      \"matches_source_receipt_and_lock\": true\n    },\n    {\n      \"name\": \"ruff\",\n      \"version\": \"0.17.8\",\n      \"wheel\": \"ruff-0.17.8-py3-none-win_amd64.whl\",\n      \"sha256\": \"8113402adfdac5d658656755bc8c56f457d28a9396aa6668c97d14df7f6a46d2\",\n      \"matches_source_receipt_and_lock\": true\n    },\n    {\n      \"name\": \"setuptools\",\n      \"version\": \"84.2.1\",\n      \"wheel\": \"setuptools-84.2.1-py3-none-any.whl\",\n      \"sha256\": \"ca140b45d5325a9478f880e351484f62fef15f336462e449ca0c03c873d589c2\",\n      \"matches_source_receipt_and_lock\": true\n    },\n    {\n      \"name\": \"wheel\",\n      \"version\": \"0.48.0\",\n      \"wheel\": \"wheel-0.48.0-py3-none-any.whl\",\n      \"sha256\": \"3217dcc807155e45db462d7ef2431f5ddda0d7273b700d05a67b271ceb1287ab\",\n      \"matches_source_receipt_and_lock\": true\n    }\n  ],\n  \"all_valid\": true,\n  \"scope\": \"Recorded official metadata and unchanged lock\"\n}\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/32518151900d42b8b943d0ef34ed0395",
+    "original_sha256": "3bc05a32975295a67a102b673865e03c405af810d30468a6798e45c02d991585",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

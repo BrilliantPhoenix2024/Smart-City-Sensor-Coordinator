@@ -1,0 +1,69 @@
+{
+  "captured_utc": "2026-12-21T15:50:45.243964+00:00",
+  "user_timezone": "Asia/Tehran",
+  "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "<REPOSITORY_ROOT>\\.venv-repro\\Scripts\\python.exe",
+  "prefix": "<REPOSITORY_ROOT>\\.venv-repro",
+  "base_prefix": "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "machine": "AMD64",
+  "processor": "<MACHINE_DETAIL>",
+  "cpu_count": 8,
+  "packages": [
+    {
+      "name": "colorama",
+      "version": "0.4.6"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4"
+    },
+    {
+      "name": "pip",
+      "version": "26.3.1"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0"
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0"
+    },
+    {
+      "name": "ruff",
+      "version": "0.17.8"
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1"
+    },
+    {
+      "name": "smart-city-sensor-coordinator",
+      "version": "0.0.0"
+    },
+    {
+      "name": "wheel",
+      "version": "0.48.0"
+    }
+  ],
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/reproduction/environment.json",
+    "original_sha256": "a0d44b4cb778b812808b1fc0c7338b918241f673f8dfadedca0e4527991193f8",
+    "redaction_categories": [
+      "private_path_root",
+      "unnecessary_machine_detail"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

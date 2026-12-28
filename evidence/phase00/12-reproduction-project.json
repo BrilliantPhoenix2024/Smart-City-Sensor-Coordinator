@@ -1,0 +1,28 @@
+{
+  "command": [
+    ".venv-repro\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "install",
+    "--no-index",
+    "--no-build-isolation",
+    "--no-deps",
+    "."
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:50:07.143398+00:00",
+  "duration_seconds": 3.628324,
+  "exit_code": 0,
+  "stdout": "Processing .\\.\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: smart-city-sensor-coordinator\n  Building wheel for smart-city-sensor-coordinator (pyproject.toml): started\n  Building wheel for smart-city-sensor-coordinator (pyproject.toml): finished with status 'done'\n  Created wheel for smart-city-sensor-coordinator: filename=smart_city_sensor_coordinator-0.0.0-py3-none-any.whl size=3209 sha256=33c20561c564b74fd864282433ad62273aa2340908e9f2672eae5b7e5b450732\n  Stored in directory: <TEMP_ROOT>\\pip-ephem-wheel-cache-ppta7e5l\\wheels\\0b\\98\\e7\\b8062c5d1f194ba0bee93a7aa96c5d269f0dad7c57d046c866\nSuccessfully built smart-city-sensor-coordinator\nInstalling collected packages: smart-city-sensor-coordinator\nSuccessfully installed smart-city-sensor-coordinator-0.0.0\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/12-reproduction-project.json",
+    "original_sha256": "4bfcf5200de73fdda9f6fe09d5f860efd893490ee567958ed1b294647dcffbdc",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "scripts/verify_phase00.py",
+    "--output",
+    "evidence/public/verification-final"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-28T09:22:09.469235+00:00",
+  "duration_seconds": 3.728865,
+  "exit_code": 0,
+  "stdout": "<REPOSITORY_ROOT>\\evidence\\public\\verification-final\\pytest.json: exit 0\n============================= test session starts =============================\nplatform win32 -- Python 3.13.16, pytest-9.2.0, pluggy-1.7.0\nrootdir: <REPOSITORY_ROOT>\nconfigfile: pyproject.toml\ntestpaths: tests\ncollected 4 items\n\ntests\\smoke\\test_installed_package.py .                                  [ 25%]\ntests\\unit\\test_evidence_privacy.py ...                                  [100%]\n\n- generated xml file: <REPOSITORY_ROOT>\\evidence\\public\\verification-final\\pytest.xml -\n============================== 4 passed in 0.40s ==============================\n<REPOSITORY_ROOT>\\evidence\\public\\verification-final\\ruff-lint.json: exit 0\nAll checks passed!\n<REPOSITORY_ROOT>\\evidence\\public\\verification-final\\ruff-format.json: exit 0\n40 files already formatted\n<REPOSITORY_ROOT>\\evidence\\public\\verification-final\\pip-check.json: exit 0\nNo broken requirements found.\n<REPOSITORY_ROOT>\\evidence\\public\\verification-final\\repository-check.json: exit 0\nInspected 236 reviewable repository files (Git ignored caches excluded).\nText/link errors: 0\n<REPOSITORY_ROOT>\\evidence\\public\\verification-final\\git-whitespace.json: exit 0\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/51b27832663b4f0ebdc424c5faf69ee0",
+    "original_sha256": "0802afbfe722cc48151773bd3007801cc304b01cdad3da007dc35c89c06d79fd",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

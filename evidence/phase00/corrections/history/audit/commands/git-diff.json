@@ -1,0 +1,29 @@
+{
+  "command": [
+    "git",
+    "-c",
+    "core.fsmonitor=false",
+    "--git-dir=.git",
+    "--work-tree=.",
+    "--no-optional-locks",
+    "diff",
+    "--",
+    "README.md"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "recorded_utc": "2026-12-27T00:41:33.502419+00:00",
+  "duration_seconds": 0.046362,
+  "exit_code": 0,
+  "stdout": "diff --git a/README.md b/README.md\nindex 16e44aa..00ff027 100644\n--- a/README.md\n+++ b/README.md\n@@ -1 +1,76 @@\n-\"# Smart-City-Sensor-Coordinator\" \n+# Smart City Sensor Coordinator\n+\n+**Author:** Atefeh Mohammadi Dinani  \n+**Stage:** Phase 00 infrastructure and research planning; review pending.\n+\n+A local academic simulation investigating a formally specified five-state,\n+synchronous-reactive sensor coordinator. Planned inputs are traffic, air quality\n+and noise messages over MQTT; planned output is a unified REST city status.\n+No sensor, FSM, MQTT application, coordinator or API behaviour is implemented yet.\n+\n+## Requirements and governance\n+\n+[Research baseline](docs/research_proposal.md) preserves the user-confirmed working\n+requirements and all six mandatory deliverables. It is not an independently\n+authenticated or verbatim university proposal.\n+\n+- [Fourteen-phase roadmap](docs/project_roadmap.md)\n+- [Acceptance criteria](docs/acceptance_criteria.md)\n+- [Phase tracker](docs/progress/phase_status.md)\n+- [Decision log and unresolved specifications](docs/decisions/README.md)\n+- [Phase 00 report](reports/phases/phase_00_report.md)\n+- [Evidence index](docs/verification/evidence_index.md)\n+- [Contribution and approval rules](CONTRIBUTING.md)\n+\n+## Phase 00 environment\n+\n+Target Python: **CPython 3.13.x** (`>=3.13,<3.14`). Local verification uses\n+3.13.16 on Windows x64. Other interpreters and platforms remain unverified until\n+actual executions are recorded. No global Python packages need to be changed.\n+Runtime dependencies are intentionally empty. Development and build dependencies,\n+including transitive packages and pip, are pinned with distribution hashes in\n+`requirements-dev.lock`. See [environment details](docs/environment.md).\n+\n+From the repository root in PowerShell, with Python 3.13 on PATH:\n+\n+```powershell\n+python --version\n+python -m venv .venv\n+.\\.venv\\Scripts\\python.exe -m pip install --only-binary=:all: --require-hashes -r requirements-dev.lock\n+.\\.venv\\Scripts\\python.exe -m pip install --no-build-isolation --no-deps .\n+.\\.venv\\Scripts\\python.exe scripts/verify_phase00.py --output evidence/local/phase00\n+```\n+\n+The verification runner executes the complete current pytest suite, Ruff lint and\n+format checks, dependency consistency and repository text/documentation checks.\n+It records command output and exit codes. A nonzero exit means review is needed.\n+Individual checks:\n+\n+```powershell\n+.\\.venv\\Scripts\\python.exe -m pytest\n+.\\.venv\\Scripts\\python.exe -m ruff check .\n+.\\.venv\\Scripts\\python.exe -m ruff format --check .\n+.\\.venv\\Scripts\\python.exe -m pip check\n+```\n+\n+For Linux CI, replace the executable path with `.venv/bin/python`. This is a\n+configured CI target, not a verified Linux execution. Initial installation needs\n+PyPI network access. No broker or application run command exists in Phase 00.\n+\n+## Repository layout\n+\n+`src/smart_city/` contains only an importable package marker. `tests/smoke/`\n+checks the installed distribution outside the source tree. `docs/` holds research,\n+governance and future specification locations; `experiments/`, `academic/` and\n+`infrastructure/` reserve future output locations without implemented features.\n+`scripts/` contains infrastructure verification tools. `evidence/phase00/` stores\n+reviewable records, and `reports/phases/` stores phase reports.\n+\n+## Scientific and publication limits\n+\n+Publication on incomplete slots, timeout/recovery rules and protocol choices\n+remain open. No measurements, determinism results or correctness proof exist yet.\n+The existing GitHub repository is public; visibility must remain unchanged.\n+No license has been selected. Do not infer a reuse license from public access.\n+Staging, committing, pushing, releases and the next phase require separate,\n+explicit authorization.\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/commands/git-diff.json",
+    "original_sha256": "040928ccecaaffcde1dd4a269f5ed7dad3c8d9dfca02111e8997df0179c330c7",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

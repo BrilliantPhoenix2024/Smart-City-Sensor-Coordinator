@@ -1,0 +1,24 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "check"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:49:52.084956+00:00",
+  "duration_seconds": 0.912316,
+  "exit_code": 0,
+  "stdout": "No broken requirements found.\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/checks-initial/pip-check.json",
+    "original_sha256": "c76d6953d8ae052434dc77d68056775c53f7f8db0b7928051c1b393c138c19da",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

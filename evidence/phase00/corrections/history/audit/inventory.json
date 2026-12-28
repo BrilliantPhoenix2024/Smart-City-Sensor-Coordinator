@@ -1,0 +1,789 @@
+{
+  "tracked": [
+    "README.md"
+  ],
+  "modified": [
+    "README.md"
+  ],
+  "untracked_count": 109,
+  "files": [
+    {
+      "path": ".editorconfig",
+      "status": "untracked",
+      "bytes": 213,
+      "lines": 15,
+      "sha256": "b06037a62b6cfe56dc7cfee18a89cee58568f8cc43c0b2629454d79bcde7252c"
+    },
+    {
+      "path": ".gitattributes",
+      "status": "untracked",
+      "bytes": 128,
+      "lines": 8,
+      "sha256": "0b98491add09745050bbe9cae97b61a19384d07d2d56ede58ee92b71643ad708"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "status": "untracked",
+      "bytes": 1490,
+      "lines": 43,
+      "sha256": "de03491e04105164ea25ccae1e4d70fd19e98398967cf3e5b352a8917586c58a"
+    },
+    {
+      "path": ".gitignore",
+      "status": "untracked",
+      "bytes": 191,
+      "lines": 18,
+      "sha256": "8dd735c40fe99104c3fdc5599b23ee21b18e343c0304b95bf76948cc9ae70a2d"
+    },
+    {
+      "path": "AGENTS.md",
+      "status": "untracked",
+      "bytes": 664,
+      "lines": 11,
+      "sha256": "e6f03b6c23e199be1e241b046123a4b667728fb89cd0c55cc389712197a95686"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "status": "untracked",
+      "bytes": 2481,
+      "lines": 39,
+      "sha256": "e80b5c3e0eec050560550b249b6fb43fd612290e109782e3bea912725819e328"
+    },
+    {
+      "path": "README.md",
+      "status": "modified tracked",
+      "bytes": 3607,
+      "lines": 76,
+      "sha256": "5436aae02664557ac69fa7bf77d524afc068cf4423d90e12794d461cd033b19f"
+    },
+    {
+      "path": "academic/demonstration/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "academic/examination/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "academic/presentation/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "academic/report/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "academic/study_guides/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/acceptance_criteria.md",
+      "status": "untracked",
+      "bytes": 10685,
+      "lines": 137,
+      "sha256": "61f76722e8acc8fc303ce45cf33485f9f24d5d9683eac41e11d22bce37f543dd"
+    },
+    {
+      "path": "docs/architecture/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/decisions/ADR-0001-requirements-provenance.md",
+      "status": "untracked",
+      "bytes": 1136,
+      "lines": 23,
+      "sha256": "b79b855dce8322e5341fc1a6146ac0914dd47eb909f40ec4413cee4ea020e666"
+    },
+    {
+      "path": "docs/decisions/ADR-0002-python-tooling.md",
+      "status": "untracked",
+      "bytes": 2133,
+      "lines": 40,
+      "sha256": "d7fb3666df96375d1004eb002fbcdccc4fab1c188b9ca9773b38ea3703796447"
+    },
+    {
+      "path": "docs/decisions/README.md",
+      "status": "untracked",
+      "bytes": 3900,
+      "lines": 48,
+      "sha256": "747bd52df985287ce9b8772ff67ae4a15fc0042b73385c670f63b8fa29eb1813"
+    },
+    {
+      "path": "docs/environment.md",
+      "status": "untracked",
+      "bytes": 4202,
+      "lines": 72,
+      "sha256": "c1bee97a8ea889407b018a35bbdb05b236ecf8f1e65f6a0b0c3949403f008107"
+    },
+    {
+      "path": "docs/formal/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/governance/Smart_City_Master_Prompt_01_Governance.md",
+      "status": "untracked",
+      "bytes": 19390,
+      "lines": 137,
+      "sha256": "294692f7eb0257d6f1ca04bfeab98fdd884c663d0abd09ebd7aa4a5616541c36"
+    },
+    {
+      "path": "docs/governance/Smart_City_Master_Prompt_02_Phased_Roadmap.md",
+      "status": "untracked",
+      "bytes": 39336,
+      "lines": 397,
+      "sha256": "53d56840a38478612e80092b072453ee89547f961eff60eb12ea4ebffae4b996"
+    },
+    {
+      "path": "docs/progress/phase_00_authorization.md",
+      "status": "untracked",
+      "bytes": 2011,
+      "lines": 32,
+      "sha256": "eacd1d5af8b4c8a3e488185a772b36bd7ff7bd9af1b0de90f288560d7c0938e9"
+    },
+    {
+      "path": "docs/progress/phase_status.md",
+      "status": "untracked",
+      "bytes": 1872,
+      "lines": 31,
+      "sha256": "c4246ad53b8e98e82fadafcf33b7d3e79b9c96349ad341b7fb79884f03e0ebff"
+    },
+    {
+      "path": "docs/project_roadmap.md",
+      "status": "untracked",
+      "bytes": 3270,
+      "lines": 42,
+      "sha256": "43ab8ea34cdf4e6556092520f8a802f4245abad05c5a6aea71d5dc83a804f41a"
+    },
+    {
+      "path": "docs/protocols/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/research_proposal.md",
+      "status": "untracked",
+      "bytes": 7483,
+      "lines": 112,
+      "sha256": "9c40196ebcd88247feafa311602d6103dceab8380ba3ac94e10aa38148a553d3"
+    },
+    {
+      "path": "docs/risk_register.md",
+      "status": "untracked",
+      "bytes": 2887,
+      "lines": 23,
+      "sha256": "e6def286f2e177885a133ee941efc585a08d64a8ef47fefe495e0228a6883af4"
+    },
+    {
+      "path": "docs/sources.md",
+      "status": "untracked",
+      "bytes": 2945,
+      "lines": 28,
+      "sha256": "4a16e756ef9a033c7987d6cea70a701dccc8ea13b69f11f7eaa1ff05ba568f15"
+    },
+    {
+      "path": "docs/verification/evidence_index.md",
+      "status": "untracked",
+      "bytes": 3027,
+      "lines": 40,
+      "sha256": "0462a15efd8fcf8fcf4c6c6582cacab7170fbaf7a54ba9f1de8d0407b08fb7d7"
+    },
+    {
+      "path": "evidence/phase00/01-lock-generation.json",
+      "status": "untracked",
+      "bytes": 4218,
+      "lines": 12,
+      "sha256": "1fed4c261915fd82be3e902e30e2ac7056eb992ff1b5e5ffd5841cc9efd64eb0"
+    },
+    {
+      "path": "evidence/phase00/02-create-environment.json",
+      "status": "untracked",
+      "bytes": 295,
+      "lines": 14,
+      "sha256": "51fd4851a2975f4f546d5d4d346736947c1e06542c67a4575cacf59807f616d2"
+    },
+    {
+      "path": "evidence/phase00/03-install-locked-tools.json",
+      "status": "untracked",
+      "bytes": 2042,
+      "lines": 21,
+      "sha256": "2bd7bc1cda9cc9922c1cb0ccf94f65c777d0449d1b062fa3c39ea412a382c7c4"
+    },
+    {
+      "path": "evidence/phase00/04-install-project.json",
+      "status": "untracked",
+      "bytes": 1590,
+      "lines": 18,
+      "sha256": "3a2d19ae8ce9287943c3782228cf4fdaada14920e67f08829d00f9112f1a8aa6"
+    },
+    {
+      "path": "evidence/phase00/05-fetch-validator.json",
+      "status": "untracked",
+      "bytes": 444,
+      "lines": 12,
+      "sha256": "982b1cfb41818e60e8a59019668803caf5a4737e318cd2df8c94b3ab3a75337e"
+    },
+    {
+      "path": "evidence/phase00/06-create-reproduction.json",
+      "status": "untracked",
+      "bytes": 301,
+      "lines": 14,
+      "sha256": "25692fca5635a7e81e45013048deea5d53bd677019d10fb7b18e8c08eec0673e"
+    },
+    {
+      "path": "evidence/phase00/07-initial-lint.json",
+      "status": "untracked",
+      "bytes": 2495,
+      "lines": 15,
+      "sha256": "1188842fb86335e43c3f1054dddaae978b8ad331b8362cda14e006886d1b68ad"
+    },
+    {
+      "path": "evidence/phase00/08-initial-format.json",
+      "status": "untracked",
+      "bytes": 9854,
+      "lines": 16,
+      "sha256": "6edde3eb569b241ca3e6874f5a61fdd3a4287f395ee11bfdb62d79eca9c4962a"
+    },
+    {
+      "path": "evidence/phase00/09-reproduction-tools.json",
+      "status": "untracked",
+      "bytes": 2048,
+      "lines": 21,
+      "sha256": "63ffaa14c81e4287b1ba16268d7d67ba60413dc9ac9ee97869348f4f127d4c99"
+    },
+    {
+      "path": "evidence/phase00/10-text-check-initial.json",
+      "status": "untracked",
+      "bytes": 471,
+      "lines": 12,
+      "sha256": "ca22df3c78e608f1d6e9bc0d963c72d092bd5bb4b6055a3b4d2ec0ee9d64c5f5"
+    },
+    {
+      "path": "evidence/phase00/11-main-suite.json",
+      "status": "untracked",
+      "bytes": 8203,
+      "lines": 14,
+      "sha256": "9d8701f81d516480067a438cd66b90c90892d6ae1f9b912375e73c0b81501c2a"
+    },
+    {
+      "path": "evidence/phase00/12-reproduction-project.json",
+      "status": "untracked",
+      "bytes": 1308,
+      "lines": 18,
+      "sha256": "4bfcf5200de73fdda9f6fe09d5f860efd893490ee567958ed1b294647dcffbdc"
+    },
+    {
+      "path": "evidence/phase00/13-main-corrected-suite.json",
+      "status": "untracked",
+      "bytes": 2166,
+      "lines": 14,
+      "sha256": "5514d0603531e04753126eaea6b440c7d14d2985012bea0558f496862eff5038"
+    },
+    {
+      "path": "evidence/phase00/14-reproduction-suite.json",
+      "status": "untracked",
+      "bytes": 2139,
+      "lines": 14,
+      "sha256": "3cd0781dad095fbce0df64165fdc71ebd8f9208967a2b5ee5497e90b949625ea"
+    },
+    {
+      "path": "evidence/phase00/15-final-suite.json",
+      "status": "untracked",
+      "bytes": 2135,
+      "lines": 14,
+      "sha256": "d8d701375c2d4bd7ef3918fc7b6e024d8e74b8f9171d5e6d71bc586610dc4339"
+    },
+    {
+      "path": "evidence/phase00/actionlint-tool.json",
+      "status": "untracked",
+      "bytes": 528,
+      "lines": 9,
+      "sha256": "e62ab3527a408fa724040c4130bf93ac2915c65620b356d5ee1057ad98ce1355"
+    },
+    {
+      "path": "evidence/phase00/baseline.json",
+      "status": "untracked",
+      "bytes": 3578,
+      "lines": 96,
+      "sha256": "e80fcb3e2b796bb5a8166d19834f817e96bcd6f0d194e129be6ad4c26f43b553"
+    },
+    {
+      "path": "evidence/phase00/checks-corrected/environment.json",
+      "status": "untracked",
+      "bytes": 1383,
+      "lines": 58,
+      "sha256": "460c1c123a311c2630e913da0ef8268e29212adc9def27305db3f98e97823065"
+    },
+    {
+      "path": "evidence/phase00/checks-corrected/git-whitespace.json",
+      "status": "untracked",
+      "bytes": 500,
+      "lines": 15,
+      "sha256": "4da14a85d4156317636178a11f73b62fe0909e9328f1ec9ade939740df955610"
+    },
+    {
+      "path": "evidence/phase00/checks-corrected/pip-check.json",
+      "status": "untracked",
+      "bytes": 421,
+      "lines": 14,
+      "sha256": "67dd59d369559bd06c850df252cf3632966c7a0aeb7334515693424418e76b02"
+    },
+    {
+      "path": "evidence/phase00/checks-corrected/pytest.json",
+      "status": "untracked",
+      "bytes": 1141,
+      "lines": 15,
+      "sha256": "a78fccf189ad4865d07c3c6f057fdae7460449b8abb5eebc21cf19f7bf16c3d4"
+    },
+    {
+      "path": "evidence/phase00/checks-corrected/pytest.xml",
+      "status": "untracked",
+      "bytes": 384,
+      "lines": 1,
+      "sha256": "d798d5891bed1ff7848963ea6e15dd89680e61e41e4a5a9636154a8bab47aaa4"
+    },
+    {
+      "path": "evidence/phase00/checks-corrected/repository-check.json",
+      "status": "untracked",
+      "bytes": 485,
+      "lines": 12,
+      "sha256": "11b5073a597f98668bd3a22737e37d00ac0c19c24ebdfd35d090bd8856802049"
+    },
+    {
+      "path": "evidence/phase00/checks-corrected/ruff-format.json",
+      "status": "untracked",
+      "bytes": 444,
+      "lines": 16,
+      "sha256": "9272bce19d07aea0b5a680e8d835c98c72a41a644e6e1853535bcc6ab40e7814"
+    },
+    {
+      "path": "evidence/phase00/checks-corrected/ruff-lint.json",
+      "status": "untracked",
+      "bytes": 420,
+      "lines": 15,
+      "sha256": "0f78430853b7c80648b2a4ce8274da877a6de3a4f70ac42341b895ba6427a27a"
+    },
+    {
+      "path": "evidence/phase00/checks-corrected/summary.json",
+      "status": "untracked",
+      "bytes": 122,
+      "lines": 8,
+      "sha256": "d2e6ce892c78607b957d02b9efeddf072cc764d1a1f1d2b311cbed86e6597086"
+    },
+    {
+      "path": "evidence/phase00/checks-final/environment.json",
+      "status": "untracked",
+      "bytes": 1383,
+      "lines": 58,
+      "sha256": "be1f6baf2677b86cb63e9510c746447412ae01858b86d6be7e1d0de279cd3861"
+    },
+    {
+      "path": "evidence/phase00/checks-final/git-whitespace.json",
+      "status": "untracked",
+      "bytes": 500,
+      "lines": 15,
+      "sha256": "ae66af0bea5da037cac01c51dec8c9bd1390131c2bfb3926a506da4b62de90a8"
+    },
+    {
+      "path": "evidence/phase00/checks-final/pip-check.json",
+      "status": "untracked",
+      "bytes": 421,
+      "lines": 14,
+      "sha256": "4b42f2772dd26b5cf089efd086f70291e62969600ee8ecb5d1bcee77b9b77f18"
+    },
+    {
+      "path": "evidence/phase00/checks-final/pytest.json",
+      "status": "untracked",
+      "bytes": 1133,
+      "lines": 15,
+      "sha256": "7aa313b140782660d12494382ed266eed2bbb8669655b874d32a3310cbb319b0"
+    },
+    {
+      "path": "evidence/phase00/checks-final/pytest.xml",
+      "status": "untracked",
+      "bytes": 381,
+      "lines": 1,
+      "sha256": "3a55a137acb3ac03ec0034c18d8adc1c4542c7f126e9314192aecba835a5d4e1"
+    },
+    {
+      "path": "evidence/phase00/checks-final/repository-check.json",
+      "status": "untracked",
+      "bytes": 486,
+      "lines": 12,
+      "sha256": "95ad25e240413bd2f53649ee87d40fe3d9a6e1422016ae0454379e1b3497d166"
+    },
+    {
+      "path": "evidence/phase00/checks-final/ruff-format.json",
+      "status": "untracked",
+      "bytes": 444,
+      "lines": 16,
+      "sha256": "8619c7ec1dcb60ea56b7a71e3be5f6649dca32a9340b5d4c38b96ddfbddd03a4"
+    },
+    {
+      "path": "evidence/phase00/checks-final/ruff-lint.json",
+      "status": "untracked",
+      "bytes": 420,
+      "lines": 15,
+      "sha256": "57efe2d58012906f0894000cd18e10a605a281cf263878228bbf070c3a4762e9"
+    },
+    {
+      "path": "evidence/phase00/checks-final/summary.json",
+      "status": "untracked",
+      "bytes": 122,
+      "lines": 8,
+      "sha256": "d2e6ce892c78607b957d02b9efeddf072cc764d1a1f1d2b311cbed86e6597086"
+    },
+    {
+      "path": "evidence/phase00/checks-initial/environment.json",
+      "status": "untracked",
+      "bytes": 1383,
+      "lines": 58,
+      "sha256": "033b1911dd4cba06b3b218d6d6968325bde2bee614792f08fc77bc0b230c8620"
+    },
+    {
+      "path": "evidence/phase00/checks-initial/git-whitespace.json",
+      "status": "untracked",
+      "bytes": 500,
+      "lines": 15,
+      "sha256": "b32d8d94337f96d3eef7e72fc71f60b316b25ccfc4a2abfe051a1f5a46e827b0"
+    },
+    {
+      "path": "evidence/phase00/checks-initial/pip-check.json",
+      "status": "untracked",
+      "bytes": 421,
+      "lines": 14,
+      "sha256": "c76d6953d8ae052434dc77d68056775c53f7f8db0b7928051c1b393c138c19da"
+    },
+    {
+      "path": "evidence/phase00/checks-initial/pytest.json",
+      "status": "untracked",
+      "bytes": 7189,
+      "lines": 15,
+      "sha256": "95f73dc923d4f3a56af44da388f90f316aa48cfb0a992cb7249ac9605d9618c8"
+    },
+    {
+      "path": "evidence/phase00/checks-initial/pytest.xml",
+      "status": "untracked",
+      "bytes": 6174,
+      "lines": 112,
+      "sha256": "ac160b82e15aae03fc9d24a32ec8aa2cc7218c1e1d811ecc9256cbddd64165e1"
+    },
+    {
+      "path": "evidence/phase00/checks-initial/repository-check.json",
+      "status": "untracked",
+      "bytes": 485,
+      "lines": 12,
+      "sha256": "859e5bba2306dca59bd6de9b2b38da42cf0ec616cc8d654ed72b578e8f2e228a"
+    },
+    {
+      "path": "evidence/phase00/checks-initial/ruff-format.json",
+      "status": "untracked",
+      "bytes": 443,
+      "lines": 16,
+      "sha256": "ab475e33af9f9f508c85c5cfc297764bcfd149e0ac8e3645b3872f54c320ad4a"
+    },
+    {
+      "path": "evidence/phase00/checks-initial/ruff-lint.json",
+      "status": "untracked",
+      "bytes": 420,
+      "lines": 15,
+      "sha256": "da1c40ec8743ecdde6ac5cef6f526cdfff4b26a82f2892efd8489ce4f4e676ea"
+    },
+    {
+      "path": "evidence/phase00/checks-initial/summary.json",
+      "status": "untracked",
+      "bytes": 122,
+      "lines": 8,
+      "sha256": "6ed8bf7bfb2d701cba01c19d02e9d554be9fcd7ab2573c163e70ac89bbe77fd3"
+    },
+    {
+      "path": "evidence/phase00/ci-static-validation.json",
+      "status": "untracked",
+      "bytes": 366,
+      "lines": 15,
+      "sha256": "8b51a98a8e3f99b347bf8b2981e7d917920769a7edea81f9b7792d83a6b58421"
+    },
+    {
+      "path": "evidence/phase00/dependency_sources.json",
+      "status": "untracked",
+      "bytes": 9438,
+      "lines": 217,
+      "sha256": "7e026bdeb1a7132bedb1d40e0d4c24902c32279b94bf7b12b0493120ffd5cd11"
+    },
+    {
+      "path": "evidence/phase00/document_audit.json",
+      "status": "untracked",
+      "bytes": 569,
+      "lines": 13,
+      "sha256": "87cb2b219bb46c75543ca23cb4ed1304405f66fb74f85e366123bd42fde99282"
+    },
+    {
+      "path": "evidence/phase00/file_manifest.json",
+      "status": "untracked",
+      "bytes": 18750,
+      "lines": 553,
+      "sha256": "44433eae01c49ea26fd4b937860d85fad92fb0321db8c8e7c4d0166ab6fa3c15"
+    },
+    {
+      "path": "evidence/phase00/final_git.json",
+      "status": "untracked",
+      "bytes": 6648,
+      "lines": 69,
+      "sha256": "6afe8e164efc0fa20804fdd98d72dfaa1887c14cfefd8300574114ea5847d23b"
+    },
+    {
+      "path": "evidence/phase00/reproduction/environment.json",
+      "status": "untracked",
+      "bytes": 1395,
+      "lines": 58,
+      "sha256": "a0d44b4cb778b812808b1fc0c7338b918241f673f8dfadedca0e4527991193f8"
+    },
+    {
+      "path": "evidence/phase00/reproduction/git-whitespace.json",
+      "status": "untracked",
+      "bytes": 500,
+      "lines": 15,
+      "sha256": "82424b26bcd6ecaa5ecd82eef1222d76a481bdf4a34aac13dfa0d0a9cf22f187"
+    },
+    {
+      "path": "evidence/phase00/reproduction/pip-check.json",
+      "status": "untracked",
+      "bytes": 427,
+      "lines": 14,
+      "sha256": "46bd64b581a6d68871af109d931e1293177926a9f801c7333a6929d1e1ba2fa0"
+    },
+    {
+      "path": "evidence/phase00/reproduction/pytest.json",
+      "status": "untracked",
+      "bytes": 1139,
+      "lines": 15,
+      "sha256": "77c9979f53d27ffe2ec59c4746965dea65329b6ebd51f7c2eae31e27bfb2906f"
+    },
+    {
+      "path": "evidence/phase00/reproduction/pytest.xml",
+      "status": "untracked",
+      "bytes": 381,
+      "lines": 1,
+      "sha256": "730469540e0ecec093cd821c3f53e47fef9b8ceaaf1acd10008d001b7c3ad4c1"
+    },
+    {
+      "path": "evidence/phase00/reproduction/repository-check.json",
+      "status": "untracked",
+      "bytes": 491,
+      "lines": 12,
+      "sha256": "62e5953b8179ee18db707f864e5e9fd1f0d9cefb4e456a5ce15e5d63028f27b0"
+    },
+    {
+      "path": "evidence/phase00/reproduction/ruff-format.json",
+      "status": "untracked",
+      "bytes": 450,
+      "lines": 16,
+      "sha256": "d811b645319bd140a855404c0d87681be38847627ae62a656643f516923ee5c2"
+    },
+    {
+      "path": "evidence/phase00/reproduction/ruff-lint.json",
+      "status": "untracked",
+      "bytes": 426,
+      "lines": 15,
+      "sha256": "8d4c38f5fea4302a2c038124b4e842c346c0ff6e1ce1d034a72e10f088a21332"
+    },
+    {
+      "path": "evidence/phase00/reproduction/summary.json",
+      "status": "untracked",
+      "bytes": 122,
+      "lines": 8,
+      "sha256": "d2e6ce892c78607b957d02b9efeddf072cc764d1a1f1d2b311cbed86e6597086"
+    },
+    {
+      "path": "evidence/phase00/text_normalization.json",
+      "status": "untracked",
+      "bytes": 1119,
+      "lines": 24,
+      "sha256": "1143bc8a89284129ff1e68da8f3614b6a3d8b941174abc802480a5739f369457"
+    },
+    {
+      "path": "experiments/figures/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/results/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/scenarios/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "experiments/scripts/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "infrastructure/mosquitto/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "pyproject.toml",
+      "status": "untracked",
+      "bytes": 753,
+      "lines": 28,
+      "sha256": "6e786935c10b02725b45934a51e37ef1e989103fbc1b8102f38ffe3faac009dc"
+    },
+    {
+      "path": "reports/phases/phase_00_report.md",
+      "status": "untracked",
+      "bytes": 18952,
+      "lines": 255,
+      "sha256": "d2aa19928f0a9690c8e3ec4e9a875b4cb5bd27a449530de7cf2237756e3334e9"
+    },
+    {
+      "path": "requirements-dev.in",
+      "status": "untracked",
+      "bytes": 166,
+      "lines": 6,
+      "sha256": "96c7a63f9a7aa8a754427c7ec1db6882992b9359686c59d756f717799e5ef813"
+    },
+    {
+      "path": "requirements-dev.lock",
+      "status": "untracked",
+      "bytes": 2694,
+      "lines": 50,
+      "sha256": "b3b5ccc28bc8fa7423583a926e916b9440e385d7c965ee7462b19a7e88ca40e8"
+    },
+    {
+      "path": "scripts/check_repository.py",
+      "status": "untracked",
+      "bytes": 2124,
+      "lines": 59,
+      "sha256": "416395d7f0991fb3ef61a2535e986738efd2d9feecb89e25222797dbca0faf0e"
+    },
+    {
+      "path": "scripts/fetch_actionlint.py",
+      "status": "untracked",
+      "bytes": 1846,
+      "lines": 50,
+      "sha256": "9d2ae37b9449d4ebf154a0831cc9f4cb5cad4c1e18fe7787afe702fe748062cf"
+    },
+    {
+      "path": "scripts/lock_dependencies.py",
+      "status": "untracked",
+      "bytes": 3582,
+      "lines": 99,
+      "sha256": "ac200a3a11650ac3b8232a8ce3246ded971ff1b80d8f9ab1ced9099021b4cd68"
+    },
+    {
+      "path": "scripts/record_command.py",
+      "status": "untracked",
+      "bytes": 1785,
+      "lines": 54,
+      "sha256": "53f2bed50f3cafb3f2b2fabf2247e9f7430db48fd7d8307289df8e0b5342f347"
+    },
+    {
+      "path": "scripts/snapshot_phase00.py",
+      "status": "untracked",
+      "bytes": 2713,
+      "lines": 85,
+      "sha256": "6def94eb3e0166b016ef5b8eaa09a3264af0dfc732676ed713ca57db0145bc88"
+    },
+    {
+      "path": "scripts/verify_phase00.py",
+      "status": "untracked",
+      "bytes": 2478,
+      "lines": 68,
+      "sha256": "65d650bacc94dc165843ce87e60ad55cca791ce9b7059532380f5926de5f8669"
+    },
+    {
+      "path": "src/smart_city/__init__.py",
+      "status": "untracked",
+      "bytes": 89,
+      "lines": 1,
+      "sha256": "e6d73759ec1f610c65967c190d49704a04a39fde5c3e8c8cec02ff14e964c384"
+    },
+    {
+      "path": "tests/determinism/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/formal/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/integration/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/resilience/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tests/smoke/test_installed_package.py",
+      "status": "untracked",
+      "bytes": 864,
+      "lines": 28,
+      "sha256": "8647eb5311d0ddc7b6c27dba726ee92db2fd3d6e5c3993b2b238171a18e92f48"
+    },
+    {
+      "path": "tests/unit/.gitkeep",
+      "status": "untracked",
+      "bytes": 0,
+      "lines": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/inventory.json",
+    "original_sha256": "e67b37d6baeddf431f6367f6dc3d181f85ce8febf3a5dd55c2524c09b864b7c6",
+    "redaction_categories": [],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

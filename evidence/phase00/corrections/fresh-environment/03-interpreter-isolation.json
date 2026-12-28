@@ -1,0 +1,24 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "-I",
+    "-c",
+    "import json,sys; from pathlib import Path; expected=Path('<REPOSITORY_ROOT>\\\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403').resolve(); cfg=(expected/'pyvenv.cfg').read_text(); isolated=Path(sys.prefix).resolve()==expected and sys.prefix!=sys.base_prefix and 'include-system-site-packages = false' in cfg and sys.version_info[:2]==(3,13); print(json.dumps({'executable':sys.executable,'prefix':sys.prefix,'base_prefix':sys.base_prefix,'python':sys.version,'venv_config':cfg,'isolation_verified':isolated},indent=2)); raise SystemExit(0 if isolated else 1)"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-27T00:52:42.694455+00:00",
+  "duration_seconds": 0.533119,
+  "exit_code": 0,
+  "stdout": "{\n  \"executable\": \"<REPOSITORY_ROOT>\\\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\\\Scripts\\\\python.exe\",\n  \"prefix\": \"<REPOSITORY_ROOT>\\\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\",\n  \"base_prefix\": \"<USER_HOME>\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\",\n  \"python\": \"3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]\",\n  \"venv_config\": \"home = <USER_HOME>\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\ninclude-system-site-packages = false\\nversion = 3.13.16\\nexecutable = <USER_HOME>\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\\ncommand = <USER_HOME>\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe -m venv <REPOSITORY_ROOT>\\\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\n\",\n  \"isolation_verified\": true\n}\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/fresh-environment/03-interpreter-isolation.json",
+    "original_sha256": "40caa662b77294a2baed7bb09e92dbd5be0ebfb7c78e06f143df437950173195",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

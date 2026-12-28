@@ -1,0 +1,23 @@
+{
+  "command": [
+    "<USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe",
+    "-c",
+    "import json,os,platform,sys; from pathlib import Path; from datetime import datetime,timezone; target=Path('<REPOSITORY_ROOT>\\\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403'); absent=not os.path.lexists(target); print(json.dumps({'recorded_utc':datetime.now(timezone.utc).isoformat(),'os':platform.platform(),'python':sys.version,'base_executable':sys.executable,'target':str(target),'target_exists':not absent,'target_absent':absent},indent=2)); raise SystemExit(0 if absent else 1)"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-27T00:52:22.196536+00:00",
+  "duration_seconds": 0.174279,
+  "exit_code": 0,
+  "stdout": "{\n  \"recorded_utc\": \"2026-12-27T00:52:22.284990+00:00\",\n  \"os\": \"Windows-10-10.0.19045-SP0\",\n  \"python\": \"3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]\",\n  \"base_executable\": \"<USER_HOME>\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\\\\python.exe\",\n  \"target\": \"<REPOSITORY_ROOT>\\\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\",\n  \"target_exists\": false,\n  \"target_absent\": true\n}\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/fresh-environment/01-target-absent.json",
+    "original_sha256": "534a8575bc835b3238da3d7fbd78c98be6a855df6d0613f0c9b28bb79c4d84c0",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

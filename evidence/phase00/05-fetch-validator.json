@@ -1,0 +1,22 @@
+{
+  "command": [
+    "python",
+    "scripts/fetch_actionlint.py"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:48:08.046525+00:00",
+  "duration_seconds": 1.885679,
+  "exit_code": 0,
+  "stdout": "Verified upstream archive checksum; wrote <REPOSITORY_ROOT>\\.cache\\tools\\actionlint.exe\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/05-fetch-validator.json",
+    "original_sha256": "982b1cfb41818e60e8a59019668803caf5a4737e318cd2df8c94b3ab3a75337e",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

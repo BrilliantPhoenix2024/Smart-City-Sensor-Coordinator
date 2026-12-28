@@ -1,0 +1,28 @@
+{
+  "command": [
+    "git",
+    "-c",
+    "core.fsmonitor=false",
+    "--git-dir=.git",
+    "--work-tree=.",
+    "--no-optional-locks",
+    "diff",
+    "--check"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "recorded_utc": "2026-12-27T00:41:33.534381+00:00",
+  "duration_seconds": 0.030929,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/commands/git-whitespace.json",
+    "original_sha256": "ad99db14d61c2fd223ed11387b8847b56a8e601ac725bca16a0829b6ba941835",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

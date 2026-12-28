@@ -1,0 +1,24 @@
+{
+  "command": [
+    ".venv-repro\\Scripts\\python.exe",
+    "scripts/verify_phase00.py",
+    "--output",
+    "evidence/phase00/reproduction"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:50:45.032583+00:00",
+  "duration_seconds": 3.72276,
+  "exit_code": 0,
+  "stdout": "<REPOSITORY_ROOT>\\evidence\\phase00\\reproduction\\pytest.json: exit 0\n============================= test session starts =============================\nplatform win32 -- Python 3.13.16, pytest-9.2.0, pluggy-1.7.0\nrootdir: <REPOSITORY_ROOT>\nconfigfile: pyproject.toml\ntestpaths: tests\ncollected 1 item\n\ntests\\smoke\\test_installed_package.py .                                  [100%]\n\n- generated xml file: <REPOSITORY_ROOT>\\evidence\\phase00\\reproduction\\pytest.xml -\n============================== 1 passed in 0.31s ==============================\n<REPOSITORY_ROOT>\\evidence\\phase00\\reproduction\\ruff-lint.json: exit 0\nAll checks passed!\n<REPOSITORY_ROOT>\\evidence\\phase00\\reproduction\\ruff-format.json: exit 0\n26 files already formatted\n<REPOSITORY_ROOT>\\evidence\\phase00\\reproduction\\pip-check.json: exit 0\nNo broken requirements found.\n<REPOSITORY_ROOT>\\evidence\\phase00\\reproduction\\repository-check.json: exit 0\nInspected 93 reviewable repository files (Git ignored caches excluded).\nText/link errors: 0\n<REPOSITORY_ROOT>\\evidence\\phase00\\reproduction\\git-whitespace.json: exit 0\nhint: core.useBuiltinFSMonitor=true is deprecated;please set core.fsmonitor=true instead\nhint: Disable this message with \"git config advice.useCoreFSMonitorConfig false\"\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/14-reproduction-suite.json",
+    "original_sha256": "3cd0781dad095fbce0df64165fdc71ebd8f9208967a2b5ee5497e90b949625ea",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools==84.2.1", "wheel==0.48.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "smart-city-sensor-coordinator"
+version = "0.0.0"
+description = "Research scaffold for a formally modelled smart city sensor coordinator"
+readme = "README.md"
+requires-python = ">=3.13,<3.14"
+authors = [{name = "Atefeh Mohammadi Dinani"}]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-config --strict-markers --import-mode=importlib --basetemp=.cache/pytest"
+filterwarnings = ["error"]
+
+[tool.ruff]
+target-version = "py313"
+line-length = 100
+extend-exclude = [".venv-*", ".cache"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

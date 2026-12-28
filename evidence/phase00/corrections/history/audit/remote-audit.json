@@ -1,0 +1,101 @@
+{
+  "user_date": "2026-12-27",
+  "timezone": "Asia/Tehran",
+  "method": "Read-only GitHub connector, current audit observations",
+  "requests": [
+    {
+      "tool": "github.fetch",
+      "arguments": {
+        "url": "https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator"
+      }
+    },
+    {
+      "tool": "github.fetch",
+      "arguments": {
+        "url": "https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/commit/main"
+      }
+    },
+    {
+      "tool": "github.fetch_commit_workflow_runs",
+      "arguments": {
+        "repo_full_name": "BrilliantPhoenix2024/Smart-City-Sensor-Coordinator",
+        "commit_sha": "ba5c296396b0acf82217fe6dfc6d599972d87469",
+        "event": "push"
+      }
+    },
+    {
+      "tool": "github.fetch_commit_workflow_runs",
+      "arguments": {
+        "repo_full_name": "BrilliantPhoenix2024/Smart-City-Sensor-Coordinator",
+        "commit_sha": "ba5c296396b0acf82217fe6dfc6d599972d87469",
+        "event": "pull_request"
+      }
+    },
+    {
+      "tool": "github.fetch_commit_workflow_runs",
+      "arguments": {
+        "repo_full_name": "BrilliantPhoenix2024/Smart-City-Sensor-Coordinator",
+        "commit_sha": "ba5c296396b0acf82217fe6dfc6d599972d87469",
+        "event": "workflow_dispatch"
+      }
+    }
+  ],
+  "responses": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "repository",
+        "result": {
+          "full_name": "BrilliantPhoenix2024/Smart-City-Sensor-Coordinator",
+          "default_branch": "main",
+          "visibility": "public",
+          "private": false
+        },
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "main",
+        "result": {
+          "sha": "ba5c296396b0acf82217fe6dfc6d599972d87469",
+          "parents": [],
+          "message": "first commit"
+        },
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "runs-push",
+        "result": {
+          "workflow_runs": []
+        },
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "runs-pr",
+        "result": {
+          "workflow_runs": []
+        },
+        "isError": false
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "id": "runs-dispatch",
+        "result": {
+          "workflow_runs": []
+        },
+        "isError": false
+      }
+    }
+  ],
+  "limitations": "Explicit event queries are new observations, not retroactive corrections to historical requests; no hosted uncommitted candidate execution."
+}

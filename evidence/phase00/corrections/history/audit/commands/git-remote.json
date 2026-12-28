@@ -1,0 +1,28 @@
+{
+  "command": [
+    "git",
+    "-c",
+    "core.fsmonitor=false",
+    "--git-dir=.git",
+    "--work-tree=.",
+    "--no-optional-locks",
+    "remote",
+    "-v"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "recorded_utc": "2026-12-27T00:41:33.564439+00:00",
+  "duration_seconds": 0.029177,
+  "exit_code": 0,
+  "stdout": "origin\thttps://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator.git (fetch)\norigin\thttps://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator.git (push)\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/commands/git-remote.json",
+    "original_sha256": "9169969675a34f9a2a9625806798458a3518b30f8ba4f0b685fd04d2f90bd0a5",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "command": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "check",
+    "."
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:48:50.626055+00:00",
+  "duration_seconds": 0.168642,
+  "exit_code": 1,
+  "stdout": "E501 Line too long (107 > 100)\n  --> scripts\\check_repository.py:35:101\n   |\n33 |             continue\n34 |         if data.startswith(b\"\\xef\\xbb\\xbf\") or b\"\\r\" in data or (data and not data.endswith(b\"\\n\")):\n35 |             errors.append(f\"Expected UTF-8 without BOM, LF and terminal newline: {path.relative_to(ROOT)}\")\n   |                                                                                                     ^^^^^^^\n36 |         if path.suffix == \".md\":\n37 |             for target in re.findall(r\"\\]\\(([^)]+)\\)\", text):\n   |\n\nE501 Line too long (103 > 100)\n  --> scripts\\lock_dependencies.py:19:101\n   |\n17 |     wheelhouse = ROOT / \".cache\" / \"lock-wheels\"\n18 |     if wheelhouse.exists() and any(wheelhouse.iterdir()):\n19 |         raise SystemExit(\"Use a new/empty .cache/lock-wheels directory for an explicit re-resolution.\")\n   |                                                                                                     ^^^\n20 |     wheelhouse.mkdir(parents=True, exist_ok=True)\n21 |     subprocess.run(\n   |\n\nE501 Line too long (101 > 100)\n  --> scripts\\lock_dependencies.py:43:101\n   |\n41 |         observed = hashlib.sha256(path.read_bytes()).hexdigest()\n42 |         if observed not in hashes:\n43 |             raise SystemExit(f\"Downloaded wheel hash is not in official non-yanked metadata: {path}\")\n   |                                                                                                     ^\n44 |         lines.append(f\"{name}=={version} \\\\\")\n45 |         lines.extend(f\"    --hash=sha256:{digest}\" + (\" \\\\\" if i < len(hashes) - 1 else \"\")\n   |\n\nE501 Line too long (104 > 100)\n  --> scripts\\verify_phase00.py:43:101\n   |\n41 |         ),\n42 |     }\n43 |     (output / \"environment.json\").write_text(json.dumps(environment, indent=2) + \"\\n\", encoding=\"utf-8\")\n   |                                                                                                     ^^^^\n44 |     commands = {\n45 |         \"pytest\": [sys.executable, \"-m\", \"pytest\", \"--junitxml\", str(output / \"pytest.xml\")],\n   |\n\nFound 4 errors.\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/07-initial-lint.json",
+    "original_sha256": "1188842fb86335e43c3f1054dddaae978b8ad331b8362cda14e006886d1b68ad",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "scripts/check_repository.py"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-28T14:14:24.243269+00:00",
+  "duration_seconds": 0.391451,
+  "exit_code": 0,
+  "stdout": "Inspected 256 reviewable repository files (Git ignored caches excluded).\nText/link errors: 0\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/e7388580e8c14869a09fa0a745b8ef9a",
+    "original_sha256": "ab0994c8e231085fa059880c7d9b2b43eccc5b7875b98f0e23b04282a8ad310c",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

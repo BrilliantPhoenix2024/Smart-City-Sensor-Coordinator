@@ -1,0 +1,25 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.cache\\tools\\actionlint.exe",
+    "-color",
+    "-shellcheck=",
+    "-pyflakes=",
+    ".github/workflows/ci.yml"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "recorded_utc": "2026-12-27T00:41:36.305110+00:00",
+  "duration_seconds": 0.015746,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/commands/actionlint.json",
+    "original_sha256": "85b835b303b9a8e4423de1f309c70425e1081aa25fa3919c0efe7d6d80160194",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

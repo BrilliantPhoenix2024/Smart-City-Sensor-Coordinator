@@ -1,0 +1,37 @@
+{
+  "command": [
+    "git",
+    "-c",
+    "core.fsmonitor=false",
+    "--git-dir=.git",
+    "--work-tree=.",
+    "--no-optional-locks",
+    "check-ignore",
+    "-v",
+    "--no-index",
+    ".venv/pyvenv.cfg",
+    ".venv-repro/pyvenv.cfg",
+    ".cache/lock-wheels",
+    "build/",
+    "src/smart_city/__pycache__",
+    ".env",
+    ".env.local",
+    "evidence/local/audit.tmp"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "recorded_utc": "2026-12-27T00:41:33.677334+00:00",
+  "duration_seconds": 0.030664,
+  "exit_code": 0,
+  "stdout": ".gitignore:1:.venv/\t.venv/pyvenv.cfg\n.gitignore:2:.venv-*/\t.venv-repro/pyvenv.cfg\n.gitignore:3:.cache/\t.cache/lock-wheels\n.gitignore:9:build/\tbuild/\n.gitignore:13:.env\t.env\n.gitignore:14:.env.*\t.env.local\n.gitignore:16:evidence/local/\tevidence/local/audit.tmp\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/commands/git-ignored.json",
+    "original_sha256": "8ecd8467c4cda4707e98ce059cc8c38aa65b57e9000522299cd83ea97a18ac6d",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "captured_utc": "2026-12-28T09:22:09.654671+00:00",
+  "user_timezone": "Asia/Tehran",
+  "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]",
+  "executable": "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+  "prefix": "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403",
+  "base_prefix": "<PYTHON_BASE>",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "machine": "AMD64",
+  "cpu_count": 8,
+  "packages": [
+    {
+      "name": "colorama",
+      "version": "0.4.6"
+    },
+    {
+      "name": "iniconfig",
+      "version": "2.3.1"
+    },
+    {
+      "name": "packaging",
+      "version": "26.4"
+    },
+    {
+      "name": "pip",
+      "version": "26.3.1"
+    },
+    {
+      "name": "pluggy",
+      "version": "1.7.0"
+    },
+    {
+      "name": "Pygments",
+      "version": "2.21.0"
+    },
+    {
+      "name": "pytest",
+      "version": "9.2.0"
+    },
+    {
+      "name": "ruff",
+      "version": "0.17.8"
+    },
+    {
+      "name": "setuptools",
+      "version": "84.2.1"
+    },
+    {
+      "name": "smart-city-sensor-coordinator",
+      "version": "0.0.0"
+    },
+    {
+      "name": "wheel",
+      "version": "0.48.0"
+    }
+  ],
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/16ba8da3354a4fd9baaecc2b9ae3ad7f",
+    "original_sha256": "3a444ebfdbeffe7a84a568a5eab8b47e6e54ce4a70e1ba7024a7f23b718242c6",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

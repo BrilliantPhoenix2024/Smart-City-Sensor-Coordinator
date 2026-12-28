@@ -1,0 +1,180 @@
+{
+  "recorded_utc": "2026-12-27T00:58:53.904175+00:00",
+  "status": "Uncommitted, unstaged corrective candidate; REVIEW PENDING",
+  "commands": {
+    "head": {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "--git-dir=.git",
+        "--work-tree=.",
+        "--no-optional-locks",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "<REPOSITORY_ROOT>",
+      "started_utc": "2026-12-27T00:58:53.188057+00:00",
+      "duration_seconds": 0.026618,
+      "exit_code": 0,
+      "stdout": "ba5c296396b0acf82217fe6dfc6d599972d87469\n",
+      "stderr": ""
+    },
+    "branch": {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "--git-dir=.git",
+        "--work-tree=.",
+        "--no-optional-locks",
+        "branch",
+        "--show-current"
+      ],
+      "cwd": "<REPOSITORY_ROOT>",
+      "started_utc": "2026-12-27T00:58:53.214711+00:00",
+      "duration_seconds": 0.039773,
+      "exit_code": 0,
+      "stdout": "main\n",
+      "stderr": ""
+    },
+    "index": {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "--git-dir=.git",
+        "--work-tree=.",
+        "--no-optional-locks",
+        "diff",
+        "--cached",
+        "--name-status"
+      ],
+      "cwd": "<REPOSITORY_ROOT>",
+      "started_utc": "2026-12-27T00:58:53.254507+00:00",
+      "duration_seconds": 0.027898,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "status": {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "--git-dir=.git",
+        "--work-tree=.",
+        "--no-optional-locks",
+        "status",
+        "--porcelain=v1",
+        "--untracked-files=all"
+      ],
+      "cwd": "<REPOSITORY_ROOT>",
+      "started_utc": "2026-12-27T00:58:53.282425+00:00",
+      "duration_seconds": 0.044276,
+      "exit_code": 0,
+      "stdout": " M README.md\n?? .editorconfig\n?? .gitattributes\n?? .github/workflows/ci.yml\n?? .gitignore\n?? AGENTS.md\n?? CONTRIBUTING.md\n?? academic/demonstration/.gitkeep\n?? academic/examination/.gitkeep\n?? academic/presentation/.gitkeep\n?? academic/report/.gitkeep\n?? academic/study_guides/.gitkeep\n?? docs/acceptance_criteria.md\n?? docs/architecture/.gitkeep\n?? docs/decisions/ADR-0001-requirements-provenance.md\n?? docs/decisions/ADR-0002-python-tooling.md\n?? docs/decisions/README.md\n?? docs/environment.md\n?? docs/formal/.gitkeep\n?? docs/governance/Smart_City_Master_Prompt_01_Governance.md\n?? docs/governance/Smart_City_Master_Prompt_02_Phased_Roadmap.md\n?? docs/progress/phase_00_authorization.md\n?? docs/progress/phase_00_corrections_authorization.md\n?? docs/progress/phase_status.md\n?? docs/project_roadmap.md\n?? docs/protocols/.gitkeep\n?? docs/research_proposal.md\n?? docs/risk_register.md\n?? docs/sources.md\n?? docs/verification/evidence_index.md\n?? docs/verification/phase_00_ci_query_erratum.md\n?? evidence/phase00/01-lock-generation.json\n?? evidence/phase00/02-create-environment.json\n?? evidence/phase00/03-install-locked-tools.json\n?? evidence/phase00/04-install-project.json\n?? evidence/phase00/05-fetch-validator.json\n?? evidence/phase00/06-create-reproduction.json\n?? evidence/phase00/07-initial-lint.json\n?? evidence/phase00/08-initial-format.json\n?? evidence/phase00/09-reproduction-tools.json\n?? evidence/phase00/10-text-check-initial.json\n?? evidence/phase00/11-main-suite.json\n?? evidence/phase00/12-reproduction-project.json\n?? evidence/phase00/13-main-corrected-suite.json\n?? evidence/phase00/14-reproduction-suite.json\n?? evidence/phase00/15-final-suite.json\n?? evidence/phase00/actionlint-tool.json\n?? evidence/phase00/baseline.json\n?? evidence/phase00/checks-corrected/environment.json\n?? evidence/phase00/checks-corrected/git-whitespace.json\n?? evidence/phase00/checks-corrected/pip-check.json\n?? evidence/phase00/checks-corrected/pytest.json\n?? evidence/phase00/checks-corrected/pytest.xml\n?? evidence/phase00/checks-corrected/repository-check.json\n?? evidence/phase00/checks-corrected/ruff-format.json\n?? evidence/phase00/checks-corrected/ruff-lint.json\n?? evidence/phase00/checks-corrected/summary.json\n?? evidence/phase00/checks-final/environment.json\n?? evidence/phase00/checks-final/git-whitespace.json\n?? evidence/phase00/checks-final/pip-check.json\n?? evidence/phase00/checks-final/pytest.json\n?? evidence/phase00/checks-final/pytest.xml\n?? evidence/phase00/checks-final/repository-check.json\n?? evidence/phase00/checks-final/ruff-format.json\n?? evidence/phase00/checks-final/ruff-lint.json\n?? evidence/phase00/checks-final/summary.json\n?? evidence/phase00/checks-initial/environment.json\n?? evidence/phase00/checks-initial/git-whitespace.json\n?? evidence/phase00/checks-initial/pip-check.json\n?? evidence/phase00/checks-initial/pytest.json\n?? evidence/phase00/checks-initial/pytest.xml\n?? evidence/phase00/checks-initial/repository-check.json\n?? evidence/phase00/checks-initial/ruff-format.json\n?? evidence/phase00/checks-initial/ruff-lint.json\n?? evidence/phase00/checks-initial/summary.json\n?? evidence/phase00/ci-static-validation.json\n?? evidence/phase00/corrections/baseline.json\n?? evidence/phase00/corrections/command_transcript.md\n?? evidence/phase00/corrections/file_manifest.json\n?? evidence/phase00/corrections/final_git.json\n?? evidence/phase00/corrections/fresh-environment/01-target-absent.json\n?? evidence/phase00/corrections/fresh-environment/02-create-venv.json\n?? evidence/phase00/corrections/fresh-environment/03-interpreter-isolation.json\n?? evidence/phase00/corrections/fresh-environment/04-wheel-hashes.json\n?? evidence/phase00/corrections/fresh-environment/05-install-locked-tools.json\n?? evidence/phase00/corrections/fresh-environment/06-install-project.json\n?? evidence/phase00/corrections/fresh-environment/07-phase00-suite.json\n?? evidence/phase00/corrections/fresh-environment/checks/environment.json\n?? evidence/phase00/corrections/fresh-environment/checks/git-whitespace.json\n?? evidence/phase00/corrections/fresh-environment/checks/pip-check.json\n?? evidence/phase00/corrections/fresh-environment/checks/pytest.json\n?? evidence/phase00/corrections/fresh-environment/checks/pytest.xml\n?? evidence/phase00/corrections/fresh-environment/checks/repository-check.json\n?? evidence/phase00/corrections/fresh-environment/checks/ruff-format.json\n?? evidence/phase00/corrections/fresh-environment/checks/ruff-lint.json\n?? evidence/phase00/corrections/fresh-environment/checks/summary.json\n?? evidence/phase00/corrections/fresh-environment/plan.json\n?? evidence/phase00/corrections/fresh-environment/step_status.json\n?? evidence/phase00/corrections/fresh_environment_run.json\n?? evidence/phase00/corrections/history/archive_receipt.json\n?? evidence/phase00/corrections/history/audit/audit_driver.py.txt\n?? evidence/phase00/corrections/history/audit/build_appendices.py.txt\n?? evidence/phase00/corrections/history/audit/commands/actionlint-version.json\n?? evidence/phase00/corrections/history/audit/commands/actionlint.json\n?? evidence/phase00/corrections/history/audit/commands/git-branch.json\n?? evidence/phase00/corrections/history/audit/commands/git-diff-stat.json\n?? evidence/phase00/corrections/history/audit/commands/git-diff.json\n?? evidence/phase00/corrections/history/audit/commands/git-head.json\n?? evidence/phase00/corrections/history/audit/commands/git-history.json\n?? evidence/phase00/corrections/history/audit/commands/git-ignored.json\n?? evidence/phase00/corrections/history/audit/commands/git-index.json\n?? evidence/phase00/corrections/history/audit/commands/git-remote.json\n?? evidence/phase00/corrections/history/audit/commands/git-status-after.json\n?? evidence/phase00/corrections/history/audit/commands/git-status-long.json\n?? evidence/phase00/corrections/history/audit/commands/git-status.json\n?? evidence/phase00/corrections/history/audit/commands/git-tags.json\n?? evidence/phase00/corrections/history/audit/commands/git-tracked.json\n?? evidence/phase00/corrections/history/audit/commands/git-untracked.json\n?? evidence/phase00/corrections/history/audit/commands/git-whitespace.json\n?? evidence/phase00/corrections/history/audit/commands/main-environment.json\n?? evidence/phase00/corrections/history/audit/commands/main-locked-dry-run.json\n?? evidence/phase00/corrections/history/audit/commands/main-pip-check.json\n?? evidence/phase00/corrections/history/audit/commands/main-pytest.json\n?? evidence/phase00/corrections/history/audit/commands/main-ruff-format-retry.json\n?? evidence/phase00/corrections/history/audit/commands/main-ruff-format.json\n?? evidence/phase00/corrections/history/audit/commands/main-ruff-lint-retry.json\n?? evidence/phase00/corrections/history/audit/commands/main-ruff-lint.json\n?? evidence/phase00/corrections/history/audit/commands/repository-text-links.json\n?? evidence/phase00/corrections/history/audit/commands/reproduction-environment.json\n?? evidence/phase00/corrections/history/audit/commands/reproduction-locked-dry-run.json\n?? evidence/phase00/corrections/history/audit/commands/reproduction-pip-check.json\n?? evidence/phase00/corrections/history/audit/commands/reproduction-pytest.json\n?? evidence/phase00/corrections/history/audit/commands/reproduction-ruff-format-retry.json\n?? evidence/phase00/corrections/history/audit/commands/reproduction-ruff-format.json\n?? evidence/phase00/corrections/history/audit/commands/reproduction-ruff-lint-retry.json\n?? evidence/phase00/corrections/history/audit/commands/reproduction-ruff-lint.json\n?? evidence/phase00/corrections/history/audit/complete_document_contents.md.txt\n?? evidence/phase00/corrections/history/audit/complete_repository_inventory.md.txt\n?? evidence/phase00/corrections/history/audit/document-inspection.json\n?? evidence/phase00/corrections/history/audit/exact_command_transcript.md.txt\n?? evidence/phase00/corrections/history/audit/integrity-after.json\n?? evidence/phase00/corrections/history/audit/integrity-before.json\n?? evidence/phase00/corrections/history/audit/inventory.json\n?? evidence/phase00/corrections/history/audit/main-pytest.xml\n?? evidence/phase00/corrections/history/audit/main-venv-config.json\n?? evidence/phase00/corrections/history/audit/phase_00_preapproval_audit_report.md.txt\n?? evidence/phase00/corrections/history/audit/remote-audit.json\n?? evidence/phase00/corrections/history/audit/reproduction-pytest.xml\n?? evidence/phase00/corrections/history/audit/reproduction-venv-config.json\n?? evidence/phase00/corrections/history/audit/retry_ruff.py.txt\n?? evidence/phase00/corrections/history/audit/ruff-retry-summary.json\n?? evidence/phase00/corrections/history/audit/secret-screen.json\n?? evidence/phase00/corrections/history/audit/summary.json\n?? evidence/phase00/corrections/history/audit/validator-integrity.json\n?? evidence/phase00/corrections/history/audit/wheel-hashes.json\n?? evidence/phase00/corrections/history/project/docs/decisions/ADR-0002-python-tooling.md\n?? evidence/phase00/corrections/history/project/docs/environment.md\n?? evidence/phase00/corrections/history/project/docs/progress/phase_status.md\n?? evidence/phase00/corrections/history/project/docs/verification/evidence_index.md\n?? evidence/phase00/corrections/history/project/reports/phases/phase_00_report.md\n?? evidence/phase00/corrections/push_query.json\n?? evidence/phase00/corrections/regression/checks/environment.json\n?? evidence/phase00/corrections/regression/checks/git-whitespace.json\n?? evidence/phase00/corrections/regression/checks/pip-check.json\n?? evidence/phase00/corrections/regression/checks/pytest.json\n?? evidence/phase00/corrections/regression/checks/pytest.xml\n?? evidence/phase00/corrections/regression/checks/repository-check.json\n?? evidence/phase00/corrections/regression/checks/ruff-format.json\n?? evidence/phase00/corrections/regression/checks/ruff-lint.json\n?? evidence/phase00/corrections/regression/checks/summary.json\n?? evidence/phase00/corrections/regression/ci_static.json\n?? evidence/phase00/corrections/regression/completion_verification.json\n?? evidence/phase00/corrections/regression/final_documentation_check.json\n?? evidence/phase00/corrections/regression/git_whitespace_reliable.json\n?? evidence/phase00/corrections/regression/scope_verification.json\n?? evidence/phase00/corrections/regression_run.json\n?? evidence/phase00/dependency_sources.json\n?? evidence/phase00/document_audit.json\n?? evidence/phase00/file_manifest.json\n?? evidence/phase00/final_git.json\n?? evidence/phase00/reproduction/environment.json\n?? evidence/phase00/reproduction/git-whitespace.json\n?? evidence/phase00/reproduction/pip-check.json\n?? evidence/phase00/reproduction/pytest.json\n?? evidence/phase00/reproduction/pytest.xml\n?? evidence/phase00/reproduction/repository-check.json\n?? evidence/phase00/reproduction/ruff-format.json\n?? evidence/phase00/reproduction/ruff-lint.json\n?? evidence/phase00/reproduction/summary.json\n?? evidence/phase00/text_normalization.json\n?? experiments/figures/.gitkeep\n?? experiments/results/.gitkeep\n?? experiments/scenarios/.gitkeep\n?? experiments/scripts/.gitkeep\n?? infrastructure/mosquitto/.gitkeep\n?? pyproject.toml\n?? reports/phases/phase_00_corrective_actions.md\n?? reports/phases/phase_00_report.md\n?? requirements-dev.in\n?? requirements-dev.lock\n?? scripts/check_repository.py\n?? scripts/fetch_actionlint.py\n?? scripts/lock_dependencies.py\n?? scripts/record_command.py\n?? scripts/snapshot_phase00.py\n?? scripts/verify_fresh_environment.py\n?? scripts/verify_phase00.py\n?? src/smart_city/__init__.py\n?? tests/determinism/.gitkeep\n?? tests/formal/.gitkeep\n?? tests/integration/.gitkeep\n?? tests/resilience/.gitkeep\n?? tests/smoke/test_installed_package.py\n?? tests/unit/.gitkeep\n",
+      "stderr": ""
+    },
+    "status_long": {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "--git-dir=.git",
+        "--work-tree=.",
+        "--no-optional-locks",
+        "status",
+        "--untracked-files=all"
+      ],
+      "cwd": "<REPOSITORY_ROOT>",
+      "started_utc": "2026-12-27T00:58:53.326723+00:00",
+      "duration_seconds": 0.431257,
+      "exit_code": 0,
+      "stdout": "On branch main\nYour branch is up to date with 'origin/main'.\n\nChanges not staged for commit:\n  (use \"git add <file>...\" to update what will be committed)\n  (use \"git restore <file>...\" to discard changes in working directory)\n\tmodified:   README.md\n\nUntracked files:\n  (use \"git add <file>...\" to include in what will be committed)\n\t.editorconfig\n\t.gitattributes\n\t.github/workflows/ci.yml\n\t.gitignore\n\tAGENTS.md\n\tCONTRIBUTING.md\n\tacademic/demonstration/.gitkeep\n\tacademic/examination/.gitkeep\n\tacademic/presentation/.gitkeep\n\tacademic/report/.gitkeep\n\tacademic/study_guides/.gitkeep\n\tdocs/acceptance_criteria.md\n\tdocs/architecture/.gitkeep\n\tdocs/decisions/ADR-0001-requirements-provenance.md\n\tdocs/decisions/ADR-0002-python-tooling.md\n\tdocs/decisions/README.md\n\tdocs/environment.md\n\tdocs/formal/.gitkeep\n\tdocs/governance/Smart_City_Master_Prompt_01_Governance.md\n\tdocs/governance/Smart_City_Master_Prompt_02_Phased_Roadmap.md\n\tdocs/progress/phase_00_authorization.md\n\tdocs/progress/phase_00_corrections_authorization.md\n\tdocs/progress/phase_status.md\n\tdocs/project_roadmap.md\n\tdocs/protocols/.gitkeep\n\tdocs/research_proposal.md\n\tdocs/risk_register.md\n\tdocs/sources.md\n\tdocs/verification/evidence_index.md\n\tdocs/verification/phase_00_ci_query_erratum.md\n\tevidence/phase00/01-lock-generation.json\n\tevidence/phase00/02-create-environment.json\n\tevidence/phase00/03-install-locked-tools.json\n\tevidence/phase00/04-install-project.json\n\tevidence/phase00/05-fetch-validator.json\n\tevidence/phase00/06-create-reproduction.json\n\tevidence/phase00/07-initial-lint.json\n\tevidence/phase00/08-initial-format.json\n\tevidence/phase00/09-reproduction-tools.json\n\tevidence/phase00/10-text-check-initial.json\n\tevidence/phase00/11-main-suite.json\n\tevidence/phase00/12-reproduction-project.json\n\tevidence/phase00/13-main-corrected-suite.json\n\tevidence/phase00/14-reproduction-suite.json\n\tevidence/phase00/15-final-suite.json\n\tevidence/phase00/actionlint-tool.json\n\tevidence/phase00/baseline.json\n\tevidence/phase00/checks-corrected/environment.json\n\tevidence/phase00/checks-corrected/git-whitespace.json\n\tevidence/phase00/checks-corrected/pip-check.json\n\tevidence/phase00/checks-corrected/pytest.json\n\tevidence/phase00/checks-corrected/pytest.xml\n\tevidence/phase00/checks-corrected/repository-check.json\n\tevidence/phase00/checks-corrected/ruff-format.json\n\tevidence/phase00/checks-corrected/ruff-lint.json\n\tevidence/phase00/checks-corrected/summary.json\n\tevidence/phase00/checks-final/environment.json\n\tevidence/phase00/checks-final/git-whitespace.json\n\tevidence/phase00/checks-final/pip-check.json\n\tevidence/phase00/checks-final/pytest.json\n\tevidence/phase00/checks-final/pytest.xml\n\tevidence/phase00/checks-final/repository-check.json\n\tevidence/phase00/checks-final/ruff-format.json\n\tevidence/phase00/checks-final/ruff-lint.json\n\tevidence/phase00/checks-final/summary.json\n\tevidence/phase00/checks-initial/environment.json\n\tevidence/phase00/checks-initial/git-whitespace.json\n\tevidence/phase00/checks-initial/pip-check.json\n\tevidence/phase00/checks-initial/pytest.json\n\tevidence/phase00/checks-initial/pytest.xml\n\tevidence/phase00/checks-initial/repository-check.json\n\tevidence/phase00/checks-initial/ruff-format.json\n\tevidence/phase00/checks-initial/ruff-lint.json\n\tevidence/phase00/checks-initial/summary.json\n\tevidence/phase00/ci-static-validation.json\n\tevidence/phase00/corrections/baseline.json\n\tevidence/phase00/corrections/command_transcript.md\n\tevidence/phase00/corrections/file_manifest.json\n\tevidence/phase00/corrections/final_git.json\n\tevidence/phase00/corrections/fresh-environment/01-target-absent.json\n\tevidence/phase00/corrections/fresh-environment/02-create-venv.json\n\tevidence/phase00/corrections/fresh-environment/03-interpreter-isolation.json\n\tevidence/phase00/corrections/fresh-environment/04-wheel-hashes.json\n\tevidence/phase00/corrections/fresh-environment/05-install-locked-tools.json\n\tevidence/phase00/corrections/fresh-environment/06-install-project.json\n\tevidence/phase00/corrections/fresh-environment/07-phase00-suite.json\n\tevidence/phase00/corrections/fresh-environment/checks/environment.json\n\tevidence/phase00/corrections/fresh-environment/checks/git-whitespace.json\n\tevidence/phase00/corrections/fresh-environment/checks/pip-check.json\n\tevidence/phase00/corrections/fresh-environment/checks/pytest.json\n\tevidence/phase00/corrections/fresh-environment/checks/pytest.xml\n\tevidence/phase00/corrections/fresh-environment/checks/repository-check.json\n\tevidence/phase00/corrections/fresh-environment/checks/ruff-format.json\n\tevidence/phase00/corrections/fresh-environment/checks/ruff-lint.json\n\tevidence/phase00/corrections/fresh-environment/checks/summary.json\n\tevidence/phase00/corrections/fresh-environment/plan.json\n\tevidence/phase00/corrections/fresh-environment/step_status.json\n\tevidence/phase00/corrections/fresh_environment_run.json\n\tevidence/phase00/corrections/history/archive_receipt.json\n\tevidence/phase00/corrections/history/audit/audit_driver.py.txt\n\tevidence/phase00/corrections/history/audit/build_appendices.py.txt\n\tevidence/phase00/corrections/history/audit/commands/actionlint-version.json\n\tevidence/phase00/corrections/history/audit/commands/actionlint.json\n\tevidence/phase00/corrections/history/audit/commands/git-branch.json\n\tevidence/phase00/corrections/history/audit/commands/git-diff-stat.json\n\tevidence/phase00/corrections/history/audit/commands/git-diff.json\n\tevidence/phase00/corrections/history/audit/commands/git-head.json\n\tevidence/phase00/corrections/history/audit/commands/git-history.json\n\tevidence/phase00/corrections/history/audit/commands/git-ignored.json\n\tevidence/phase00/corrections/history/audit/commands/git-index.json\n\tevidence/phase00/corrections/history/audit/commands/git-remote.json\n\tevidence/phase00/corrections/history/audit/commands/git-status-after.json\n\tevidence/phase00/corrections/history/audit/commands/git-status-long.json\n\tevidence/phase00/corrections/history/audit/commands/git-status.json\n\tevidence/phase00/corrections/history/audit/commands/git-tags.json\n\tevidence/phase00/corrections/history/audit/commands/git-tracked.json\n\tevidence/phase00/corrections/history/audit/commands/git-untracked.json\n\tevidence/phase00/corrections/history/audit/commands/git-whitespace.json\n\tevidence/phase00/corrections/history/audit/commands/main-environment.json\n\tevidence/phase00/corrections/history/audit/commands/main-locked-dry-run.json\n\tevidence/phase00/corrections/history/audit/commands/main-pip-check.json\n\tevidence/phase00/corrections/history/audit/commands/main-pytest.json\n\tevidence/phase00/corrections/history/audit/commands/main-ruff-format-retry.json\n\tevidence/phase00/corrections/history/audit/commands/main-ruff-format.json\n\tevidence/phase00/corrections/history/audit/commands/main-ruff-lint-retry.json\n\tevidence/phase00/corrections/history/audit/commands/main-ruff-lint.json\n\tevidence/phase00/corrections/history/audit/commands/repository-text-links.json\n\tevidence/phase00/corrections/history/audit/commands/reproduction-environment.json\n\tevidence/phase00/corrections/history/audit/commands/reproduction-locked-dry-run.json\n\tevidence/phase00/corrections/history/audit/commands/reproduction-pip-check.json\n\tevidence/phase00/corrections/history/audit/commands/reproduction-pytest.json\n\tevidence/phase00/corrections/history/audit/commands/reproduction-ruff-format-retry.json\n\tevidence/phase00/corrections/history/audit/commands/reproduction-ruff-format.json\n\tevidence/phase00/corrections/history/audit/commands/reproduction-ruff-lint-retry.json\n\tevidence/phase00/corrections/history/audit/commands/reproduction-ruff-lint.json\n\tevidence/phase00/corrections/history/audit/complete_document_contents.md.txt\n\tevidence/phase00/corrections/history/audit/complete_repository_inventory.md.txt\n\tevidence/phase00/corrections/history/audit/document-inspection.json\n\tevidence/phase00/corrections/history/audit/exact_command_transcript.md.txt\n\tevidence/phase00/corrections/history/audit/integrity-after.json\n\tevidence/phase00/corrections/history/audit/integrity-before.json\n\tevidence/phase00/corrections/history/audit/inventory.json\n\tevidence/phase00/corrections/history/audit/main-pytest.xml\n\tevidence/phase00/corrections/history/audit/main-venv-config.json\n\tevidence/phase00/corrections/history/audit/phase_00_preapproval_audit_report.md.txt\n\tevidence/phase00/corrections/history/audit/remote-audit.json\n\tevidence/phase00/corrections/history/audit/reproduction-pytest.xml\n\tevidence/phase00/corrections/history/audit/reproduction-venv-config.json\n\tevidence/phase00/corrections/history/audit/retry_ruff.py.txt\n\tevidence/phase00/corrections/history/audit/ruff-retry-summary.json\n\tevidence/phase00/corrections/history/audit/secret-screen.json\n\tevidence/phase00/corrections/history/audit/summary.json\n\tevidence/phase00/corrections/history/audit/validator-integrity.json\n\tevidence/phase00/corrections/history/audit/wheel-hashes.json\n\tevidence/phase00/corrections/history/project/docs/decisions/ADR-0002-python-tooling.md\n\tevidence/phase00/corrections/history/project/docs/environment.md\n\tevidence/phase00/corrections/history/project/docs/progress/phase_status.md\n\tevidence/phase00/corrections/history/project/docs/verification/evidence_index.md\n\tevidence/phase00/corrections/history/project/reports/phases/phase_00_report.md\n\tevidence/phase00/corrections/push_query.json\n\tevidence/phase00/corrections/regression/checks/environment.json\n\tevidence/phase00/corrections/regression/checks/git-whitespace.json\n\tevidence/phase00/corrections/regression/checks/pip-check.json\n\tevidence/phase00/corrections/regression/checks/pytest.json\n\tevidence/phase00/corrections/regression/checks/pytest.xml\n\tevidence/phase00/corrections/regression/checks/repository-check.json\n\tevidence/phase00/corrections/regression/checks/ruff-format.json\n\tevidence/phase00/corrections/regression/checks/ruff-lint.json\n\tevidence/phase00/corrections/regression/checks/summary.json\n\tevidence/phase00/corrections/regression/ci_static.json\n\tevidence/phase00/corrections/regression/completion_verification.json\n\tevidence/phase00/corrections/regression/final_documentation_check.json\n\tevidence/phase00/corrections/regression/git_whitespace_reliable.json\n\tevidence/phase00/corrections/regression/scope_verification.json\n\tevidence/phase00/corrections/regression_run.json\n\tevidence/phase00/dependency_sources.json\n\tevidence/phase00/document_audit.json\n\tevidence/phase00/file_manifest.json\n\tevidence/phase00/final_git.json\n\tevidence/phase00/reproduction/environment.json\n\tevidence/phase00/reproduction/git-whitespace.json\n\tevidence/phase00/reproduction/pip-check.json\n\tevidence/phase00/reproduction/pytest.json\n\tevidence/phase00/reproduction/pytest.xml\n\tevidence/phase00/reproduction/repository-check.json\n\tevidence/phase00/reproduction/ruff-format.json\n\tevidence/phase00/reproduction/ruff-lint.json\n\tevidence/phase00/reproduction/summary.json\n\tevidence/phase00/text_normalization.json\n\texperiments/figures/.gitkeep\n\texperiments/results/.gitkeep\n\texperiments/scenarios/.gitkeep\n\texperiments/scripts/.gitkeep\n\tinfrastructure/mosquitto/.gitkeep\n\tpyproject.toml\n\treports/phases/phase_00_corrective_actions.md\n\treports/phases/phase_00_report.md\n\trequirements-dev.in\n\trequirements-dev.lock\n\tscripts/check_repository.py\n\tscripts/fetch_actionlint.py\n\tscripts/lock_dependencies.py\n\tscripts/record_command.py\n\tscripts/snapshot_phase00.py\n\tscripts/verify_fresh_environment.py\n\tscripts/verify_phase00.py\n\tsrc/smart_city/__init__.py\n\ttests/determinism/.gitkeep\n\ttests/formal/.gitkeep\n\ttests/integration/.gitkeep\n\ttests/resilience/.gitkeep\n\ttests/smoke/test_installed_package.py\n\ttests/unit/.gitkeep\n\nno changes added to commit (use \"git add\" and/or \"git commit -a\")\n",
+      "stderr": ""
+    },
+    "tracked": {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "--git-dir=.git",
+        "--work-tree=.",
+        "--no-optional-locks",
+        "ls-files"
+      ],
+      "cwd": "<REPOSITORY_ROOT>",
+      "started_utc": "2026-12-27T00:58:53.758014+00:00",
+      "duration_seconds": 0.057465,
+      "exit_code": 0,
+      "stdout": "README.md\n",
+      "stderr": ""
+    },
+    "tracked_diff": {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "--git-dir=.git",
+        "--work-tree=.",
+        "--no-optional-locks",
+        "diff",
+        "--stat"
+      ],
+      "cwd": "<REPOSITORY_ROOT>",
+      "started_utc": "2026-12-27T00:58:53.815516+00:00",
+      "duration_seconds": 0.031902,
+      "exit_code": 0,
+      "stdout": " README.md | 77 ++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++-\n 1 file changed, 76 insertions(+), 1 deletion(-)\n",
+      "stderr": ""
+    },
+    "whitespace": {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "--git-dir=.git",
+        "--work-tree=.",
+        "--no-optional-locks",
+        "diff",
+        "--check"
+      ],
+      "cwd": "<REPOSITORY_ROOT>",
+      "started_utc": "2026-12-27T00:58:53.847443+00:00",
+      "duration_seconds": 0.029231,
+      "exit_code": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    "remote": {
+      "command": [
+        "git",
+        "-c",
+        "core.fsmonitor=false",
+        "--git-dir=.git",
+        "--work-tree=.",
+        "--no-optional-locks",
+        "remote",
+        "-v"
+      ],
+      "cwd": "<REPOSITORY_ROOT>",
+      "started_utc": "2026-12-27T00:58:53.876696+00:00",
+      "duration_seconds": 0.027452,
+      "exit_code": 0,
+      "stdout": "origin\thttps://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator.git (fetch)\norigin\thttps://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator.git (push)\n",
+      "stderr": ""
+    }
+  },
+  "historical_snapshots": "evidence/phase00/final_git.json and file_manifest.json unchanged",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/final_git.json",
+    "original_sha256": "733118a7e2377f3c17465ad629ac0f07f67720ab190f0564c6444d76007f8e29",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

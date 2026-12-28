@@ -1,0 +1,14 @@
+{
+  "expected": "54ca21be3de4c7cfa26914aa8b61bd76bf573ef3caac5f80d110558cdf241718",
+  "actual": "54ca21be3de4c7cfa26914aa8b61bd76bf573ef3caac5f80d110558cdf241718",
+  "release": "1.7.12",
+  "archive_verified_historically": true,
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/validator-integrity.json",
+    "original_sha256": "28c1d80ab0a58d2941e03f9ec1a4b5b564049266e849aee5bb7a4346abd04960",
+    "redaction_categories": [],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

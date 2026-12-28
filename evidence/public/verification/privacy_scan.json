@@ -1,0 +1,21 @@
+{
+  "command": [
+    "<PYTHON_BASE>\\python.exe",
+    "scripts/evidence_privacy.py"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-28T09:22:16.093269+00:00",
+  "duration_seconds": 1.067328,
+  "exit_code": 0,
+  "stdout": "{\n  \"scope\": \"working candidate bytes\",\n  \"files\": 242,\n  \"findings\": [],\n  \"limitation\": \"Bounded automated screen; contextual review remains required\"\n}\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/9fca27aeddfb4e0e813e431cbd73e22a",
+    "original_sha256": "d9bc279d07af2432db9111b567fae6e782b0640f520da9fdb42630779a944789",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

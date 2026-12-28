@@ -1,0 +1,6 @@
+# Reviewed direct tools; regenerate the complete hash lock explicitly, never at install time.
+pip==26.3.1
+pytest==9.2.0
+ruff==0.17.8
+setuptools==84.2.1
+wheel==0.48.0

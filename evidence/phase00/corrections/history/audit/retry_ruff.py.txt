@@ -1,0 +1,15 @@
+"""Retry only failed audit invocations; preserve original records and candidate bytes."""
+
+import audit_driver as audit
+
+audit.ENV["RUFF_NO_CACHE"] = "true"
+for label, folder in [("main", ".venv"), ("reproduction", ".venv-repro")]:
+    python = str(audit.ROOT / folder / "Scripts/python.exe")
+    audit.run(f"{label}-ruff-lint-retry", [python, "-m", "ruff", "check", "."])
+    audit.run(f"{label}-ruff-format-retry", [python, "-m", "ruff", "format", "--check", "."])
+audit.write("ruff-retry-summary.json", {
+    "original_error": "Audit invocation used RUFF_NO_CACHE=1; Ruff requires true or false.",
+    "retry_environment": {"RUFF_NO_CACHE": "true"},
+    "commands": {name: value["exit_code"] for name, value in audit.RESULTS.items()},
+    "integrity_after": audit.integrity(),
+})

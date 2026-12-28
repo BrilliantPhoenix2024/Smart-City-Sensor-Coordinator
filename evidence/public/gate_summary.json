@@ -1,0 +1,47 @@
+{
+  "recorded_utc": "2026-12-28T09:24:03.328995+00:00",
+  "archive_originals_verified": 218,
+  "original_repository_sources": 214,
+  "historical_json_payloads_equivalent": 138,
+  "protected_scientific_and_lock_files_byte_identical": [
+    "docs/governance/Smart_City_Master_Prompt_01_Governance.md",
+    "docs/governance/Smart_City_Master_Prompt_02_Phased_Roadmap.md",
+    "docs/research_proposal.md",
+    "docs/project_roadmap.md",
+    "docs/risk_register.md",
+    "docs/decisions/README.md",
+    "requirements-dev.in",
+    "requirements-dev.lock",
+    "pyproject.toml",
+    "src/smart_city/__init__.py"
+  ],
+  "archive_outside_git": true,
+  "restricted_DACL_verified": true,
+  "contextual_review": "Project-owned working academic brief/governance with intentional author attribution; classified historical/command derivatives. No added third-party paper, private course document, binary/env/cache material or unapproved science/application work.",
+  "detection_limit": "Pattern scan is bounded, not a proof of total secrecy.",
+  "local_tests": {
+    "collected": 4,
+    "passed": 4,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+  },
+  "local_gate_results": "pytest/Ruff/format/pip/text/whitespace/actionlint/wheel checks exit 0",
+  "dependency_versions_changed": false,
+  "comparison_attempt": {
+    "initial_exit_code": 1,
+    "initial_assertion": "A historical environment record compared unequal under a newly refined interpreter-root placeholder.",
+    "cause": "Checker used new binding set for historical derivatives.",
+    "resolution": "Compared using documented historical binding set; all 138 historical JSON payloads matched; no public bytes corrected to force a pass.",
+    "resolved_comparison_exit_code": 0
+  },
+  "publication_state": "Worktree gates satisfied; actual staged gate required before commit",
+  "hosted_CI": "NOT VERIFIED; AC00-04 PARTIAL",
+  "access_control_review": {
+    "initial_literal_allowlist_comparison_exit": 1,
+    "resolved_gate_exit": 0,
+    "owner_scoped_entries": 23,
+    "unapproved_access_grants": 0,
+    "resolution": "Standard owner-scoped ACEs resolve only to already approved owners; no permission broadening. Initial diagnostics preserved privately."
+  }
+}

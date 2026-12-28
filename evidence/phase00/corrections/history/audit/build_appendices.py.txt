@@ -1,0 +1,100 @@
+"""Assemble complete audit appendices without editing any project file."""
+
+import hashlib
+import json
+from pathlib import Path
+
+ROOT = Path(r"<REPOSITORY_ROOT>")
+OUT = Path(__file__).resolve().parent
+DOCS = [
+    "docs/research_proposal.md", "docs/project_roadmap.md", "docs/risk_register.md",
+    "docs/decisions/README.md", "docs/decisions/ADR-0001-requirements-provenance.md",
+    "docs/decisions/ADR-0002-python-tooling.md", "docs/verification/evidence_index.md",
+    "docs/progress/phase_status.md", "docs/progress/phase_00_authorization.md",
+    "docs/acceptance_criteria.md", "docs/environment.md", "docs/sources.md",
+    "docs/governance/Smart_City_Master_Prompt_01_Governance.md",
+    "docs/governance/Smart_City_Master_Prompt_02_Phased_Roadmap.md",
+    "README.md", "CONTRIBUTING.md", "AGENTS.md", "pyproject.toml",
+    "requirements-dev.in", "requirements-dev.lock", ".github/workflows/ci.yml",
+    ".gitignore", ".gitattributes", "tests/smoke/test_installed_package.py",
+    "src/smart_city/__init__.py", "reports/phases/phase_00_report.md",
+]
+
+
+def block(text, language="text"):
+    return f"``````{language}\n{text}" + ("" if text.endswith("\n") else "\n") + "``````\n"
+
+
+def write(name, text):
+    (OUT / name).write_text(text, encoding="utf-8", newline="\n")
+
+
+def main():
+    parts = ["# Appendix A — Complete project document contents\n\n",
+             "Date: 2026-12-27 (Asia/Tehran). These are complete, unabridged snapshots,\n",
+             "not rewritten summaries. Source files remain unchanged. RQ1-RQ3, scope,\n",
+             "exclusions, requirements and six deliverables are inside the complete\n",
+             "research proposal. Both the project roadmap and the full authoritative\n",
+             "Phase 00-13 roadmap are included. Historical report statements flagged\n",
+             "by this audit remain verbatim here; their inclusion is not endorsement.\n\n"]
+    for name in DOCS:
+        path = ROOT / name
+        data = path.read_bytes()
+        parts += [f"## {name}\n\n", f"Source: [{name}]({path.as_posix()})  \n",
+                  f"SHA-256: `{hashlib.sha256(data).hexdigest()}`\n\n",
+                  block(data.decode("utf-8"), "markdown" if path.suffix == ".md" else "text"), "\n"]
+    write("complete_document_contents.md", "".join(parts))
+    parts = ["# Appendix B — Exact command output and exit-code transcript\n\n",
+             "Commands ran from the repository root. JSON argument vectors are\n",
+             "authoritative; no shell reconstruction is required. stdout and stderr\n",
+             "are shown separately in full. Empty streams are empty code blocks.\n",
+             "For readable display, NUL separators from git -z are shown as literal\n",
+             "\\0; raw JSON command records preserve the actual output strings.\n",
+             "Audit child environment: PYTHONDONTWRITEBYTECODE=1; temporary output\n",
+             "outside the repository; Ruff initially RUFF_NO_CACHE=1 (invalid),\n",
+             "then RUFF_NO_CACHE=true on explicitly labeled retries. Original\n",
+             "failed invocations are retained. Git snapshots use command-scoped\n",
+             "core.fsmonitor=false; no Git configuration is written.\n\n"]
+    for path in sorted((OUT / "commands").glob("*.json")):
+        row = json.loads(path.read_text())
+        parts += [f"## {path.stem}\n\n", f"Raw record: [{path.name}]({path.as_posix()})\n\n",
+                  "Argument vector:\n\n", block(json.dumps(row["command"], indent=2), "json"),
+                  f"Exit code: **{row['exit_code']}**  \nWorking directory: `{row['cwd']}`\n\n",
+                  "stdout:\n\n", block(row["stdout"].replace("\0", "\\0")),
+                  "stderr:\n\n", block(row["stderr"].replace("\0", "\\0")), "\n"]
+    parts.append("## Historical implementation command records — complete outputs\n\n")
+    for path in sorted((ROOT / "evidence/phase00").rglob("*.json")):
+        row = json.loads(path.read_text())
+        if not isinstance(row, dict) or not {"command", "exit_code", "stdout", "stderr"} <= row.keys():
+            continue
+        name = path.relative_to(ROOT).as_posix()
+        parts += [f"### {name}\n\n", "Argument vector:\n\n",
+                  block(json.dumps(row["command"], indent=2), "json"),
+                  f"Exit code: **{row['exit_code']}**\n\n", "stdout:\n\n", block(row["stdout"]),
+                  "stderr:\n\n", block(row["stderr"]), "\n"]
+    write("exact_command_transcript.md", "".join(parts))
+    inventory = json.loads((OUT / "inventory.json").read_text())
+    long_status = json.loads((OUT / "commands/git-status-long.json").read_text())
+    short_status = json.loads((OUT / "commands/git-status.json").read_text())
+    parts = ["# Appendix C — Complete repository status and candidate inventory\n\n",
+             "All candidate files are listed, including every untracked new file.\n",
+             "Audit artifacts reside outside the repository and are not candidate\n",
+             "changes. No file was staged. The old manifest's 109 entries match;\n",
+             "the 110th candidate file is that manifest itself.\n\n",
+             "## Complete long git status\n\n", block(long_status["stdout"]),
+             "## Complete porcelain git status\n\n", block(short_status["stdout"]),
+             "## Diff including new files\n\n",
+             "Git's tracked diff: README.md, 76 insertions and 1 deletion.\n",
+             f"New untracked files: {inventory['untracked_count']}; ",
+             f"{sum(r['lines'] for r in inventory['files'] if r['status']=='untracked')} current text lines ",
+             "(line-count inventory, not a staged Git diff or a test metric).\n\n",
+             "| Path | State | Bytes | Text lines | SHA-256 |\n",
+             "|---|---|---:|---:|---|\n"]
+    for row in inventory["files"]:
+        parts.append(f"| {row['path']} | {row['status']} | {row['bytes']} | {row['lines']} | `{row['sha256']}` |\n")
+    write("complete_repository_inventory.md", "".join(parts))
+    print(f"Created complete snapshots of {len(DOCS)} documents, exact current/historical command transcript and {len(inventory['files'])}-file inventory.")
+
+
+if __name__ == "__main__":
+    main()

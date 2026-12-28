@@ -1,0 +1,18 @@
+{
+  "classification": "sanitized_public_text_derivative",
+  "original_id": "generated/826c52cc4d2d449690849c34b2f4f24d",
+  "original_sha256": "3d221a0766a13ea596e9ef2234a8cdf5daed9429e32ff2b5b16ce9b67a9726a7",
+  "public_sha256": "824dd37339c4f1fdc19546c3ec4b7b747f7ed8a8df102e481ce76da810f5f42c",
+  "categories": [
+    "host_identifier",
+    "lossless_xml_whitespace_references",
+    "xml_value_aware_sanitization"
+  ],
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/b7ea27e176714a878c41a604f3cd4ac5",
+    "original_sha256": "6b7695a251a1fc41fb694438007ff40d4905d772ac2d287e45b3f9002825ad12",
+    "redaction_categories": [],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

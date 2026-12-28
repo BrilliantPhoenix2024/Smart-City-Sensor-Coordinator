@@ -1,0 +1,26 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-repro\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "format",
+    "--check",
+    "."
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:50:47.548801+00:00",
+  "duration_seconds": 0.156089,
+  "exit_code": 0,
+  "stdout": "26 files already formatted\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/reproduction/ruff-format.json",
+    "original_sha256": "d811b645319bd140a855404c0d87681be38847627ae62a656643f516923ee5c2",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

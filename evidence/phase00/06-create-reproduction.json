@@ -1,0 +1,24 @@
+{
+  "command": [
+    "python",
+    "-m",
+    "venv",
+    ".venv-repro"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:48:21.947594+00:00",
+  "duration_seconds": 18.777209,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/06-create-reproduction.json",
+    "original_sha256": "25692fca5635a7e81e45013048deea5d53bd677019d10fb7b18e8c08eec0673e",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

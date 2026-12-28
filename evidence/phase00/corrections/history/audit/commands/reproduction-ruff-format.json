@@ -1,0 +1,26 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-repro\\Scripts\\python.exe",
+    "-m",
+    "ruff",
+    "format",
+    "--check",
+    "."
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "recorded_utc": "2026-12-27T00:41:57.764569+00:00",
+  "duration_seconds": 0.145776,
+  "exit_code": 2,
+  "stdout": "",
+  "stderr": "error: invalid value '1' for '--no-cache'\n  [possible values: true, false]\n\nFor more information, try '--help'.\n",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/commands/reproduction-ruff-format.json",
+    "original_sha256": "17d2a05350bc86c140c496a1514afdc659726385d2c194c17928e4c7b71a4cde",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

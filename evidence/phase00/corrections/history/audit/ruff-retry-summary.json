@@ -1,0 +1,17 @@
+{
+  "original_error": "Audit invocation used RUFF_NO_CACHE=1; Ruff requires true or false.",
+  "retry_environment": {
+    "RUFF_NO_CACHE": "true"
+  },
+  "commands": {
+    "main-ruff-lint-retry": 0,
+    "main-ruff-format-retry": 0,
+    "reproduction-ruff-lint-retry": 0,
+    "reproduction-ruff-format-retry": 0
+  },
+  "integrity_after": {
+    "manifest_entries": 109,
+    "changes": [],
+    "manifest_sha256": "44433eae01c49ea26fd4b937860d85fad92fb0321db8c8e7c4d0166ab6fa3c15"
+  }
+}

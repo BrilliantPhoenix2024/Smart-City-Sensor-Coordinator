@@ -1,0 +1,24 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-phase00-c00-02-3fa4e2ced32847a4bb61e793d7afd403\\Scripts\\python.exe",
+    "scripts/verify_phase00.py",
+    "--output",
+    "<REPOSITORY_ROOT>\\evidence\\phase00\\corrections\\fresh-environment\\checks"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-27T00:53:51.109246+00:00",
+  "duration_seconds": 8.249809,
+  "exit_code": 0,
+  "stdout": "<REPOSITORY_ROOT>\\evidence\\phase00\\corrections\\fresh-environment\\checks\\pytest.json: exit 0\n============================= test session starts =============================\nplatform win32 -- Python 3.13.16, pytest-9.2.0, pluggy-1.7.0\nrootdir: <REPOSITORY_ROOT>\nconfigfile: pyproject.toml\ntestpaths: tests\ncollected 1 item\n\ntests\\smoke\\test_installed_package.py .                                  [100%]\n\n- generated xml file: <REPOSITORY_ROOT>\\evidence\\phase00\\corrections\\fresh-environment\\checks\\pytest.xml -\n============================== 1 passed in 1.25s ==============================\n<REPOSITORY_ROOT>\\evidence\\phase00\\corrections\\fresh-environment\\checks\\ruff-lint.json: exit 0\nAll checks passed!\n<REPOSITORY_ROOT>\\evidence\\phase00\\corrections\\fresh-environment\\checks\\ruff-format.json: exit 0\n33 files already formatted\n<REPOSITORY_ROOT>\\evidence\\phase00\\corrections\\fresh-environment\\checks\\pip-check.json: exit 0\nNo broken requirements found.\n<REPOSITORY_ROOT>\\evidence\\phase00\\corrections\\fresh-environment\\checks\\repository-check.json: exit 0\nInspected 189 reviewable repository files (Git ignored caches excluded).\nText/link errors: 0\n<REPOSITORY_ROOT>\\evidence\\phase00\\corrections\\fresh-environment\\checks\\git-whitespace.json: exit 0\nhint: core.useBuiltinFSMonitor=true is deprecated;please set core.fsmonitor=true instead\nhint: Disable this message with \"git config advice.useCoreFSMonitorConfig false\"\nerror: daemon terminated\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/fresh-environment/07-phase00-suite.json",
+    "original_sha256": "126b8d7b8cd6cb976fc01fbb3489e734d72ad66051c35688c84561dd1c4744ee",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

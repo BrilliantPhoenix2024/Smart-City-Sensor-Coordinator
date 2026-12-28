@@ -1,0 +1,24 @@
+{
+  "command": [
+    ".cache/tools/actionlint.exe",
+    "-color",
+    "-shellcheck=",
+    "-pyflakes=",
+    ".github/workflows/ci.yml"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-28T14:14:24.750574+00:00",
+  "duration_seconds": 0.710953,
+  "exit_code": 0,
+  "stdout": "",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "generated/e2b5c53a9382460fa2e8471505c7d2f2",
+    "original_sha256": "c37c6e27ac0c6c4eb15c26600741821ac4b88a91d7fb64cb0e09fcac433adac7",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "outcomes": "Actual outcomes preserved; roots are symbolic, not executable bindings"
+  }
+}

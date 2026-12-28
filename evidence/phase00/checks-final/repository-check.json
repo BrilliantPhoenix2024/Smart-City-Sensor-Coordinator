@@ -1,0 +1,22 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv\\Scripts\\python.exe",
+    "scripts/check_repository.py"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:52:14.909807+00:00",
+  "duration_seconds": 0.321541,
+  "exit_code": 0,
+  "stdout": "Inspected 103 reviewable repository files (Git ignored caches excluded).\nText/link errors: 0\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/checks-final/repository-check.json",
+    "original_sha256": "95ad25e240413bd2f53649ee87d40fe3d9a6e1422016ae0454379e1b3497d166",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

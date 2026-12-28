@@ -1,0 +1,21 @@
+{
+  "recorded_utc": "2026-12-27T00:58:18.755668+00:00",
+  "status": "PASS",
+  "baseline_head": "ba5c296396b0acf82217fe6dfc6d599972d87469",
+  "absence_completed_before_creation": true,
+  "locked_install_completed_before_project_install": true,
+  "fresh_and_regression_pytest": {
+    "collected": 1,
+    "passed": 1,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0,
+    "distinct_tests": 1
+  },
+  "all_quality_scope_static_checks_exit_zero": true,
+  "both_reports_have_A_to_I": true,
+  "corrective_report_preserves_exact_acceptance_text": true,
+  "phase_state": "REVIEW PENDING",
+  "recommendation": "READY FOR CONDITIONAL APPROVAL",
+  "hosted_CI": "NOT VERIFIED; AC00-04 PARTIAL"
+}

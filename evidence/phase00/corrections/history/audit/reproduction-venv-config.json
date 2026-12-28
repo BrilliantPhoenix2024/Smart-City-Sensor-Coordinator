@@ -1,0 +1,14 @@
+{
+  "path": "<REPOSITORY_ROOT>\\.venv-repro\\pyvenv.cfg",
+  "content": "home = <USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\ninclude-system-site-packages = false\nversion = 3.13.16\nexecutable = <USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe\ncommand = <USER_HOME>\\AppData\\Local\\Programs\\Python\\Python313\\python.exe -m venv <REPOSITORY_ROOT>\\.venv-repro\n",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/reproduction-venv-config.json",
+    "original_sha256": "9b533c5890f1b5db9cbe3cd2f24e04b736c71959e33580da7a61378fedd3e446",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

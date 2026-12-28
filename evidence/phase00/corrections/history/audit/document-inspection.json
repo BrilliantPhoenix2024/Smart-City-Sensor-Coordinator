@@ -1,0 +1,19 @@
+{
+  "governance": {
+    "Smart_City_Master_Prompt_01_Governance.md": {
+      "byte_identical": true,
+      "sha256": "294692f7eb0257d6f1ca04bfeab98fdd884c663d0abd09ebd7aa4a5616541c36"
+    },
+    "Smart_City_Master_Prompt_02_Phased_Roadmap.md": {
+      "byte_identical": true,
+      "sha256": "53d56840a38478612e80092b072453ee89547f961eff60eb12ea4ebffae4b996"
+    }
+  },
+  "all_acceptance_text_identical": true,
+  "canonical_phase_count": 14,
+  "roadmap_phase_count": 14,
+  "source_files": [
+    "src/smart_city/__init__.py"
+  ],
+  "source_docstring_only": true
+}

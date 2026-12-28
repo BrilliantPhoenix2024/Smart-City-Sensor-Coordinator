@@ -1,0 +1,8 @@
+{
+  "pytest": 1,
+  "ruff-lint": 0,
+  "ruff-format": 0,
+  "pip-check": 0,
+  "repository-check": 0,
+  "git-whitespace": 0
+}

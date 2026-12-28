@@ -1,0 +1,177 @@
+"""Independent read-only Phase 00 audit; all generated records stay outside the repository."""
+
+import ast
+import hashlib
+import json
+import os
+import re
+import subprocess
+import sys
+from datetime import UTC, datetime
+from pathlib import Path
+from time import perf_counter
+
+ROOT = Path(r"<REPOSITORY_ROOT>")
+OUT = Path(__file__).resolve().parent
+GIT = ["git", "-c", "core.fsmonitor=false", "--git-dir=.git", "--work-tree=.",
+       "--no-optional-locks"]
+EXPECTED = "ba5c296396b0acf82217fe6dfc6d599972d87469"
+RESULTS = {}
+ENV = {**os.environ, "PYTHONDONTWRITEBYTECODE": "1", "RUFF_NO_CACHE": "1",
+       "PIP_DISABLE_PIP_VERSION_CHECK": "1", "TMP": str(OUT / "tmp"),
+       "TEMP": str(OUT / "tmp")}
+
+
+def write(path, value):
+    path = OUT / path
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(value, indent=2) + "\n", encoding="utf-8", newline="\n")
+
+
+def run(name, command):
+    start = perf_counter()
+    try:
+        completed = subprocess.run(command, cwd=ROOT, env=ENV, capture_output=True,
+                                   text=True, encoding="utf-8", errors="replace",
+                                   timeout=180, check=False)
+        code, stdout, stderr = completed.returncode, completed.stdout, completed.stderr
+    except (OSError, subprocess.TimeoutExpired) as error:
+        code, stdout, stderr = 124, "", str(error)
+    record = {"command": command, "cwd": str(ROOT),
+              "recorded_utc": datetime.now(UTC).isoformat(),
+              "duration_seconds": round(perf_counter() - start, 6),
+              "exit_code": code, "stdout": stdout, "stderr": stderr}
+    RESULTS[name] = record
+    write(f"commands/{name}.json", record)
+    print(f"{name}: exit {code}", flush=True)
+    return record
+
+
+def integrity():
+    manifest = json.loads((ROOT / "evidence/phase00/file_manifest.json").read_text())
+    changes = []
+    for entry in manifest["files"]:
+        path = ROOT / entry["path"]
+        actual = hashlib.sha256(path.read_bytes()).hexdigest() if path.is_file() else None
+        if actual != entry["sha256"]:
+            changes.append({"path": entry["path"], "expected": entry["sha256"], "actual": actual})
+    return {"manifest_entries": len(manifest["files"]), "changes": changes,
+            "manifest_sha256": hashlib.sha256((ROOT / "evidence/phase00/file_manifest.json").read_bytes()).hexdigest()}
+
+
+def main():
+    (OUT / "tmp").mkdir(exist_ok=True)
+    head = run("git-head", GIT + ["rev-parse", "HEAD"])
+    branch = run("git-branch", GIT + ["branch", "--show-current"])
+    staged = run("git-index", GIT + ["diff", "--cached", "--name-status"])
+    if head["stdout"].strip() != EXPECTED or branch["stdout"].strip() != "main" or staged["stdout"]:
+        raise SystemExit("Unexpected baseline/index discrepancy: stopped without corrections.")
+    before = integrity()
+    if before["changes"]:
+        write("integrity-before.json", before)
+        raise SystemExit("Candidate bytes differ from the prior review manifest: stop.")
+    write("integrity-before.json", before)
+    status = run("git-status", GIT + ["status", "--porcelain=v1", "--untracked-files=all"])
+    run("git-status-long", GIT + ["status", "--untracked-files=all"])
+    tracked = run("git-tracked", GIT + ["ls-files", "-z"])
+    untracked = run("git-untracked", GIT + ["ls-files", "--others", "--exclude-standard", "-z"])
+    run("git-diff-stat", GIT + ["diff", "--stat"])
+    run("git-diff", GIT + ["diff", "--", "README.md"])
+    run("git-whitespace", GIT + ["diff", "--check"])
+    run("git-remote", GIT + ["remote", "-v"])
+    run("git-history", GIT + ["log", "--format=%H %s"])
+    run("git-tags", GIT + ["tag", "--list"])
+    run("git-ignored", GIT + ["check-ignore", "-v", "--no-index", ".venv/pyvenv.cfg",
+        ".venv-repro/pyvenv.cfg", ".cache/lock-wheels", "build/", "src/smart_city/__pycache__",
+        ".env", ".env.local", "evidence/local/audit.tmp"])
+    files = sorted(set(tracked["stdout"].strip("\0").split("\0") +
+                       untracked["stdout"].strip("\0").split("\0")))
+    inventory = []
+    for name in files:
+        path = ROOT / name
+        data = path.read_bytes()
+        inventory.append({"path": name, "status": "modified tracked" if name == "README.md" else "untracked",
+                          "bytes": len(data), "lines": len(data.splitlines()),
+                          "sha256": hashlib.sha256(data).hexdigest()})
+    write("inventory.json", {"tracked": ["README.md"], "modified": ["README.md"],
+                             "untracked_count": len(inventory) - 1, "files": inventory})
+    copy_checks = {}
+    for path in (ROOT / "docs/governance").glob("*.md"):
+        original = ROOT.parent / "Smart-City-Sensor-Coordinator-Docs" / path.name
+        copy_checks[path.name] = {"byte_identical": path.read_bytes() == original.read_bytes(),
+                                 "sha256": hashlib.sha256(path.read_bytes()).hexdigest()}
+    canonical = (ROOT / "docs/governance/Smart_City_Master_Prompt_02_Phased_Roadmap.md").read_text()
+    criteria = (ROOT / "docs/acceptance_criteria.md").read_text()
+    extract = lambda text: re.findall(r"^- AC\d{2}-\d{2} .+$", text, re.M)
+    source_files = list((ROOT / "src").rglob("*.py"))
+    source_ast = ast.parse(source_files[0].read_text())
+    documents = {"governance": copy_checks, "all_acceptance_text_identical": extract(canonical) == extract(criteria),
+                 "canonical_phase_count": len(re.findall(r"^## PHASE \d{2}", canonical, re.M)),
+                 "roadmap_phase_count": len(re.findall(r"^\| \d{2} \|", (ROOT / "docs/project_roadmap.md").read_text(), re.M)),
+                 "source_files": [p.relative_to(ROOT).as_posix() for p in source_files],
+                 "source_docstring_only": len(source_files) == 1 and len(source_ast.body) == 1 and
+                    isinstance(source_ast.body[0], ast.Expr) and isinstance(source_ast.body[0].value, ast.Constant)}
+    write("document-inspection.json", documents)
+    deps = json.loads((ROOT / "evidence/phase00/dependency_sources.json").read_text())
+    wheel_checks = []
+    for package in deps["packages"]:
+        path = ROOT / ".cache/lock-wheels" / package["downloaded_wheel"]
+        actual = hashlib.sha256(path.read_bytes()).hexdigest() if path.exists() else None
+        wheel_checks.append({"package": package["name"], "version": package["version"],
+            "wheel": package["downloaded_wheel"], "actual_sha256": actual,
+            "recorded_sha256": package["sha256"], "recorded_source": package["source"],
+            "matches_recorded_source_and_allowed_hashes": actual == package["sha256"] and actual in package["allowed_wheel_hashes"]})
+    write("wheel-hashes.json", wheel_checks)
+    executable = ROOT / ".cache/tools/actionlint.exe"
+    validator = json.loads((ROOT / "evidence/phase00/actionlint-tool.json").read_text())
+    write("validator-integrity.json", {"expected": validator["executable_sha256"],
+        "actual": hashlib.sha256(executable.read_bytes()).hexdigest(),
+        "release": validator["version"], "archive_verified_historically": validator["checksum_matches_upstream"]})
+    run("actionlint-version", [str(executable), "-version"])
+    run("actionlint", [str(executable), "-color", "-shellcheck=", "-pyflakes=", ".github/workflows/ci.yml"])
+    environment_code = (
+        "import sys,platform,importlib.metadata as m,json,smart_city; "
+        "print(json.dumps({'python':sys.version,'platform':platform.platform(),'executable':sys.executable,"
+        "'prefix':sys.prefix,'base_prefix':sys.base_prefix,'installed_source':smart_city.__file__,"
+        "'packages':sorted([(d.metadata['Name'],d.version) for d in m.distributions()])},indent=2))"
+    )
+    for label, folder in [("main", ".venv"), ("reproduction", ".venv-repro")]:
+        python = str(ROOT / folder / "Scripts/python.exe")
+        write(f"{label}-venv-config.json", {"path": str(ROOT / folder / "pyvenv.cfg"),
+              "content": (ROOT / folder / "pyvenv.cfg").read_text()})
+        run(f"{label}-environment", [python, "-I", "-c", environment_code])
+        run(f"{label}-pytest", [python, "-m", "pytest", "-p", "no:cacheprovider", "--basetemp",
+            str(OUT / f"tmp-{label}"), "--junitxml", str(OUT / f"{label}-pytest.xml")])
+        run(f"{label}-ruff-lint", [python, "-m", "ruff", "check", "."])
+        run(f"{label}-ruff-format", [python, "-m", "ruff", "format", "--check", "."])
+        run(f"{label}-pip-check", [python, "-m", "pip", "check"])
+        run(f"{label}-locked-dry-run", [python, "-m", "pip", "install", "--no-index", "--no-cache-dir",
+            "--find-links", ".cache/lock-wheels", "--only-binary=:all:", "--require-hashes",
+            "--dry-run", "--ignore-installed", "-r", "requirements-dev.lock"])
+    run("repository-text-links", [str(ROOT / ".venv/Scripts/python.exe"), "scripts/check_repository.py"])
+    secret_patterns = {
+        "private_key_header": r"-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----",
+        "github_token_shape": r"\bgh[pousr]_[A-Za-z0-9]{30,}\b|\bgithub_pat_[A-Za-z0-9_]{40,}\b",
+        "aws_access_key_shape": r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b",
+    }
+    findings = []
+    for name in files:
+        text = (ROOT / name).read_text(encoding="utf-8")
+        for pattern_id, pattern in secret_patterns.items():
+            if re.search(pattern, text):
+                findings.append({"path": name, "pattern": pattern_id})
+    write("secret-screen.json", {"file_count": len(files), "findings": findings,
+         "limitations": "Limited credential-shape screen plus file review, not exhaustive secret detection. No matches are printed."})
+    after = integrity()
+    write("integrity-after.json", after)
+    final_status = run("git-status-after", GIT + ["status", "--porcelain=v1", "--untracked-files=all"])
+    write("summary.json", {"user_date": "2026-12-27", "timezone": "Asia/Tehran",
+          "commands": {name: value["exit_code"] for name, value in RESULTS.items()},
+          "status_unchanged": status["stdout"] == final_status["stdout"],
+          "manifest_integrity_unchanged": before == after,
+          "all_wheels_match": all(p["matches_recorded_source_and_allowed_hashes"] for p in wheel_checks),
+          "candidate_file_count": len(files)})
+
+
+if __name__ == "__main__":
+    main()

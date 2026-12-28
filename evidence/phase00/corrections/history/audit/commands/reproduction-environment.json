@@ -1,0 +1,24 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv-repro\\Scripts\\python.exe",
+    "-I",
+    "-c",
+    "import sys,platform,importlib.metadata as m,json,smart_city; print(json.dumps({'python':sys.version,'platform':platform.platform(),'executable':sys.executable,'prefix':sys.prefix,'base_prefix':sys.base_prefix,'installed_source':smart_city.__file__,'packages':sorted([(d.metadata['Name'],d.version) for d in m.distributions()])},indent=2))"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "recorded_utc": "2026-12-27T00:41:52.243397+00:00",
+  "duration_seconds": 0.959311,
+  "exit_code": 0,
+  "stdout": "{\n  \"python\": \"3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]\",\n  \"platform\": \"Windows-10-10.0.19045-SP0\",\n  \"executable\": \"<REPOSITORY_ROOT>\\\\.venv-repro\\\\Scripts\\\\python.exe\",\n  \"prefix\": \"<REPOSITORY_ROOT>\\\\.venv-repro\",\n  \"base_prefix\": \"<USER_HOME>\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python313\",\n  \"installed_source\": \"<REPOSITORY_ROOT>\\\\.venv-repro\\\\Lib\\\\site-packages\\\\smart_city\\\\__init__.py\",\n  \"packages\": [\n    [\n      \"Pygments\",\n      \"2.21.0\"\n    ],\n    [\n      \"colorama\",\n      \"0.4.6\"\n    ],\n    [\n      \"iniconfig\",\n      \"2.3.1\"\n    ],\n    [\n      \"packaging\",\n      \"26.4\"\n    ],\n    [\n      \"pip\",\n      \"26.3.1\"\n    ],\n    [\n      \"pluggy\",\n      \"1.7.0\"\n    ],\n    [\n      \"pytest\",\n      \"9.2.0\"\n    ],\n    [\n      \"ruff\",\n      \"0.17.8\"\n    ],\n    [\n      \"setuptools\",\n      \"84.2.1\"\n    ],\n    [\n      \"smart-city-sensor-coordinator\",\n      \"0.0.0\"\n    ],\n    [\n      \"wheel\",\n      \"0.48.0\"\n    ]\n  ]\n}\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/commands/reproduction-environment.json",
+    "original_sha256": "4d2f35e56d69e666aff948d1c89741cd686dd8f2f97ad12015231a5b7eeeda16",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

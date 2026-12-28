@@ -1,0 +1,13 @@
+{
+  "manifest_entries": 109,
+  "changes": [],
+  "manifest_sha256": "44433eae01c49ea26fd4b937860d85fad92fb0321db8c8e7c4d0166ab6fa3c15",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/integrity-before.json",
+    "original_sha256": "d5ea240f1d507e912c8627610b692ce2347aa69d0d8b9fe7e1fd73991f67105f",
+    "redaction_categories": [],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "command": [
+    ".venv\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "install",
+    "--no-index",
+    "--no-build-isolation",
+    "--no-deps",
+    "."
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "started_utc": "2026-12-21T15:46:01.024094+00:00",
+  "duration_seconds": 18.515944,
+  "exit_code": 0,
+  "stdout": "Processing .\\.\n  Preparing metadata (pyproject.toml): started\n  Preparing metadata (pyproject.toml): finished with status 'done'\nBuilding wheels for collected packages: smart-city-sensor-coordinator\n  Building wheel for smart-city-sensor-coordinator (pyproject.toml): started\n  Building wheel for smart-city-sensor-coordinator (pyproject.toml): finished with status 'done'\n  Created wheel for smart-city-sensor-coordinator: filename=smart_city_sensor_coordinator-0.0.0-py3-none-any.whl size=3209 sha256=7b5b916df640b9bb229d4ef47940cdb063df4676546daf2f6e10233995577c98\n  Stored in directory: <TEMP_ROOT>\\pip-ephem-wheel-cache-j7i44fla\\wheels\\0b\\98\\e7\\b8062c5d1f194ba0bee93a7aa96c5d269f0dad7c57d046c866\nSuccessfully built smart-city-sensor-coordinator\nInstalling collected packages: smart-city-sensor-coordinator\nSuccessfully installed smart-city-sensor-coordinator-0.0.0\n",
+  "stderr": "WARNING: Ignoring incompletely removed distribution ~ip-26.2.1.dist-info (<REPOSITORY_ROOT>\\.venv\\Lib\\site-packages); '~'-prefixed leftover directories are the result of a previous incomplete installation, and can be deleted\n",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/04-install-project.json",
+    "original_sha256": "3a2d19ae8ce9287943c3782228cf4fdaada14920e67f08829d00f9112f1a8aa6",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

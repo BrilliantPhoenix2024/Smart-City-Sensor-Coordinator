@@ -1,0 +1,376 @@
+{
+  "recorded_utc": "2026-12-27T00:50:39.196727+00:00",
+  "policy": "Original records unchanged; dated working report updates are prospective. Audit script and Markdown snapshots archived as .py.txt/.md.txt raw evidence so captured code/links are not treated as active project files; bytes are unchanged.",
+  "copies": [
+    {
+      "source": "reports/phases/phase_00_report.md",
+      "copy": "evidence/phase00/corrections/history/project/reports/phases/phase_00_report.md",
+      "sha256": "d2aa19928f0a9690c8e3ec4e9a875b4cb5bd27a449530de7cf2237756e3334e9",
+      "byte_identical": true
+    },
+    {
+      "source": "docs/verification/evidence_index.md",
+      "copy": "evidence/phase00/corrections/history/project/docs/verification/evidence_index.md",
+      "sha256": "0462a15efd8fcf8fcf4c6c6582cacab7170fbaf7a54ba9f1de8d0407b08fb7d7",
+      "byte_identical": true
+    },
+    {
+      "source": "docs/environment.md",
+      "copy": "evidence/phase00/corrections/history/project/docs/environment.md",
+      "sha256": "c1bee97a8ea889407b018a35bbdb05b236ecf8f1e65f6a0b0c3949403f008107",
+      "byte_identical": true
+    },
+    {
+      "source": "docs/progress/phase_status.md",
+      "copy": "evidence/phase00/corrections/history/project/docs/progress/phase_status.md",
+      "sha256": "c4246ad53b8e98e82fadafcf33b7d3e79b9c96349ad341b7fb79884f03e0ebff",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\audit_driver.py",
+      "copy": "evidence/phase00/corrections/history/audit/audit_driver.py.txt",
+      "sha256": "e3b5a4cf2e082513ef54872d0c90ec71eae9459280d4a6eec84fe058eb04fdb4",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\build_appendices.py",
+      "copy": "evidence/phase00/corrections/history/audit/build_appendices.py.txt",
+      "sha256": "3615f930f06569f3daf5996847f267ddfbac80b99d2d4f6f72dde1e22283f175",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\actionlint-version.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/actionlint-version.json",
+      "sha256": "cbe54f262a3039b3aa75194c40d0b20c1b4587d5607c90be244afbdec02ce509",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\actionlint.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/actionlint.json",
+      "sha256": "85b835b303b9a8e4423de1f309c70425e1081aa25fa3919c0efe7d6d80160194",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-branch.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-branch.json",
+      "sha256": "28aed4e36c16e11548309a91b5d68bd329e09b320328ec11ef86675355b3407c",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-diff-stat.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-diff-stat.json",
+      "sha256": "7e5aae485daeffd4cd97d31891b4616e3521b4deaec844330e3fa9547c1c1487",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-diff.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-diff.json",
+      "sha256": "040928ccecaaffcde1dd4a269f5ed7dad3c8d9dfca02111e8997df0179c330c7",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-head.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-head.json",
+      "sha256": "bcfb6e54aabaf1ed504090d80adf2a02949d5d056645a223d49313f6db800543",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-history.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-history.json",
+      "sha256": "07082b00e09f49e7114082488a9cf8e6428149aea1493381516714d692bbe2d0",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-ignored.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-ignored.json",
+      "sha256": "8ecd8467c4cda4707e98ce059cc8c38aa65b57e9000522299cd83ea97a18ac6d",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-index.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-index.json",
+      "sha256": "1e4efb2fc75bb60dbd863200b6e6829b1abce5ef6d67a906a81fec9391ba8a6c",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-remote.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-remote.json",
+      "sha256": "9169969675a34f9a2a9625806798458a3518b30f8ba4f0b685fd04d2f90bd0a5",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-status-after.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-status-after.json",
+      "sha256": "6a64910f9f51a810fe3147b60510a0ebddfd2c1c78cb71a04d1c06fc513c46fe",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-status-long.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-status-long.json",
+      "sha256": "1df1eb2a2873048db112e4a6d9d3aca369c9c0d216e45bdfc1199a6b1c902b32",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-status.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-status.json",
+      "sha256": "5e589705cab0e02cb525674c194ab75828fc852c5c535c254bdab91115cedc55",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-tags.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-tags.json",
+      "sha256": "c48670db899f7669ae07e18180ee202fdc460cc989c35d52b52b018685b63e64",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-tracked.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-tracked.json",
+      "sha256": "0cb62e2bf3c010093217ca8274ed28147d201b7f44dc788f78e49c78dcb71f83",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-untracked.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-untracked.json",
+      "sha256": "7e22e58400280f390103df56d64b08fa26448be9efa16054bd441463e8468422",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\git-whitespace.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/git-whitespace.json",
+      "sha256": "ad99db14d61c2fd223ed11387b8847b56a8e601ac725bca16a0829b6ba941835",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\main-environment.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/main-environment.json",
+      "sha256": "2f4436e7309a66234449066f081f843136861d0b29767ab05db1c25127ff0a00",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\main-locked-dry-run.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/main-locked-dry-run.json",
+      "sha256": "5c343fd23f4a4707cfad9e8d85fe0f8bbd0cb77cc112a3cac832662510dc57c7",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\main-pip-check.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/main-pip-check.json",
+      "sha256": "a021a03cf2f12dceb0b4e013c497b9a1acad793c02e08df61109e3251ea0def0",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\main-pytest.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/main-pytest.json",
+      "sha256": "e62c0d5ac907ce0de16b600fb9c33ff23736d6a4847b1bef3af32cb761a95906",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\main-ruff-format-retry.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/main-ruff-format-retry.json",
+      "sha256": "a167f048936f468541ed3234f458af172bd82fe1ae6501ab0c93b1baeafcbedf",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\main-ruff-format.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/main-ruff-format.json",
+      "sha256": "e218db68f4f7d58510e5af46cda9de52b344ba412f12fa1c3da5619ace48144a",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\main-ruff-lint-retry.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/main-ruff-lint-retry.json",
+      "sha256": "84191be2a623c1f538796e5cd215f99a4b9f92ef32542aba51abe341cc934556",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\main-ruff-lint.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/main-ruff-lint.json",
+      "sha256": "c2bf0dbdd898a09e3bb42e719891432a56fa4487731dba8a114bde3140117055",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\repository-text-links.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/repository-text-links.json",
+      "sha256": "f84e931ecaf822034539fb82683b2008d8c1c2d032d8c6a0613772dec2288aa3",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\reproduction-environment.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/reproduction-environment.json",
+      "sha256": "4d2f35e56d69e666aff948d1c89741cd686dd8f2f97ad12015231a5b7eeeda16",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\reproduction-locked-dry-run.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/reproduction-locked-dry-run.json",
+      "sha256": "45ffb6a3a4f1f2d1fb56ba1c152a3bf17870c9b04de226893afc06a4a57dbc0d",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\reproduction-pip-check.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/reproduction-pip-check.json",
+      "sha256": "362f497e289eae33a1fcbbfdfab8aacf5083d6742b5ae9facb410b30c804271f",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\reproduction-pytest.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/reproduction-pytest.json",
+      "sha256": "cb530b590d641a674936c637692ece7fd80d6691d2e66a474baf68c86eb154e2",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\reproduction-ruff-format-retry.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/reproduction-ruff-format-retry.json",
+      "sha256": "fefa45c7d6688909ac153173813580840430b8eadf4da26fbe3ef7a78145aa19",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\reproduction-ruff-format.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/reproduction-ruff-format.json",
+      "sha256": "17d2a05350bc86c140c496a1514afdc659726385d2c194c17928e4c7b71a4cde",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\reproduction-ruff-lint-retry.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/reproduction-ruff-lint-retry.json",
+      "sha256": "1c6049724f23753c9fcda1b3293d559f0036b8f4a5b2d3cf1fe6e934d5340089",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\commands\\reproduction-ruff-lint.json",
+      "copy": "evidence/phase00/corrections/history/audit/commands/reproduction-ruff-lint.json",
+      "sha256": "5fec3dddcabcb24352724bf12a3bca4ca0904b82abe9b4c9e594334576ca3fc6",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\complete_document_contents.md",
+      "copy": "evidence/phase00/corrections/history/audit/complete_document_contents.md.txt",
+      "sha256": "f8016fa4377043c18a72ea867837d651af5d955c3083690048c0d80f80ac2882",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\complete_repository_inventory.md",
+      "copy": "evidence/phase00/corrections/history/audit/complete_repository_inventory.md.txt",
+      "sha256": "68e1250d660de12b343f32f36f6e3a0ee40d87a7f19cd8a8d689eeea95bb0d0c",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\document-inspection.json",
+      "copy": "evidence/phase00/corrections/history/audit/document-inspection.json",
+      "sha256": "dbb00d62eaabe8e5b60fc3a8396edceb1f31443529df2e883b84c46cfef4603a",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\exact_command_transcript.md",
+      "copy": "evidence/phase00/corrections/history/audit/exact_command_transcript.md.txt",
+      "sha256": "060aa5320cdaff89299869e41e4f102c929efb36e0097e82627ae2860902ea02",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\integrity-after.json",
+      "copy": "evidence/phase00/corrections/history/audit/integrity-after.json",
+      "sha256": "d5ea240f1d507e912c8627610b692ce2347aa69d0d8b9fe7e1fd73991f67105f",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\integrity-before.json",
+      "copy": "evidence/phase00/corrections/history/audit/integrity-before.json",
+      "sha256": "d5ea240f1d507e912c8627610b692ce2347aa69d0d8b9fe7e1fd73991f67105f",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\inventory.json",
+      "copy": "evidence/phase00/corrections/history/audit/inventory.json",
+      "sha256": "e67b37d6baeddf431f6367f6dc3d181f85ce8febf3a5dd55c2524c09b864b7c6",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\main-pytest.xml",
+      "copy": "evidence/phase00/corrections/history/audit/main-pytest.xml",
+      "sha256": "1409c23116ba2a0aea90fe905569e8d30204140d0603bc6c91e76f96aad6d9bc",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\main-venv-config.json",
+      "copy": "evidence/phase00/corrections/history/audit/main-venv-config.json",
+      "sha256": "31a99e46933b88c7988629da21f3b9462b6214d62bc11271354cb6258726cf49",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\phase_00_preapproval_audit_report.md",
+      "copy": "evidence/phase00/corrections/history/audit/phase_00_preapproval_audit_report.md.txt",
+      "sha256": "c13360c2b1d7ea3df605754f0f43e7422ba42140db6d56f73bc271ea92ae2836",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\remote-audit.json",
+      "copy": "evidence/phase00/corrections/history/audit/remote-audit.json",
+      "sha256": "aee9fa57a4235d0a14e06bb962fe301b9c8cdb32dbeec741d0767f362133c04b",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\reproduction-pytest.xml",
+      "copy": "evidence/phase00/corrections/history/audit/reproduction-pytest.xml",
+      "sha256": "6c53ffb84c9e62430717adeabc98c6d6746c9953d892d7e0f6f469cc455fca55",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\reproduction-venv-config.json",
+      "copy": "evidence/phase00/corrections/history/audit/reproduction-venv-config.json",
+      "sha256": "9b533c5890f1b5db9cbe3cd2f24e04b736c71959e33580da7a61378fedd3e446",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\retry_ruff.py",
+      "copy": "evidence/phase00/corrections/history/audit/retry_ruff.py.txt",
+      "sha256": "8dd46c0bba503224ad129150b55e08355f32c4913aed5d157f0ec1a503dddbb2",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\ruff-retry-summary.json",
+      "copy": "evidence/phase00/corrections/history/audit/ruff-retry-summary.json",
+      "sha256": "0589bfca6bad6ee2d40b04815c532faa05c9405144f7dc91878092c089cc401c",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\secret-screen.json",
+      "copy": "evidence/phase00/corrections/history/audit/secret-screen.json",
+      "sha256": "54677c107f6fc8c4e1ec93e45d0796f3fadfd31cbd715a67bea4a3a82e31fe7f",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\summary.json",
+      "copy": "evidence/phase00/corrections/history/audit/summary.json",
+      "sha256": "4ec02281874898ead6fbafb32b33ea10bd5717b85608e6d979750b23afebdfc4",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\validator-integrity.json",
+      "copy": "evidence/phase00/corrections/history/audit/validator-integrity.json",
+      "sha256": "28c1d80ab0a58d2941e03f9ec1a4b5b564049266e849aee5bb7a4346abd04960",
+      "byte_identical": true
+    },
+    {
+      "source": "<USER_HOME>\\.codex\\visualizations\\2026\\12\\21\\01a2990e-fe96-7a61-8b44-ee93ccc58e2a\\phase00-audit-2026-12-27\\wheel-hashes.json",
+      "copy": "evidence/phase00/corrections/history/audit/wheel-hashes.json",
+      "sha256": "2251198b2a185a1e69e72dd8d6a2da5955e89701c79a57138c69bc43b54f84ad",
+      "byte_identical": true
+    },
+    {
+      "source": "docs/decisions/ADR-0002-python-tooling.md",
+      "copy": "evidence/phase00/corrections/history/project/docs/decisions/ADR-0002-python-tooling.md",
+      "sha256": "d7fb3666df96375d1004eb002fbcdccc4fab1c188b9ca9773b38ea3703796447",
+      "byte_identical": true
+    }
+  ],
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/archive_receipt.json",
+    "original_sha256": "e0442e7907005ac0611fa9b5a5168a238278ef980337e191e9a51a2c8fd73ae2",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}

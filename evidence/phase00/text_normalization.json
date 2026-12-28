@@ -1,0 +1,24 @@
+{
+  "records": [
+    {
+      "path": "evidence/phase00/actionlint-tool.json",
+      "before_sha256": "91bf791154d1ce237330e38b211a931c4fe4da6fa01b5aa910746a8371d6e376",
+      "after_sha256": "e62ab3527a408fa724040c4130bf93ac2915c65620b356d5ee1057ad98ce1355",
+      "change": "CRLF to LF container text only; JSON payload unchanged"
+    },
+    {
+      "path": "evidence/phase00/dependency_sources.json",
+      "before_sha256": "b8a2b978d7d4972e2ded1983070b69ee52b26b51666f76029b62fb2773000616",
+      "after_sha256": "7e026bdeb1a7132bedb1d40e0d4c24902c32279b94bf7b12b0493120ffd5cd11",
+      "change": "CRLF to LF container text only; JSON payload unchanged"
+    },
+    {
+      "path": "README.md",
+      "before_sha256": "fc462b03c32dbc033a09a16a2456e55f95bc983be169b11de8d281b3006449bc",
+      "after_sha256": "5436aae02664557ac69fa7bf77d524afc068cf4423d90e12794d461cd033b19f",
+      "change": "CRLF to LF after README content update; no staging"
+    }
+  ],
+  "governance": "byte-identical copies, no transformation",
+  "README": "baseline title replaced with Phase 00 documentation; repository text policy UTF-8/LF"
+}

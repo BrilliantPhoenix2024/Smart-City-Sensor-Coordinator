@@ -1,0 +1,45 @@
+name: Phase 00 quality checks
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  infrastructure:
+    name: Python 3.13 / ${{ matrix.os }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6, inspected 2026-12-21
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6, inspected 2026-12-21
+        with:
+          python-version: '3.13'
+      - name: Create isolated environment and install pinned tools
+        run: |
+          python -m venv .venv
+          if [[ "$RUNNER_OS" == "Windows" ]]; then
+            echo "$GITHUB_WORKSPACE/.venv/Scripts" >> "$GITHUB_PATH"
+            .venv/Scripts/python -m pip install --only-binary=:all: --require-hashes -r requirements-dev.lock
+          else
+            echo "$GITHUB_WORKSPACE/.venv/bin" >> "$GITHUB_PATH"
+            .venv/bin/python -m pip install --only-binary=:all: --require-hashes -r requirements-dev.lock
+          fi
+      - name: Install local scaffold without dependency resolution
+        run: python -m pip install --no-build-isolation --no-deps .
+      - name: Run infrastructure suite and quality checks
+        run: python scripts/verify_phase00.py --output evidence/local/ci
+      - name: Verify public candidate privacy and integrity
+        run: python scripts/evidence_privacy.py --verify-manifests

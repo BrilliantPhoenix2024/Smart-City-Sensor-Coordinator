@@ -1,0 +1,233 @@
+{
+  "recorded_utc": "2026-12-28T14:12:01.374537+00:00",
+  "authority": "User FORMAT-AWARE EVIDENCE SANITIZATION REMEDIATION AUTHORIZATION, 2026-12-28",
+  "previous_failure": "92 staged whitespace diagnostics across five files; exit 2; historical public XML malformed before correction. Original failures preserved privately.",
+  "private_original_integrity": true,
+  "superseded_derivatives_preserved_privately": true,
+  "xml_files_regenerated": 10,
+  "plain_text_carriers": 4,
+  "entries": [
+    {
+      "public_id": "evidence/phase00/checks-corrected/pytest.xml",
+      "original_id": "phase00-original/evidence/phase00/checks-corrected/pytest.xml",
+      "original_sha256": "d798d5891bed1ff7848963ea6e15dd89680e61e41e4a5a9636154a8bab47aaa4",
+      "previous_public_sha256": "3cdaa3f5cfcc32c4d842c6eb8c072b17371cdab570a53e48d69c5b5067ec9959",
+      "corrected_public_sha256": "c19eb8d42d39d8b39916fc11a4b23cc95d99f4aff1752aa402cfd0b8e50bb5f8",
+      "old_public_parseable": false,
+      "corrected_parseable": true,
+      "xml_semantic_round_trip": true,
+      "categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "xml_value_aware_sanitization"
+      ],
+      "tool_change": "Parsed value transformation, escaped attributes/text, ordered namespace-aware DOM serialization, numeric whitespace references; reject DTD/entity declarations."
+    },
+    {
+      "public_id": "evidence/phase00/checks-final/pytest.xml",
+      "original_id": "phase00-original/evidence/phase00/checks-final/pytest.xml",
+      "original_sha256": "3a55a137acb3ac03ec0034c18d8adc1c4542c7f126e9314192aecba835a5d4e1",
+      "previous_public_sha256": "46b7466a8bd3b1c0051e0ee9155b71b782ba25a573ebf1db80e520ff1c4daf6a",
+      "corrected_public_sha256": "8a155cdb0214dcd185b7337f192e5c3e5c367357f54c7951e68247d8388b017c",
+      "old_public_parseable": false,
+      "corrected_parseable": true,
+      "xml_semantic_round_trip": true,
+      "categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "xml_value_aware_sanitization"
+      ],
+      "tool_change": "Parsed value transformation, escaped attributes/text, ordered namespace-aware DOM serialization, numeric whitespace references; reject DTD/entity declarations."
+    },
+    {
+      "public_id": "evidence/phase00/checks-initial/pytest.xml",
+      "original_id": "phase00-original/evidence/phase00/checks-initial/pytest.xml",
+      "original_sha256": "ac160b82e15aae03fc9d24a32ec8aa2cc7218c1e1d811ecc9256cbddd64165e1",
+      "previous_public_sha256": "16cbd501b25af45978bb692bf5508db9929eb646c2497a4f665235eba0108abc",
+      "corrected_public_sha256": "7252f3deb70c24fd2ea82f6696aaa7349d9cd051d572a15fa7b130ee72222241",
+      "old_public_parseable": false,
+      "corrected_parseable": true,
+      "xml_semantic_round_trip": true,
+      "categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "private_path_root",
+        "temporary_user_identifier",
+        "xml_value_aware_sanitization"
+      ],
+      "tool_change": "Parsed value transformation, escaped attributes/text, ordered namespace-aware DOM serialization, numeric whitespace references; reject DTD/entity declarations."
+    },
+    {
+      "public_id": "evidence/phase00/corrections/fresh-environment/checks/pytest.xml",
+      "original_id": "phase00-original/evidence/phase00/corrections/fresh-environment/checks/pytest.xml",
+      "original_sha256": "e772575e2d8b5d01283e7fbfad172642ce4880dcbbf3a9050515becddcdf9a44",
+      "previous_public_sha256": "110150561d4ced0a155d8cf68eb9bd9bd6001f77854688f444035d50d601e42d",
+      "corrected_public_sha256": "1ce5ab0d5dceb906960f483c5d3b1530f2a5a535e0e843dd8815f4089b6cbe62",
+      "old_public_parseable": false,
+      "corrected_parseable": true,
+      "xml_semantic_round_trip": true,
+      "categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "xml_value_aware_sanitization"
+      ],
+      "tool_change": "Parsed value transformation, escaped attributes/text, ordered namespace-aware DOM serialization, numeric whitespace references; reject DTD/entity declarations."
+    },
+    {
+      "public_id": "evidence/phase00/corrections/history/audit/main-pytest.xml",
+      "original_id": "phase00-original/evidence/phase00/corrections/history/audit/main-pytest.xml",
+      "original_sha256": "1409c23116ba2a0aea90fe905569e8d30204140d0603bc6c91e76f96aad6d9bc",
+      "previous_public_sha256": "0dd186761c1525f4bbc1d0c93c6ee64a7502deaad652ad0213984f8955fcf92e",
+      "corrected_public_sha256": "085744ef9339e1e833c2d2b303f2ee7a23025fbf3f03f9e75a92285484350610",
+      "old_public_parseable": false,
+      "corrected_parseable": true,
+      "xml_semantic_round_trip": true,
+      "categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "xml_value_aware_sanitization"
+      ],
+      "tool_change": "Parsed value transformation, escaped attributes/text, ordered namespace-aware DOM serialization, numeric whitespace references; reject DTD/entity declarations."
+    },
+    {
+      "public_id": "evidence/phase00/corrections/history/audit/reproduction-pytest.xml",
+      "original_id": "phase00-original/evidence/phase00/corrections/history/audit/reproduction-pytest.xml",
+      "original_sha256": "6c53ffb84c9e62430717adeabc98c6d6746c9953d892d7e0f6f469cc455fca55",
+      "previous_public_sha256": "c57331cdd8799e1a9cdc0b93c61aa9ff57f4136a1323bdce4bca5423ff591f65",
+      "corrected_public_sha256": "acc36dd6c988de1aa6e09f5511596ebe41a9c2a31298eb21e9e1a63f2f670901",
+      "old_public_parseable": false,
+      "corrected_parseable": true,
+      "xml_semantic_round_trip": true,
+      "categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "xml_value_aware_sanitization"
+      ],
+      "tool_change": "Parsed value transformation, escaped attributes/text, ordered namespace-aware DOM serialization, numeric whitespace references; reject DTD/entity declarations."
+    },
+    {
+      "public_id": "evidence/phase00/corrections/regression/checks/pytest.xml",
+      "original_id": "phase00-original/evidence/phase00/corrections/regression/checks/pytest.xml",
+      "original_sha256": "2741cfe76bc77f45a4d5dc6e5abddb284104c2afaeca33e8fa78c1ff384e0280",
+      "previous_public_sha256": "b38a059ec5c057c273e8f04c75b066bdb24d600f1eaf0b87f1a2ed3559f4f18e",
+      "corrected_public_sha256": "4967d5c268be7131a3ec97bd37ad79d8dee90a92c73154e7b3d7463bc7abc24c",
+      "old_public_parseable": false,
+      "corrected_parseable": true,
+      "xml_semantic_round_trip": true,
+      "categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "xml_value_aware_sanitization"
+      ],
+      "tool_change": "Parsed value transformation, escaped attributes/text, ordered namespace-aware DOM serialization, numeric whitespace references; reject DTD/entity declarations."
+    },
+    {
+      "public_id": "evidence/phase00/reproduction/pytest.xml",
+      "original_id": "phase00-original/evidence/phase00/reproduction/pytest.xml",
+      "original_sha256": "730469540e0ecec093cd821c3f53e47fef9b8ceaaf1acd10008d001b7c3ad4c1",
+      "previous_public_sha256": "02c1bacb0557b7830bea358194370a013802faab4dd436b6e35ac70c5a012836",
+      "corrected_public_sha256": "4d259b4f14f81bd9a8dd58283aa7d820f3a4d308c23e3fd47e1d4e3638badac1",
+      "old_public_parseable": false,
+      "corrected_parseable": true,
+      "xml_semantic_round_trip": true,
+      "categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "xml_value_aware_sanitization"
+      ],
+      "tool_change": "Parsed value transformation, escaped attributes/text, ordered namespace-aware DOM serialization, numeric whitespace references; reject DTD/entity declarations."
+    },
+    {
+      "public_id": "evidence/public/verification-final/pytest.xml",
+      "original_id": "generated/3067e1561ea648f6b45857ad0bd3d58f",
+      "original_sha256": "e88079c523b956dfa6c9829513760ccd1c20d3b9228d83210f0e7d6c6f599892",
+      "previous_public_sha256": "97ae795bbf407515b270e93ac96f6044cd29569b24e2303c115030e9597d2c36",
+      "corrected_public_sha256": "52a9d142570756994c2fa6beee5d0be5ab9c47efb451a0983cb0462d5418a185",
+      "old_public_parseable": false,
+      "corrected_parseable": true,
+      "xml_semantic_round_trip": true,
+      "categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "xml_value_aware_sanitization"
+      ],
+      "tool_change": "Parsed value transformation, escaped attributes/text, ordered namespace-aware DOM serialization, numeric whitespace references; reject DTD/entity declarations."
+    },
+    {
+      "public_id": "evidence/public/verification/pytest.xml",
+      "original_id": "generated/cb1fd98dd9324a95b07a811cb3b7b871",
+      "original_sha256": "37c26e0a7139ed621ec182a3b25dfe52ccf03bcd7447ac66fc5006951b02c2f7",
+      "previous_public_sha256": "acee455303501cfb6f66966fc2b9dce1a5faafa4a42b0e2d797107b02534c4fa",
+      "corrected_public_sha256": "f7f255e919921415b4dc5d92f1a45de7ebcd22fc7a17b4b02cb2d9401ec897bb",
+      "old_public_parseable": false,
+      "corrected_parseable": true,
+      "xml_semantic_round_trip": true,
+      "categories": [
+        "host_identifier",
+        "lossless_xml_whitespace_references",
+        "xml_value_aware_sanitization"
+      ],
+      "tool_change": "Parsed value transformation, escaped attributes/text, ordered namespace-aware DOM serialization, numeric whitespace references; reject DTD/entity declarations."
+    },
+    {
+      "public_id": "evidence/phase00/corrections/history/audit/complete_document_contents.md.txt",
+      "original_id": "phase00-original/evidence/phase00/corrections/history/audit/complete_document_contents.md.txt",
+      "original_sha256": "f8016fa4377043c18a72ea867837d651af5d955c3083690048c0d80f80ac2882",
+      "previous_public_sha256": "c538244b5b5103d42bbe8dc2ae2f4c2006988bfd9ad4afb88566dff90e31bd8a",
+      "corrected_public_sha256": "d3fa44198dd297cdeb3a127b7b3376a872cc48a4fe45cc84520ee6c5225845b8",
+      "categories": [
+        "lossless_sanitized_text_carrier"
+      ],
+      "reconstruction": "json.loads(public_bytes)[content] exactly reproduces the previous sanitized logical text, including hard breaks/code indentation/diagnostic whitespace; never decodes private originals.",
+      "round_trip": true
+    },
+    {
+      "public_id": "evidence/phase00/corrections/history/audit/complete_repository_inventory.md.txt",
+      "original_id": "phase00-original/evidence/phase00/corrections/history/audit/complete_repository_inventory.md.txt",
+      "original_sha256": "68e1250d660de12b343f32f36f6e3a0ee40d87a7f19cd8a8d689eeea95bb0d0c",
+      "previous_public_sha256": "68e1250d660de12b343f32f36f6e3a0ee40d87a7f19cd8a8d689eeea95bb0d0c",
+      "corrected_public_sha256": "f80abbbcb15b91b347c8c4322831cfacd7623e8796d7ca47dc41d39e3f2c48da",
+      "categories": [
+        "lossless_sanitized_text_carrier"
+      ],
+      "reconstruction": "json.loads(public_bytes)[content] exactly reproduces the previous sanitized logical text, including hard breaks/code indentation/diagnostic whitespace; never decodes private originals.",
+      "round_trip": true
+    },
+    {
+      "public_id": "evidence/phase00/corrections/history/audit/exact_command_transcript.md.txt",
+      "original_id": "phase00-original/evidence/phase00/corrections/history/audit/exact_command_transcript.md.txt",
+      "original_sha256": "060aa5320cdaff89299869e41e4f102c929efb36e0097e82627ae2860902ea02",
+      "previous_public_sha256": "08e2d867237a74763313687d49273ab8a54aba4897c5f7f10e6068f7c8e65cdd",
+      "corrected_public_sha256": "eb4ce0ee85d6795e7aaceabb41694a59370b09a951a04b01a69c3fd3e678d401",
+      "categories": [
+        "lossless_sanitized_text_carrier"
+      ],
+      "reconstruction": "json.loads(public_bytes)[content] exactly reproduces the previous sanitized logical text, including hard breaks/code indentation/diagnostic whitespace; never decodes private originals.",
+      "round_trip": true
+    },
+    {
+      "public_id": "evidence/phase00/corrections/history/audit/phase_00_preapproval_audit_report.md.txt",
+      "original_id": "phase00-original/evidence/phase00/corrections/history/audit/phase_00_preapproval_audit_report.md.txt",
+      "original_sha256": "c13360c2b1d7ea3df605754f0f43e7422ba42140db6d56f73bc271ea92ae2836",
+      "previous_public_sha256": "a5dc3c24aadb90fc20f2934e94409f46de85688f7f5c6e479c2db4be8476e9aa",
+      "corrected_public_sha256": "01d270a787baf2e2857f832ac6e3296fdead6cb6756c47d9f6a5b0427aa75048",
+      "categories": [
+        "lossless_sanitized_text_carrier"
+      ],
+      "reconstruction": "json.loads(public_bytes)[content] exactly reproduces the previous sanitized logical text, including hard breaks/code indentation/diagnostic whitespace; never decodes private originals.",
+      "round_trip": true
+    },
+    {
+      "public_id": "docs/acceptance_criteria.md",
+      "original_id": "phase00-original/docs/acceptance_criteria.md",
+      "original_sha256": "61f76722e8acc8fc303ce45cf33485f9f24d5d9683eac41e11d22bce37f543dd",
+      "previous_public_sha256": "61f76722e8acc8fc303ce45cf33485f9f24d5d9683eac41e11d22bce37f543dd",
+      "corrected_public_sha256": "53c4cb72435e4b9c9be4d794cd809063a115e9ef1bc0d23a521b3d7dc9904975",
+      "categories": [
+        "cosmetic_final_blank_line"
+      ],
+      "criterion_text_unchanged": true
+    }
+  ],
+  "semantics": "XML logical signatures round-trip; text carrier decoding exactly preserves already-sanitized logical content; only active Markdown EOF blank was cosmetic."
+}

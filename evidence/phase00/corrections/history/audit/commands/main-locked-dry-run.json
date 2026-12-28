@@ -1,0 +1,34 @@
+{
+  "command": [
+    "<REPOSITORY_ROOT>\\.venv\\Scripts\\python.exe",
+    "-m",
+    "pip",
+    "install",
+    "--no-index",
+    "--no-cache-dir",
+    "--find-links",
+    ".cache/lock-wheels",
+    "--only-binary=:all:",
+    "--require-hashes",
+    "--dry-run",
+    "--ignore-installed",
+    "-r",
+    "requirements-dev.lock"
+  ],
+  "cwd": "<REPOSITORY_ROOT>",
+  "recorded_utc": "2026-12-27T00:41:51.267167+00:00",
+  "duration_seconds": 3.048783,
+  "exit_code": 0,
+  "stdout": "Looking in links: .cache/lock-wheels\nProcessing .\\.cache\\lock-wheels\\colorama-0.4.6-py2.py3-none-any.whl (from -r requirements-dev.lock (line 6))\nProcessing .\\.cache\\lock-wheels\\iniconfig-2.3.1-py3-none-any.whl (from -r requirements-dev.lock (line 9))\nProcessing .\\.cache\\lock-wheels\\packaging-26.4-py3-none-any.whl (from -r requirements-dev.lock (line 12))\nProcessing .\\.cache\\lock-wheels\\pip-26.3.1-py3-none-any.whl (from -r requirements-dev.lock (line 15))\nProcessing .\\.cache\\lock-wheels\\pluggy-1.7.0-py3-none-any.whl (from -r requirements-dev.lock (line 18))\nProcessing .\\.cache\\lock-wheels\\pygments-2.21.0-py3-none-any.whl (from -r requirements-dev.lock (line 21))\nProcessing .\\.cache\\lock-wheels\\pytest-9.2.0-py3-none-any.whl (from -r requirements-dev.lock (line 24))\nProcessing .\\.cache\\lock-wheels\\ruff-0.17.8-py3-none-win_amd64.whl (from -r requirements-dev.lock (line 27))\nProcessing .\\.cache\\lock-wheels\\setuptools-84.2.1-py3-none-any.whl (from -r requirements-dev.lock (line 46))\nProcessing .\\.cache\\lock-wheels\\wheel-0.48.0-py3-none-any.whl (from -r requirements-dev.lock (line 49))\nWould install Pygments-2.21.0 colorama-0.4.6 iniconfig-2.3.1 packaging-26.4 pip-26.3.1 pluggy-1.7.0 pytest-9.2.0 ruff-0.17.8 setuptools-84.2.1 wheel-0.48.0\n",
+  "stderr": "",
+  "_publication": {
+    "classification": "sanitized_public_derivative",
+    "original_id": "phase00-original/evidence/phase00/corrections/history/audit/commands/main-locked-dry-run.json",
+    "original_sha256": "5c343fd23f4a4707cfad9e8d85fe0f8bbd0cb77cc112a3cac832662510dc57c7",
+    "redaction_categories": [
+      "private_path_root"
+    ],
+    "integrity_scope": "Historical original digest fields refer to private original bytes, not public derivative bytes. Use evidence/public/candidate_manifest.json for current public files.",
+    "outcomes": "Actual outcomes/timestamps preserved; private roots represented symbolically."
+  }
+}
