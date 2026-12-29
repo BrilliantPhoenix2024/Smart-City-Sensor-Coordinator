@@ -46,10 +46,10 @@ jobs:
           cd "$RUNNER_TEMP/mqtt-packages"
           apt-cache policy mosquitto
           mapfile -t broker_libraries < <(apt-cache depends mosquitto | awk '/Depends: lib/ && $2 !~ /^(libc6|libssl|libsystemd)/ {print $2}')
-          apt-get download mosquitto libev4 "${broker_libraries[@]}"
+          apt-get download mosquitto "${broker_libraries[@]}"
           for package in *.deb; do dpkg-deb --extract "$package" "$RUNNER_TEMP/mqtt-root"; done
           broker="$RUNNER_TEMP/mqtt-root/usr/sbin/mosquitto"
-          library_path="$RUNNER_TEMP/mqtt-root/usr/lib/x86_64-linux-gnu:$RUNNER_TEMP/mqtt-root/lib/x86_64-linux-gnu"
+          library_path="$RUNNER_TEMP/mqtt-root/usr/lib/x86_64-linux-gnu:$RUNNER_TEMP/mqtt-root/lib/x86_64-linux-gnu${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
           LD_LIBRARY_PATH="$library_path" "$broker" -h
           echo "MOSQUITTO_BIN=$broker" >> "$GITHUB_ENV"
           echo "LD_LIBRARY_PATH=$library_path" >> "$GITHUB_ENV"

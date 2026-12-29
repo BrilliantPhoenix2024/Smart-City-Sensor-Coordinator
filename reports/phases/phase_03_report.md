@@ -105,7 +105,31 @@ static CI checks were repeated only after their final documentation/configuratio
 updates; no historical manifest was regenerated. Git scope at local review: 23 files,
 including 8 sensor package modules; all were unstaged at that checkpoint.
 
-## CI and material limitations
+## Authorized hosted setup correction — 2026-12-29
+
+The original sensor commit `fb398dbf8d39e3ab59a630027e7b0b53d4ec5c24` and
+[first hosted run](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52471809038)
+remain preserved. Windows passed with Mosquitto 2.1.4/Python 3.13.17: clean-checkout
+71 passed (11.82s), ordinary regression 71 passed (12.27s), zero failures/errors/
+skips, all Ruff/dependency/documentation/privacy gates successful. Ubuntu setup
+failed with exit 100 before tests: the extra hardcoded libev4 package had no
+candidate in the runner's Ubuntu resolute repository; downstream tests were skipped
+by job failure and are NOT counted as successful. The official
+[Ubuntu Mosquitto distribution dependencies](https://packages.ubuntu.com/resolute/mosquitto)
+identify the available 2.0.22-5build1 broker and its actual library dependencies.
+
+The narrow corrective change removes only that unneeded package request, keeping
+APT-declared broker libraries, and preserves the existing LD_LIBRARY_PATH when
+adding the extracted libraries so the Python runtime's library path is retained.
+No system/service installation, dependency pin, sensor code, test, loopback setting
+or required gate is changed. The accepted local 71-test cycle is not repeated for
+this CI-only correction. Static workflow, documentation, working/staged privacy
+and whitespace checks are required again before the separately authorized
+corrective commit. Exact corrected SHA and actual two-platform results must be
+verified after push and reported in the completion summary; no future success is
+asserted here. The earlier prepublication limitations below retain their scope.
+
+## CI and material limitations at the original prepublication checkpoint
 
 The existing two-platform workflow retains complete regression, clean-checkout,
 Ruff, dependency, documentation and privacy/structured checks. Minimal setup now
