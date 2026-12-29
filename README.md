@@ -1,77 +1,80 @@
 # Smart City Sensor Coordinator
 
 **Author:** Atefeh Mohammadi Dinani  
-**Stage:** Phase 00 ACCEPTED at `c410191bab0a4e93269bb77729699e08e562598d`; Phase 01 not started.
+**Stage:** Phases 00–02 accepted; Phase 03 conditionally approved; publication verification pending.
 
-A local academic simulation investigating a formally specified five-state,
-synchronous-reactive sensor coordinator. Planned inputs are traffic, air quality
-and noise messages over MQTT; planned output is a unified REST city status.
-No sensor, FSM, MQTT application, coordinator or API behaviour is implemented yet.
+A local academic simulation of three synthetic urban sensors, with an approved
+[five-state FSM v1.0](docs/formal/fsm_specification.md) and
+[architecture v1.0](docs/architecture/system_architecture.md). Traffic, PM2.5 and
+noise simulators now exchange validated JSON messages through local Mosquitto.
+The SR coordinator, six-actor application, watchdog and REST API are not implemented.
 
-## Requirements and governance
+## Setup and run
 
-[Research baseline](docs/research_proposal.md) preserves the user-confirmed working
-requirements and all six mandatory deliverables. It is not an independently
-authenticated or verbatim university proposal.
-
-- [Fourteen-phase roadmap](docs/project_roadmap.md)
-- [Acceptance criteria](docs/acceptance_criteria.md)
-- [Phase tracker](docs/progress/phase_status.md)
-- [Decision log and unresolved specifications](docs/decisions/README.md)
-- [Phase 00 report](reports/phases/phase_00_report.md)
-- [Evidence index](docs/verification/evidence_index.md)
-- [Approved evidence publication policy](docs/verification/evidence_publication_policy.md)
-- [Contribution and approval rules](CONTRIBUTING.md)
-
-## Phase 00 environment
-
-Target Python: **CPython 3.13.x** (`>=3.13,<3.14`). Local verification uses
-3.13.16 on Windows x64. Other interpreters and platforms remain unverified until
-actual executions are recorded. No global Python packages need to be changed.
-Runtime dependencies are intentionally empty. Development and build dependencies,
-including transitive packages and pip, are pinned with distribution hashes in
-`requirements-dev.lock`. See [environment details](docs/environment.md).
-
-From the repository root in PowerShell, with Python 3.13 on PATH:
+Use CPython **3.13.x** and an isolated environment. Runtime dependencies are Paho
+MQTT 2.1.0 and jsonschema 4.26.0; complete transitive hashes are in
+`requirements-runtime.lock`, included by `requirements-dev.lock`. Existing tool
+pins are preserved. No FastAPI or later-phase dependency is installed.
 
 ```powershell
 python --version
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install --only-binary=:all: --require-hashes -r requirements-dev.lock
 .\.venv\Scripts\python.exe -m pip install --no-build-isolation --no-deps .
-.\.venv\Scripts\python.exe scripts/verify_phase00.py --output evidence/local/phase00
 ```
 
-The verification runner executes the complete current pytest suite, Ruff lint and
-format checks, dependency consistency and repository text/documentation checks.
-It records command output and exit codes. A nonzero exit means review is needed.
-Individual checks:
+Start an available Mosquitto executable in a separate terminal, without installing
+or changing a system service:
+
+```text
+mosquitto -c infrastructure/mosquitto.conf
+```
+
+Then run a finite demonstration:
+
+```powershell
+.\.venv\Scripts\python.exe -m smart_city.sensors --slots 4 --scenario normal
+```
+
+Stop the foreground broker with Ctrl+C. Do not stop an unrelated broker if port
+1883 is occupied; use a private configuration copy and matching `--port` instead.
+[Sensor setup, fault scenarios, tests and shutdown](docs/sensor_simulation.md)
+explains the three scenarios, exact units/topics, delay semantics and limitations.
+Linux uses `.venv/bin/python` in place of the Windows executable path.
+
+## Verification
+
+An actual loopback Mosquitto binary on PATH (or process-local MOSQUITTO_BIN) is
+required by integration tests. A missing broker fails rather than silently skipping.
 
 ```powershell
 .\.venv\Scripts\python.exe -m pytest
 .\.venv\Scripts\python.exe -m ruff check .
 .\.venv\Scripts\python.exe -m ruff format --check .
 .\.venv\Scripts\python.exe -m pip check
+.\.venv\Scripts\python.exe scripts/check_repository.py
+.\.venv\Scripts\python.exe scripts/evidence_privacy.py --validate-formats
 ```
 
-For Linux CI, replace the executable path with `.venv/bin/python`. This is a
-configured CI target, not a verified Linux execution. Initial installation needs
-PyPI network access. No broker or application run command exists in Phase 00.
+Local Phase 03 evidence covers Windows and the existing Mosquitto 2.1.2 binary.
+Hosted CI is configured to exercise real brokers on Windows and Ubuntu, but no
+Phase 03 hosted execution is claimed at the prepublication checkpoint; exact hosted results follow the authorized push.
+See the [Phase 03 report](reports/phases/phase_03_report.md) for actual results.
 
-## Repository layout
+## Requirements and governance
 
-`src/smart_city/` contains only an importable package marker. `tests/smoke/`
-checks the installed distribution outside the source tree. `docs/` holds research,
-governance and future specification locations; `experiments/`, `academic/` and
-`infrastructure/` reserve future output locations without implemented features.
-`scripts/` contains infrastructure verification tools. `evidence/phase00/` stores
-reviewable records, and `reports/phases/` stores phase reports.
+The [research baseline](docs/research_proposal.md) preserves the user-confirmed
+working academic requirements and all six mandatory deliverables; it is not an
+independently authenticated or verbatim university proposal.
 
-## Scientific and publication limits
+- [Fourteen-phase roadmap](docs/project_roadmap.md) and [88 acceptance criteria](docs/acceptance_criteria.md)
+- [Phase tracker](docs/progress/phase_status.md) and [decision register](docs/decisions/README.md)
+- [Lean governance](docs/governance/Smart_City_Master_Prompt_01_Governance.md)
+- [Evidence publication policy](docs/verification/evidence_publication_policy.md)
+- [Contribution rules](CONTRIBUTING.md) and [historical environment evidence](docs/environment.md)
 
-Publication on incomplete slots, timeout/recovery rules and protocol choices
-remain open. No measurements, determinism results or correctness proof exist yet.
-The existing GitHub repository is public; visibility must remain unchanged.
-No license has been selected. Do not infer a reuse license from public access.
-Staging, committing, pushing, releases and the next phase require separate,
+Readings are synthetic, not calibrated city measurements. No coordinator
+correctness, universal determinism proof, exactly-once transport or industrial
+safety is claimed. Historical evidence remains preserved. The repository is public;
+no reuse license has been selected. Git publication and Phase 04 require separate
 explicit authorization.

@@ -1,4 +1,5 @@
 # Reviewed direct tools; regenerate the complete hash lock explicitly, never at install time.
+-r requirements-runtime.in
 pip==26.3.1
 pytest==9.2.0
 ruff==0.17.8

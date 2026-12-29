@@ -1,5 +1,27 @@
 # Phase status tracker
 
+## Phase 03 — conditional approval and authorized publication, 2026-12-29
+
+The user conditionally accepts AC03-01–06 within the verified local Windows scope,
+including Mosquitto 2.1.2. Closure requires staged verification and successful real
+Windows/Ubuntu hosted CI. The latest authorization permits the exact sensor commit,
+origin/main push, exact-SHA checks and necessary narrow CI corrective commits.
+The successful 71-test local cycle is retained; no redundant rerun for status-only
+edits. Actual postcommit results belong in the completion summary. Phase 04 remains
+unauthorized. Earlier entries below preserve their historical approval checkpoints.
+
+## Phase 03 — sensor/MQTT implementation, 2026-12-29
+
+The user accepted Phase 02 at `6c50780962495848ea2beb91591dc385c17792db` and authorized
+Phase 03 implementation/local verification only. FSM v1.0 and Architecture v1.0
+remain authoritative and unchanged. Current status: **REVIEW PENDING**.
+Three synthetic sensor modules, strict schema decoding, local broker configuration,
+normal/silence/delay scenarios and real-broker tests are implemented. See the
+[run guide](../sensor_simulation.md) and [Phase 03 report](../../reports/phases/phase_03_report.md).
+Runtime dependencies only are added; no coordinator, full actor framework, REST
+or watchdog logic. Phase 03 CI is configured but not hosted-verified. No staging,
+commit, push or Phase 04 is authorized. Earlier status entries remain historical.
+
 ## Phase 02 — approved architecture and authorized closure, 2026-12-29
 
 The user accepted the architecture subject to four limited clarifications, now
@@ -119,8 +141,8 @@ conditional authorization and final acceptance remain distinct.
 |---|---|---|---|
 | 00 | Project Setup & Research Planning | ACCEPTED | c410191bab0a4e93269bb77729699e08e562598d; hosted run 52318121240 |
 | 01 | Formal FSM Specification | ACCEPTED | docs/formal/fsm_specification.md v1.0; explicit user closure approval |
-| 02 | System Architecture & Communication Protocol | ACCEPTED DESIGN; closure verification pending | Architecture v1.0; user closure approval; exact-SHA CI reported after push |
-| 03 | MQTT Infrastructure & Sensor Simulation | NOT STARTED | None |
+| 02 | System Architecture & Communication Protocol | ACCEPTED | 6c50780962495848ea2beb91591dc385c17792db; hosted run 52414106116 |
+| 03 | MQTT Infrastructure & Sensor Simulation | CONDITIONALLY APPROVED | Local AC03-01–06 accepted; staged and exact-SHA hosted verification required |
 | 04 | Asyncio Actor Framework | NOT STARTED | None |
 | 05 | Synchronous-Reactive Coordinator | NOT STARTED | None |
 | 06 | REST API & End-to-End Integration | NOT STARTED | None |

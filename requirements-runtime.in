@@ -1,0 +1,3 @@
+# Approved Phase 03 runtime: MQTT transport and the authoritative JSON Schema validator.
+paho-mqtt==2.1.0
+jsonschema==4.26.0

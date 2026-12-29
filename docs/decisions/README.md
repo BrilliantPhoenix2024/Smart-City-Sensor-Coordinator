@@ -1,5 +1,18 @@
 # Decision register
 
+## Phase 03 implementation choices — 2026-12-29
+
+Within the latest sensor/MQTT authorization, implement the approved topics/schema,
+synthetic distributions, seeds and timing. Paho MQTT 2.1.0 supplies transport;
+jsonschema 4.26.0 validates the authoritative installed schema without duplicating
+its constraints. Necessary transitives are pinned/hash-locked; existing tool pins
+remain unchanged. No FastAPI or later-phase dependency is introduced. Actual
+Python 3.13 compatibility is checked on Windows; cross-platform runtime claims
+and architecture candidate Mosquitto 2.1.4 remain unverified. Local broker tests
+use the existing 2.1.2 executable without changing its system installation/service.
+DEC-11 and later-scoped DEC-12–15 remain unresolved. No formal decision changes.
+See [Phase 03 verification](../../reports/phases/phase_03_report.md).
+
 ## Phase 02 approved architecture v1.0 — 2026-12-29
 
 The user's Phase 02 closure approval accepts **DEC-07, DEC-08 and DEC-09 within

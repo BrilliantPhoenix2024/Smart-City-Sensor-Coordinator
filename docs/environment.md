@@ -1,5 +1,17 @@
 # Phase 00 environment and reproducibility
 
+## Current Phase 03 environment — 2026-12-29
+
+Phase 00 material below is historical and is not reopened. The current isolated
+Phase 03 install adds Paho MQTT 2.1.0 and jsonschema 4.26.0 with their hash-locked
+transitives. CPython 3.13.16/Windows 10 AMD64 and an existing Mosquitto 2.1.2 binary
+are exercised locally. The fresh `.venv-phase03-review` target was explicitly
+absent before creation; tool/runtime installation enforced hashes offline from
+previously downloaded wheels. No global installation or existing broker changed.
+See [sensor setup](sensor_simulation.md) and the [Phase 03 report](../reports/phases/phase_03_report.md).
+Ubuntu/new hosted broker setup remains unverified until actual execution; multiple
+Windows environments do not establish cross-platform reproducibility.
+
 **Revision:** 2026-12-27, authorized C00-02. The pre-correction version is preserved
 under `evidence/phase00/corrections/history/project/docs/environment.md`.
 

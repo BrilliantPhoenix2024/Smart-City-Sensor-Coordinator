@@ -9,10 +9,16 @@ description = "Research scaffold for a formally modelled smart city sensor coord
 readme = "README.md"
 requires-python = ">=3.13,<3.14"
 authors = [{name = "Atefeh Mohammadi Dinani"}]
-dependencies = []
+dependencies = ["paho-mqtt==2.1.0", "jsonschema==4.26.0"]
+
+[project.scripts]
+smart-city-sensors = "smart_city.sensors.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/smart-city-sensor-coordinator" = ["docs/protocols/sensor_reading.schema.json"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
