@@ -1,15 +1,18 @@
 # Smart City Sensor Coordinator
 
 **Author:** Atefeh Mohammadi Dinani  
-**Stage:** Phases 00–03 accepted; Phase 04 conditionally approved; acceptance gated on hosted CI.
+**Stage:** Phases 00–04 accepted; Phase 05 conditionally approved; acceptance gated on hosted CI.
 
 A local academic simulation of three synthetic urban sensors, with an approved
 [five-state FSM v1.0](docs/formal/fsm_specification.md) and
 [architecture v1.0](docs/architecture/system_architecture.md). Traffic, PM2.5 and
 noise simulators exchange validated JSON through local Mosquitto. Three independent
-subscriber actors now route validated readings through bounded internal queues.
-The SR coordinator, complete six-actor application, watchdog and REST API remain
-unimplemented. See [actor lifecycle and ownership](docs/actor_lifecycle.md).
+subscriber actors route validated readings through bounded internal queues. The
+coordinator now implements the five-state SR model and owner-side logical commit
+fence, with a controllable publication test port. Production REST, watchdog and
+full end-to-end integration remain later-phase work. See
+[coordinator implementation/traceability](docs/coordinator_implementation.md) and
+[actor lifecycle/ownership](docs/actor_lifecycle.md).
 
 ## Setup and run
 
@@ -59,9 +62,10 @@ required by integration tests. A missing broker fails rather than silently skipp
 ```
 
 Accepted [Phase 03 hosted CI](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52472227057)
-passed Windows (Mosquitto 2.1.4) and Ubuntu (2.0.22). Phase 04 local checks use
-Windows/Mosquitto 2.1.2; its hosted execution remains pending explicit publication
-authorization. See the [Phase 04 report](reports/phases/phase_04_report.md).
+passed Windows (Mosquitto 2.1.4) and Ubuntu (2.0.22). Accepted [Phase 04 CI](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52523253219)
+also passed both OS jobs with all 100 then-existing tests. Phase 05 is locally
+verified only; hosted execution awaits publication approval. See the
+[Phase 05 report](reports/phases/phase_05_report.md).
 
 ## Requirements and governance
 
@@ -78,5 +82,5 @@ independently authenticated or verbatim university proposal.
 Readings are synthetic, not calibrated city measurements. No coordinator
 correctness, universal determinism proof, exactly-once transport or industrial
 safety is claimed. Historical evidence remains preserved. The repository is public;
-no reuse license has been selected. Git publication and Phase 05 require separate
+no reuse license has been selected. Git publication and Phase 06 require separate
 explicit authorization.

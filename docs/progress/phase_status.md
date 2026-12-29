@@ -1,5 +1,28 @@
 # Phase status tracker
 
+## Phase 05 — closure approval and publication gate, 2026-12-29
+
+The user reviewed the report/traceability and conditionally approved publication.
+Scoped staging, the exact coordinator commit, origin/main push and actual Windows/
+Ubuntu hosted verification are authorized. **Final acceptance becomes ACCEPTED
+when AC05-01–07 and all mandatory gates pass for the published SHA.** The completion
+summary records exact SHA/CI evidence after execution; this precommit checkpoint
+never invents future success. Successful local 165-test results remain valid; no
+source changes for the status update. Phase 06 is not authorized. Earlier dated
+entries preserve their original checkpoints.
+
+## Phase 05 — coordinator implementation, 2026-12-29
+
+The user formally accepted Phase 04 at `da006479c302ae11323dc77ec92b6eb7a35a4207`
+and authorized Phase 05 implementation/local verification. The approved FSM v1.0
+and Architecture v1.0 are unchanged. Current status: **REVIEW PENDING**.
+The owner implements the five-state calendar/SR model, diagnostics/results and
+logical commit fence with a publication test port. No production REST/watchdog or
+full end-to-end claims. See [implementation/traceability](../coordinator_implementation.md)
+and [Phase 05 report](../../reports/phases/phase_05_report.md). All 100 previous
+regressions are preserved. No dependency or CI changes; no staging, commit, push
+or Phase 06 is authorized. Earlier checkpoints retain their historical scope.
+
 ## Phase 04 — closure approval and publication gate, 2026-12-29
 
 The user conditionally approved the reviewed ingress implementation and authorized
@@ -167,8 +190,8 @@ conditional authorization and final acceptance remain distinct.
 | 01 | Formal FSM Specification | ACCEPTED | docs/formal/fsm_specification.md v1.0; explicit user closure approval |
 | 02 | System Architecture & Communication Protocol | ACCEPTED | 6c50780962495848ea2beb91591dc385c17792db; hosted run 52414106116 |
 | 03 | MQTT Infrastructure & Sensor Simulation | ACCEPTED | f7d20c72037e3e31f6cc8af0261ffaedb257b271; hosted run 52472227057; explicit user acceptance |
-| 04 | Asyncio Actor Framework | CONDITIONALLY APPROVED; acceptance authorized on CI success | AC04-01–06 local PASS; published exact-SHA hosted result recorded in completion summary |
-| 05 | Synchronous-Reactive Coordinator | NOT STARTED | None |
+| 04 | Asyncio Actor Framework | ACCEPTED | da006479c302ae11323dc77ec92b6eb7a35a4207; hosted run 52523253219; formal user acceptance |
+| 05 | Synchronous-Reactive Coordinator | CONDITIONALLY APPROVED; acceptance authorized on CI success | AC05-01–07 local PASS; published exact-SHA hosted result recorded in completion summary |
 | 06 | REST API & End-to-End Integration | NOT STARTED | None |
 | 07 | Fault Tolerance, Staleness & Recovery | NOT STARTED | None |
 | 08 | Model-to-Code Traceability & Verification | NOT STARTED | None |

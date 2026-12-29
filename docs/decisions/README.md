@@ -1,5 +1,17 @@
 # Decision register
 
+## Phase 05 implementation boundary — 2026-12-29
+
+Implement approved FSM/architecture semantics with one owner, immutable results,
+fixed demo-threshold-v1 policy, correlated attempts and the existing queue contracts.
+The direct fake-clock core and controllable publication port are test interfaces,
+not a REST publisher or new scientific policy. Readiness sources are explicitly
+configured current-session test controls; production health aggregation remains
+later. Retention uses the approved 64-slot result/receipt ring, with no experiment
+retention decision inferred. No approved model/guard/priority is amended; DEC-11,
+full DEC-12 and later academic/release choices remain OPEN. See
+[Phase 05 traceability](../coordinator_implementation.md) and [review](../../reports/phases/phase_05_report.md).
+
 ## Phase 04 implementation boundary — 2026-12-29
 
 Implement the approved bounded ingress/bridge/lifecycle design with standard
