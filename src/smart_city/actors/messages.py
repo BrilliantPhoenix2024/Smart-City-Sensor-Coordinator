@@ -75,5 +75,14 @@ class Diagnostic:
     count: int = 1
 
 
+@dataclass(frozen=True)
+class PublisherStatus:
+    ready: bool
+    reason: str
+    component: str = "rest-publisher"
+    generation: int = 1
+    alive: bool = True
+
+
 type Control = ConnectionEvent | DropCounts | Stop
-type HealthMessage = SubscriberStatus | Diagnostic
+type HealthMessage = SubscriberStatus | PublisherStatus | Diagnostic

@@ -1,3 +1,5 @@
-# Approved Phase 03 runtime: MQTT transport and the authoritative JSON Schema validator.
+# Approved Phase 03/06 runtime: MQTT, JSON Schema and the minimal ASGI stack.
 paho-mqtt==2.1.0
 jsonschema==4.26.0
+fastapi==0.170.1
+uvicorn==0.58.0

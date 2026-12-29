@@ -1,4 +1,4 @@
-"""One owner task, existing ingress queue, and a controllable publication test port."""
+"""One owner task, bounded ingress/read queues and correlated publication controls."""
 
 import asyncio
 from collections.abc import Awaitable, Callable
@@ -20,7 +20,7 @@ class _Request:
 
 
 class Coordinator:
-    """No watchdog aggregation or HTTP: INIT/readiness and publication are test-controlled.
+    """Queue-only owner; adapters supply lifecycle evidence and publication requests.
 
     An optional cooperative evaluation_gate injects only delay/failure before the
     fixed approved policy. It never replaces successful policy semantics.
@@ -85,7 +85,11 @@ class Coordinator:
 
     async def _query(self, kind, value=None):
         future = asyncio.get_running_loop().create_future()
-        await self._enqueue(self._queries, _Request((kind, value), future))
+        if self.stopped.is_set():
+            raise RuntimeError("Coordinator stopped")
+        # A saturated read lane rejects interest; it is not lost critical control.
+        async with asyncio.timeout(0.1):
+            await self._queries.put(_Request((kind, value), future))
         async with asyncio.timeout(1):
             return await future
 
@@ -98,6 +102,9 @@ class Coordinator:
 
     async def commit_status(self, operation):
         return await self._query("status", operation)
+
+    async def record_diagnostic(self, diagnostic):
+        return await self._query("diagnostic", diagnostic)
 
     async def _evaluate(self, operation, readings):
         try:
@@ -202,6 +209,8 @@ class Coordinator:
                             if kind == "inspect"
                             else self._core.commit_status(value)
                             if kind == "status"
+                            else self._core.record_diagnostic(value)
+                            if kind == "diagnostic"
                             else self._core.view()
                         )
                         self._reply(request, result)

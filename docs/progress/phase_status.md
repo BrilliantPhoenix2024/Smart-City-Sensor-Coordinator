@@ -1,5 +1,30 @@
 # Phase status tracker
 
+## Phase 06 — closure approval and publication gate, 2026-12-30
+
+The user reviewed the Phase 06 report/API guide and conditionally approved
+publication. Scoped staging, the specified API commit, origin/main push and actual
+Windows/Ubuntu hosted verification are authorized. **Phase 06 becomes ACCEPTED
+when AC06-01–06 and all mandatory hosted gates pass for the published SHA.**
+The completion summary records the exact SHA/CI evidence after execution; this
+precommit checkpoint does not invent future success. The successful local full/
+clean-export 186-test cycles remain valid; no application changes for this status
+update. No public deployment or Phase 07 is authorized. Earlier dated checkpoints
+below preserve their original scope.
+
+## Phase 06 — REST and end-to-end integration, 2026-12-30
+
+The user formally accepted Phase 05 at `703c48a3016f3748348a0258bc6f62643b7dd47b`
+and authorized Phase 06 implementation/local verification only. The previous
+[hosted run 52580798715](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52580798715)
+passed Windows/Ubuntu with 165 tests in each clean/full cycle. Phase 06 adds the
+independent REST publisher, five approved read endpoints, loopback CLI, bounded
+lifecycle readiness aggregation and real MQTT-to-HTTP tests. FSM/Architecture v1.0
+and later scientific decisions remain unchanged. Current status: **REVIEW PENDING**.
+See [API/run guide](../rest_api.md) and [Phase 06 report](../../reports/phases/phase_06_report.md).
+Phase 06 hosted CI is NOT VERIFIED; no stage, commit, push or Phase 07 is authorized.
+Older entries below preserve their original dated checkpoints.
+
 ## Phase 05 — closure approval and publication gate, 2026-12-29
 
 The user reviewed the report/traceability and conditionally approved publication.

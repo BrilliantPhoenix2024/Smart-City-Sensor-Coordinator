@@ -26,7 +26,7 @@ async def send_critical[T](queue: asyncio.Queue[T], message: T, budget: float = 
 
 @dataclass(frozen=True)
 class IngressPorts:
-    """Queue-only future coordinator/watchdog interfaces; neither role is implemented."""
+    """Bounded queue-only reading and lifecycle/diagnostic interfaces."""
 
     readings: asyncio.Queue[ValidatedReading] = field(
         default_factory=lambda: asyncio.Queue(maxsize=256)

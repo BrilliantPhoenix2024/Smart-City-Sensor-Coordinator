@@ -1,5 +1,17 @@
 # Decision register
 
+## Phase 06 implementation boundary — 2026-12-30
+
+The user accepted Phase 05 and authorized the approved FastAPI/Uvicorn architecture
+and necessary locked dependencies for Phase 06. FastAPI 0.170.1/Uvicorn 0.58.0 and
+required transitives installed under hash enforcement in isolated CPython 3.13;
+existing pins and normative contracts are preserved. See the [API guide](../rest_api.md)
+for official version/API references and the limited queue-based lifecycle observer.
+DEC-08's read direction/sole owner remains binding. No full operational watchdog,
+automatic publisher-repair policy or normative FSM change is introduced. DEC-11
+latency/sample definitions and DEC-12's full equivalence remain OPEN; the API latency
+field is null. Phase 06 remains REVIEW PENDING without Git publication authorization.
+
 ## Phase 05 implementation boundary — 2026-12-29
 
 Implement approved FSM/architecture semantics with one owner, immutable results,

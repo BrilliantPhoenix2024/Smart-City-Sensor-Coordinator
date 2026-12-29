@@ -155,6 +155,20 @@ class Transition:
 
 
 @dataclass(frozen=True)
+class Metrics:
+    slots_opened: int
+    results_resolved: int
+    normal_commits: int
+    suppressed_results: int
+    publication_failures: int
+    unconfirmed_outcomes: int
+    rejections_by_reason: tuple[tuple[str, int], ...]
+    bridge_overflows_by_sensor: tuple[tuple[str, int], ...]
+    uptime_seconds: float
+    last_round_latency_ms: float | None = None
+
+
+@dataclass(frozen=True)
 class Observation:
     revision: int
     session: SessionInfo | None
@@ -177,6 +191,8 @@ class Observation:
     startup_attempt: int
     init_pending: bool
     failure_reason: str | None
+    metrics: Metrics | None = None
+    last_result_data_quality: str | None = None
 
 
 @dataclass(frozen=True)

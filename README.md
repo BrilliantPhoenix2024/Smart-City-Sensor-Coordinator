@@ -1,7 +1,7 @@
 # Smart City Sensor Coordinator
 
 **Author:** Atefeh Mohammadi Dinani  
-**Stage:** Phases 00–04 accepted; Phase 05 conditionally approved; acceptance gated on hosted CI.
+**Stage:** Phases 00–05 accepted; Phase 06 conditionally approved, acceptance gated on hosted CI.
 
 A local academic simulation of three synthetic urban sensors, with an approved
 [five-state FSM v1.0](docs/formal/fsm_specification.md) and
@@ -9,17 +9,18 @@ A local academic simulation of three synthetic urban sensors, with an approved
 noise simulators exchange validated JSON through local Mosquitto. Three independent
 subscriber actors route validated readings through bounded internal queues. The
 coordinator now implements the five-state SR model and owner-side logical commit
-fence, with a controllable publication test port. Production REST, watchdog and
-full end-to-end integration remain later-phase work. See
+fence. Phase 06 adds an independent REST publisher and a loopback FastAPI service
+with actual MQTT-to-SR-to-HTTP tests. The operational watchdog and broader resilience
+evaluation remain later-phase work. See [API/run instructions](docs/rest_api.md),
 [coordinator implementation/traceability](docs/coordinator_implementation.md) and
 [actor lifecycle/ownership](docs/actor_lifecycle.md).
 
 ## Setup and run
 
 Use CPython **3.13.x** and an isolated environment. Runtime dependencies are Paho
-MQTT 2.1.0 and jsonschema 4.26.0; complete transitive hashes are in
+MQTT 2.1.0, jsonschema 4.26.0, FastAPI 0.170.1 and Uvicorn 0.58.0; transitive hashes are in
 `requirements-runtime.lock`, included by `requirements-dev.lock`. Existing tool
-pins are preserved. No FastAPI or later-phase dependency is installed.
+pins are preserved. Only required ASGI transitive dependencies are added.
 
 ```powershell
 python --version
@@ -35,11 +36,17 @@ or changing a system service:
 mosquitto -c infrastructure/mosquitto.conf
 ```
 
-Then run a finite demonstration:
+Then run the integrated demonstration in another terminal:
 
 ```powershell
-.\.venv\Scripts\python.exe -m smart_city.sensors --slots 4 --scenario normal
+.\.venv\Scripts\python.exe -m smart_city.api --slots 20 --scenario normal
 ```
+
+Read `http://127.0.0.1:8000/city/status`, `/health`, `/sensors`,
+`/sensors/traffic` and `/metrics`. Initial city status is 503 until the first
+owner-confirmed snapshot. After the finite sensor run the HTTP service stays up;
+subsequent empty slots expose missingness and eventually DEGRADED. Stop it with
+Ctrl+C. For sensor-only transport exercises use `python -m smart_city.sensors`.
 
 Stop the foreground broker with Ctrl+C. Do not stop an unrelated broker if port
 1883 is occupied; use a private configuration copy and matching `--port` instead.

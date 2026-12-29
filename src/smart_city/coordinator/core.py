@@ -5,11 +5,11 @@ import math
 import re
 import threading
 import time
-from collections import OrderedDict, deque
+from collections import Counter, OrderedDict, deque
 from collections.abc import Callable, Mapping
 from uuid import uuid4
 
-from smart_city.actors.messages import ValidatedReading
+from smart_city.actors.messages import Diagnostic, Reason, ValidatedReading
 from smart_city.sensors.protocol import TOPICS, Reading, decode
 
 from .messages import (
@@ -20,6 +20,7 @@ from .messages import (
     FrozenInput,
     Inspection,
     Kind,
+    Metrics,
     Observation,
     OperationKey,
     Outcome,
@@ -92,6 +93,10 @@ class CoordinatorCore:
         self._revision = self._commits = 0
         self._failure_reason = None
         self._transitions: deque[Transition] = deque(maxlen=256)
+        self._counters = Counter()
+        self._rejections = Counter()
+        self._overflows = dict.fromkeys(SENSORS, 0)
+        self._boot_time = None
 
     def claim(self):
         self._assert_owner()
@@ -110,6 +115,8 @@ class CoordinatorCore:
         if not math.isfinite(value) or value < self._last_time:
             raise ValueError("Clock must be finite and monotonic")
         self._last_time = value
+        if self._boot_time is None:
+            self._boot_time = value
         return value
 
     def _start(self, slot):
@@ -119,6 +126,8 @@ class CoordinatorCore:
         return self._start(self._slot + 1)  # E_k and next OPEN use identical arithmetic.
 
     def _log(self, tid, event, source, now, reason="", scheduled=None):
+        if tid == "T04":
+            self._counters["slots_opened"] += 1
         self._revision += 1
         transition = Transition(
             tid,
@@ -135,6 +144,7 @@ class CoordinatorCore:
         return transition
 
     def _reject(self, event, now, reason):
+        self._rejections[reason] += 1
         return self._log("T90", event, self._state, now, reason)
 
     def _degrade(self, reason):
@@ -219,6 +229,7 @@ class CoordinatorCore:
     def _resolve(self, evaluation, reason, candidate=None, eligible=False):
         if self._slot in self._results:
             raise RuntimeError("A resolved SlotResult cannot be replaced")
+        self._counters["results_resolved"] += 1
         self._results[self._slot] = SlotResult(
             self._session.epoch,
             self._slot,
@@ -239,6 +250,13 @@ class CoordinatorCore:
             self._receipts.pop(slot, None)
 
     def _receipt(self, outcome, operation=None):
+        counter = {
+            Outcome.SUPPRESSED: "suppressed_results",
+            Outcome.FAILED: "publication_failures",
+            Outcome.UNCONFIRMED: "unconfirmed_outcomes",
+        }.get(outcome)
+        if counter:
+            self._counters[counter] += 1
         self._receipts[self._slot] = Receipt(self._session.epoch, self._slot, operation, outcome)
 
     def _cutoff(self, now, due):
@@ -471,6 +489,22 @@ class CoordinatorCore:
             else Outcome.NOT_RETAINED
         )
 
+    def record_diagnostic(self, diagnostic):
+        """Owner-serialized transport accounting, never a miss counter/FSM write."""
+        self._assert_owner()
+        if (
+            type(diagnostic) is not Diagnostic
+            or diagnostic.component not in SENSORS
+            or type(diagnostic.count) is not int
+            or diagnostic.count <= 0
+            or not isinstance(diagnostic.reason, Reason)
+        ):
+            raise ValueError("Invalid transport diagnostic")
+        if diagnostic.reason == Reason.BRIDGE_OVERFLOW:
+            self._overflows[diagnostic.component] += diagnostic.count
+        self._rejections[diagnostic.reason.value] += diagnostic.count
+        self._revision += 1
+
     def view(self):
         self._assert_owner()
         now = self._now()
@@ -513,6 +547,18 @@ class CoordinatorCore:
             self._attempt,
             self._init_pending,
             self._failure_reason,
+            Metrics(
+                self._counters["slots_opened"],
+                self._counters["results_resolved"],
+                self._commits,
+                self._counters["suppressed_results"],
+                self._counters["publication_failures"],
+                self._counters["unconfirmed_outcomes"],
+                tuple(sorted(self._rejections.items())),
+                tuple(self._overflows.items()),
+                now - self._boot_time,
+            ),
+            next(reversed(self._results.values())).data_quality if self._results else None,
         )
 
     def inspect(self):
