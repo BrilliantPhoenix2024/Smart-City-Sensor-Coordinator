@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:smart-city:sensor-reading:1.0",
+  "title": "Proposed smart-city sensor reading v1.0",
+  "description": "Phase 02 review candidate; contextual topic/epoch/time and strict JSON byte checks are separate.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "epoch",
+    "slot_id",
+    "sensor_id",
+    "sequence",
+    "value",
+    "unit"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "epoch": {"type": "string", "minLength": 32, "maxLength": 32, "pattern": "^[0-9a-f]{32}$"},
+    "slot_id": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+    "sensor_id": {"enum": ["traffic", "air_quality", "noise"]},
+    "sequence": {"type": "integer", "minimum": 0, "maximum": 9007199254740991},
+    "value": {"type": "number"},
+    "unit": {"enum": ["vehicles/slot", "ug/m3", "dB"]}
+  },
+  "oneOf": [
+    {
+      "properties": {
+        "sensor_id": {"const": "traffic"},
+        "value": {"type": "integer", "minimum": 0, "maximum": 100000},
+        "unit": {"const": "vehicles/slot"}
+      }
+    },
+    {
+      "properties": {
+        "sensor_id": {"const": "air_quality"},
+        "value": {"type": "number", "minimum": 0, "maximum": 5000},
+        "unit": {"const": "ug/m3"}
+      }
+    },
+    {
+      "properties": {
+        "sensor_id": {"const": "noise"},
+        "value": {"type": "number", "minimum": 0, "maximum": 200},
+        "unit": {"const": "dB"}
+      }
+    }
+  ]
+}

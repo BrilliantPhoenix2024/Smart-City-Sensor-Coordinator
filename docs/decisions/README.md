@@ -1,5 +1,41 @@
 # Decision register
 
+## Phase 02 approved architecture v1.0 — 2026-12-29
+
+The user's Phase 02 closure approval accepts **DEC-07, DEC-08 and DEC-09 within
+Phase 02 scope**, and **only the Phase 02 subset of DEC-10**. The authoritative
+[architecture v1.0](../architecture/system_architecture.md#10-consolidated-approved-decisions-and-remaining-scope)
+incorporates the four requested clarifications: health recovery completes only at
+T15; bounded bridge draining continues without new packets; CancelAttempt maps to
+T16 before commit, T17 at expiry and T90 after completion; critical control delivery
+failure uses existing lifecycle supervision to fail-stop with owner-observation
+ordering. No additional FSM state, transition or shared snapshot owner is approved.
+
+The MQTT/schema contracts and six-actor design are preserved. Numeric demonstration
+and queue defaults are approved design choices, not measured capacity. Candidate
+package versions require actual installation/compatibility verification in their
+implementation phases; no lock change is authorized by this design approval.
+FSM v1.0 and Phase 01 approvals remain unchanged. Later experiment, full equivalence,
+academic and release decisions remain OPEN. Scoped final checks and Phase 02
+commit/push/hosted verification are authorized; Phase 03 is not. Earlier proposal
+and approval entries below retain their original dated scope.
+
+## Phase 02 architecture/protocol proposals — 2026-12-29
+
+The user authorized design only on baseline
+`4c7c1918d64c814b090dd700bb660dac14f0ef29`. The consolidated
+[architecture/protocol candidate](../architecture/system_architecture.md#10-consolidated-approved-decisions-and-remaining-scope)
+proposes the remaining DEC-07 wire contract, DEC-08 FastAPI read interface and
+single-owner snapshot design, DEC-09 bounded actor/bridge/lifecycle/fencing design,
+and the Phase 02 subset of DEC-10 broker/simulation choices. **All are PROPOSED,
+not approved or implemented.** The coordinator is the sole commit/snapshot owner;
+the independent REST publisher requests commits/reads through mailboxes.
+
+Approved FSM v1.0, DEC-01–06 and the approved Phase 01 subsets of DEC-07/12 remain
+unchanged. Architecture proposals do not approve later experimental, full
+observational-equivalence, academic or release decisions. No Phase 03 or Git
+operation is authorized. Earlier status entries below retain their dated scope.
+
 ## Phase 01 approved formal reference — 2026-12-29
 
 The user's Phase 01 closure approval accepts **DEC-01 through DEC-06**, only the
@@ -36,10 +72,10 @@ silently resolved by implementation.
 | DEC-04 | First miss path, exact second-miss timing, per-sensor reset, continued DEGRADED and recovery readiness | APPROVED: Phase 01 closure, FSM v1.0 | Normative changes require approval; later-phase detail remains scoped |
 | DEC-05 | Initialisation/publish failure, next-slot scheduling, no-transition event rejection and guard priority/completeness | APPROVED: Phase 01 closure, FSM v1.0 | Normative changes require approval; later-phase detail remains scoped |
 | DEC-06 | UNKNOWN city condition, health, data quality, stale age and no previous snapshot | APPROVED: Phase 01 closure, FSM v1.0 | Normative changes require approval; later-phase detail remains scoped |
-| DEC-07 | Required stable sensor membership; IDs and topic mapping; QoS/retain/session/reconnect and schema limits | Formal membership APPROVED; protocol detail OPEN | Phase 02 topic/schema/QoS/session choices not approved |
-| DEC-08 | FastAPI recommended vs Flask; read API vs outbound HTTP; snapshot ownership and errors | OPEN | Phase 02, consistent with 01 |
-| DEC-09 | Queue bounds/backpressure, watchdog event ownership, MQTT callback bridge, lifecycle/cancellation | OPEN | Phase 02 |
-| DEC-10 | Simulation distributions, thresholds/units, seeds and actual broker deployment approach | OPEN | Phases 02-03 |
+| DEC-07 | Required stable sensor membership; IDs and topic mapping; QoS/retain/session/reconnect and schema limits | APPROVED: formal membership and Phase 02 wire/protocol scope | Later deployment/security/schema amendments require approval |
+| DEC-08 | FastAPI recommended vs Flask; read API vs outbound HTTP; snapshot ownership and errors | APPROVED: Phase 02 read API and sole-owner design | Outbound/durable/multi-worker design not approved |
+| DEC-09 | Queue bounds/backpressure, watchdog event ownership, MQTT callback bridge, lifecycle/cancellation | APPROVED: Phase 02 design, including closure clarifications | Runtime implementation/races require later tests |
+| DEC-10 | Simulation distributions, thresholds/units, seeds and actual broker deployment approach | APPROVED: Phase 02 illustrative simulation/local-broker subset only | Phase 03 implementation/compatibility; later experiment design remains open |
 | DEC-11 | Measurement sample size, metrics, repetitions, warm-up/exclusions, uncertainty and metadata | OPEN | Approved before Phase 09 trials |
 | DEC-12 | Equivalent inputs, observable projection, fault/control events and admissibility assumptions | Phase 01 premise APPROVED; full equivalence/projection OPEN | Phase 10 must account for relevant readiness/control/failure events |
 | DEC-13 | Final report/slide/question counts, instructor template, timing and submission constraints | OPEN | Phase 12 |

@@ -1,5 +1,24 @@
 # External source register
 
+## Phase 02 official API/protocol references — inspected 2026-12-29
+
+These are design references, not successful installation/integration evidence.
+Phase 02 architecture/protocol selections are approved; candidate software versions
+remain subject to actual installation and compatibility checks. Dependencies and
+locks are unchanged. The architecture document distinguishes source facts from
+project choices and retains its own concise linked reference summary.
+
+| ID | Version/source | Official reference | Bounded use |
+|---|---|---|---|
+| SRC-10 | Python 3.13 queue API | https://docs.python.org/3.13/library/asyncio-queue.html | Bounded Queue/PriorityQueue, no thread safety, shutdown/QueueShutDown introduced in 3.13 |
+| SRC-11 | Python 3.13 event loop/tasks | https://docs.python.org/3.13/library/asyncio-dev.html ; https://docs.python.org/3.13/library/asyncio-eventloop.html ; https://docs.python.org/3.13/library/asyncio-task.html | Cross-thread scheduling, cooperative task ordering, monotonic loop clock, TaskGroup/cancellation; not hard real-time proof |
+| SRC-12 | Paho 2.x and release 2.1.0 | https://eclipse.dev/paho/files/paho.mqtt.python/html/client.html ; https://eclipse.dev/paho/files/paho.mqtt.python/html/migrations.html ; https://pypi.org/pypi/paho-mqtt/2.1.0/json | Callback API v2, network loop/reconnect/outgoing bounds; published >=3.7 metadata is not actual 3.13 test evidence |
+| SRC-13 | OASIS MQTT 3.1.1; Mosquitto 2.1.4 candidate | https://docs.oasis-open.org/mqtt/mqtt/v3.1.1/os/mqtt-v3.1.1-os.html ; https://mosquitto.org/man/mosquitto-conf-5.html ; https://mosquitto.org/download/ | QoS/session/retain semantics; listener and packet controls; official source/Windows release availability, not installed broker validation |
+| SRC-14 | FastAPI 0.170.1; Uvicorn 0.58.0 candidates | https://fastapi.tiangolo.com/advanced/lifespan/ ; https://fastapi.tiangolo.com/tutorial/response-model/ ; https://pypi.org/project/fastapi/0.170.1/ ; https://pypi.org/project/uvicorn/0.58.0/ | Lifespan context-manager and response contract APIs; package metadata supports a candidate, not full dependency compatibility |
+| SRC-15 | JSON Schema Draft 2020-12 | https://json-schema.org/draft/2020-12/json-schema-validation | Structural value/type/branch validation; strict decoding, byte size and admission checks remain separate |
+
+The pre-existing Phase 00 source register below is retained as historical context.
+
 Inspected on 2026-12-21 (Asia/Tehran). These are verified engineering references,
 not an invented literature review. Versioned/release metadata is retained where
 choices depend on versions. A literature review may be developed later using

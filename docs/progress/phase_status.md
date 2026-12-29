@@ -1,5 +1,32 @@
 # Phase status tracker
 
+## Phase 02 — approved architecture and authorized closure, 2026-12-29
+
+The user accepted the architecture subject to four limited clarifications, now
+incorporated in [architecture v1.0](../architecture/system_architecture.md).
+DEC-07/08/09 within Phase 02 scope and only the Phase 02 subset of DEC-10 are
+APPROVED. The six actors, sole coordinator snapshot owner, MQTT/JSON Schema
+contracts and normative FSM v1.0 are preserved. Later decisions remain OPEN.
+
+Design approval is recorded; final technical closure requires the applicable
+local checks and exact-SHA Windows/Ubuntu hosted CI. The user authorized staging,
+one Phase 02 commit and origin/main push after passing mandatory checks. Actual
+postcommit SHA/CI results will be reported in the completion summary, not invented
+in advance in this committed document. See the [Phase 02 report](../../reports/phases/phase_02_report.md).
+No application logic, dependency change or Phase 03 is authorized. Earlier status
+entries below preserve their historical checkpoints and are superseded in scope.
+
+## Phase 02 — architecture and protocol review
+
+The user accepted Phase 01 and authorized architecture/protocol design only on
+`4c7c1918d64c814b090dd700bb660dac14f0ef29` (main, clean at entry).
+Phase 01 remains ACCEPTED; its FSM v1.0 is unchanged. Current Phase 02 status:
+REVIEW PENDING, with [one consolidated design](../architecture/system_architecture.md),
+machine-readable MQTT schema and [review report](../../reports/phases/phase_02_report.md).
+DEC-07–10 architecture/protocol proposals require user review. No application
+implementation, dependency change, stage/commit/push or Phase 03 is authorized.
+Earlier authorization/phase entries below retain their dated historical scope.
+
 ## Phase 01 — approved formal reference and authorized closure
 
 Starting baseline: `98606be576a5ce557fd08977a8ef8b64fb3cd346` on main, clean at entry.
@@ -92,7 +119,7 @@ conditional authorization and final acceptance remain distinct.
 |---|---|---|---|
 | 00 | Project Setup & Research Planning | ACCEPTED | c410191bab0a4e93269bb77729699e08e562598d; hosted run 52318121240 |
 | 01 | Formal FSM Specification | ACCEPTED | docs/formal/fsm_specification.md v1.0; explicit user closure approval |
-| 02 | System Architecture & Communication Protocol | NOT STARTED | None |
+| 02 | System Architecture & Communication Protocol | ACCEPTED DESIGN; closure verification pending | Architecture v1.0; user closure approval; exact-SHA CI reported after push |
 | 03 | MQTT Infrastructure & Sensor Simulation | NOT STARTED | None |
 | 04 | Asyncio Actor Framework | NOT STARTED | None |
 | 05 | Synchronous-Reactive Coordinator | NOT STARTED | None |
