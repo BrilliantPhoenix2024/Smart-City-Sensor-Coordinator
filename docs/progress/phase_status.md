@@ -1,5 +1,29 @@
 # Phase status tracker
 
+## Phase 04 — closure approval and publication gate, 2026-12-29
+
+The user conditionally approved the reviewed ingress implementation and authorized
+its exact actor commit, origin/main push and actual Windows/Ubuntu CI verification.
+**Final acceptance is authorized and becomes ACCEPTED when AC04-01–06 and all
+mandatory hosted gates pass for the published SHA.** The completion summary records
+that SHA and direct CI evidence after execution; this precommit record does not
+assert future success. Existing 100-test local results remain valid; no source or
+scientific contract changed for the approval/status update. Phase 05 is not
+authorized. Earlier checkpoints below retain their original scope.
+
+## Phase 04 — asyncio ingress implementation, 2026-12-29
+
+The user accepted Phase 03 at `f7d20c72037e3e31f6cc8af0261ffaedb257b271` and
+explicitly authorized Phase 04 implementation/local verification. Phase 03 hosted
+[run 52472227057](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52472227057)
+passed both OS jobs. Current Phase 04 status: **REVIEW PENDING**. Three subscriber
+actors, immutable ingress messages, bounded bridge/mailboxes and standard TaskGroup
+supervision are implemented; future coordinator/watchdog/REST roles remain interfaces.
+See [lifecycle/ownership](../actor_lifecycle.md) and [Phase 04 report](../../reports/phases/phase_04_report.md).
+FSM v1.0/Architecture v1.0 and all scientific decisions are unchanged. No dependency
+or CI redesign. No stage, commit, push or Phase 05 is authorized. Earlier status
+entries below retain their historical checkpoints.
+
 ## Phase 03 — conditional approval and authorized publication, 2026-12-29
 
 The user conditionally accepts AC03-01–06 within the verified local Windows scope,
@@ -142,8 +166,8 @@ conditional authorization and final acceptance remain distinct.
 | 00 | Project Setup & Research Planning | ACCEPTED | c410191bab0a4e93269bb77729699e08e562598d; hosted run 52318121240 |
 | 01 | Formal FSM Specification | ACCEPTED | docs/formal/fsm_specification.md v1.0; explicit user closure approval |
 | 02 | System Architecture & Communication Protocol | ACCEPTED | 6c50780962495848ea2beb91591dc385c17792db; hosted run 52414106116 |
-| 03 | MQTT Infrastructure & Sensor Simulation | CONDITIONALLY APPROVED | Local AC03-01–06 accepted; staged and exact-SHA hosted verification required |
-| 04 | Asyncio Actor Framework | NOT STARTED | None |
+| 03 | MQTT Infrastructure & Sensor Simulation | ACCEPTED | f7d20c72037e3e31f6cc8af0261ffaedb257b271; hosted run 52472227057; explicit user acceptance |
+| 04 | Asyncio Actor Framework | CONDITIONALLY APPROVED; acceptance authorized on CI success | AC04-01–06 local PASS; published exact-SHA hosted result recorded in completion summary |
 | 05 | Synchronous-Reactive Coordinator | NOT STARTED | None |
 | 06 | REST API & End-to-End Integration | NOT STARTED | None |
 | 07 | Fault Tolerance, Staleness & Recovery | NOT STARTED | None |

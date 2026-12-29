@@ -1,5 +1,17 @@
 # Decision register
 
+## Phase 04 implementation boundary — 2026-12-29
+
+Implement the approved bounded ingress/bridge/lifecycle design with standard
+asyncio TaskGroup, queues and immutable message dataclasses. Normal stop drains
+accepted mailboxes; failure/cancellation uses explicit fail-stop cleanup. Common
+Actor protocol and queue-only ports are interfaces for future roles, not an FSM,
+REST service or watchdog implementation. Connection generations are transport
+provenance and never approve epoch/slot admission or recovery. Existing dependencies,
+wire schema and approved DEC-01–10 scopes remain unchanged; later scientific
+choices, including DEC-11/full DEC-12, remain OPEN. See
+[lifecycle scope](../actor_lifecycle.md) and [Phase 04 review](../../reports/phases/phase_04_report.md).
+
 ## Phase 03 implementation choices — 2026-12-29
 
 Within the latest sensor/MQTT authorization, implement the approved topics/schema,

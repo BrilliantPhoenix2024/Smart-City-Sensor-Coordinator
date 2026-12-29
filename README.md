@@ -1,13 +1,15 @@
 # Smart City Sensor Coordinator
 
 **Author:** Atefeh Mohammadi Dinani  
-**Stage:** Phases 00–02 accepted; Phase 03 conditionally approved; publication verification pending.
+**Stage:** Phases 00–03 accepted; Phase 04 conditionally approved; acceptance gated on hosted CI.
 
 A local academic simulation of three synthetic urban sensors, with an approved
 [five-state FSM v1.0](docs/formal/fsm_specification.md) and
 [architecture v1.0](docs/architecture/system_architecture.md). Traffic, PM2.5 and
-noise simulators now exchange validated JSON messages through local Mosquitto.
-The SR coordinator, six-actor application, watchdog and REST API are not implemented.
+noise simulators exchange validated JSON through local Mosquitto. Three independent
+subscriber actors now route validated readings through bounded internal queues.
+The SR coordinator, complete six-actor application, watchdog and REST API remain
+unimplemented. See [actor lifecycle and ownership](docs/actor_lifecycle.md).
 
 ## Setup and run
 
@@ -56,10 +58,10 @@ required by integration tests. A missing broker fails rather than silently skipp
 .\.venv\Scripts\python.exe scripts/evidence_privacy.py --validate-formats
 ```
 
-Local Phase 03 evidence covers Windows and the existing Mosquitto 2.1.2 binary.
-Hosted CI is configured to exercise real brokers on Windows and Ubuntu, but no
-Phase 03 hosted execution is claimed at the prepublication checkpoint; exact hosted results follow the authorized push.
-See the [Phase 03 report](reports/phases/phase_03_report.md) for actual results.
+Accepted [Phase 03 hosted CI](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52472227057)
+passed Windows (Mosquitto 2.1.4) and Ubuntu (2.0.22). Phase 04 local checks use
+Windows/Mosquitto 2.1.2; its hosted execution remains pending explicit publication
+authorization. See the [Phase 04 report](reports/phases/phase_04_report.md).
 
 ## Requirements and governance
 
@@ -76,5 +78,5 @@ independently authenticated or verbatim university proposal.
 Readings are synthetic, not calibrated city measurements. No coordinator
 correctness, universal determinism proof, exactly-once transport or industrial
 safety is claimed. Historical evidence remains preserved. The repository is public;
-no reuse license has been selected. Git publication and Phase 04 require separate
+no reuse license has been selected. Git publication and Phase 05 require separate
 explicit authorization.
