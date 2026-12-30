@@ -1,5 +1,17 @@
 # Decision register
 
+## Phase 07 implementation boundary — 2026-12-30
+
+The user accepted Phase 06 and authorized completing the existing watchdog under
+Architecture v1.0: 0.25-second checks, 1-second heartbeat expiry, bounded queue
+probes/evidence and coordinator-computed readiness. See [resilience](../resilience.md).
+Recovery still requires a complete fresh slot and successful T15. No additional
+actor, state, sensor membership change or normative amendment. Expected local MQTT
+publication failures are recorded without terminating future logical generation;
+unexpected/critical delivery defects remain fail-stop. Dependency pins are unchanged.
+DEC-11 measurement planning and DEC-12 full equivalence remain OPEN; Phase 08 and
+Git publication require separate authorization. Earlier entries retain their scope.
+
 ## Phase 06 implementation boundary — 2026-12-30
 
 The user accepted Phase 05 and authorized the approved FastAPI/Uvicorn architecture

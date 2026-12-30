@@ -1,5 +1,32 @@
 # Phase status tracker
 
+## Phase 07 — closure approval and publication gate, 2026-12-30
+
+The user reviewed the report/resilience guide and conditionally approved publication.
+Scoped staging, the specified resilience commit, origin/main push and actual
+Windows/Ubuntu hosted verification are authorized. **Phase 07 becomes ACCEPTED
+when AC07-01–06 and all mandatory hosted gates pass for the published SHA.**
+The completion summary records the exact SHA/CI evidence after execution; this
+precommit checkpoint does not invent future success. The successful local 220-test
+source-export cycle remains valid; only documentation status changed for publication.
+No public deployment or Phase 08 is authorized. Earlier dated entries retain their
+original checkpoint scope.
+
+## Phase 07 — operational watchdog and resilience, 2026-12-30
+
+The user formally accepted Phase 06 at `f954cc052d4bb58a28e607dff1ee6e0a803bd42f`.
+[Hosted run 52638569382](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52638569382)
+passed Windows/Ubuntu with 186 tests in each clean/full cycle. Phase 07 is authorized
+for implementation/local verification only. The existing sixth lifecycle actor is
+extended with operational heartbeat monitoring; coordinator ownership, the five
+states, formal/model/API contracts and later scientific decisions are preserved.
+Current status: **REVIEW PENDING**. See [resilience/traces](../resilience.md) and
+[Phase 07 report](../../reports/phases/phase_07_report.md). Phase 07 hosted execution
+is NOT VERIFIED. No stage, commit, push, public deployment or Phase 08 is authorized.
+Final local source-export regression: 220 passed, zero failures/errors/skips,
+including the unchanged prior 186 cases and five new real broker/HTTP fault runs.
+Earlier dated entries below preserve their checkpoint scope.
+
 ## Phase 06 — closure approval and publication gate, 2026-12-30
 
 The user reviewed the Phase 06 report/API guide and conditionally approved

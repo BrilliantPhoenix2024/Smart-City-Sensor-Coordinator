@@ -92,8 +92,8 @@ async def simulate(sensor, session, scenario, publish, origin, *, now=None, slee
         elif observed >= origin + slot * session.delta + session.window + delay:
             outcome = "SCHEDULER_LATE"
         else:
-            await publish(reading)
-            outcome = "PUBLISHED"
+            accepted = await publish(reading)
+            outcome = "PUBLISH_FAILED" if accepted is False else "PUBLISHED"
         events.append(
             {
                 "reading": reading,

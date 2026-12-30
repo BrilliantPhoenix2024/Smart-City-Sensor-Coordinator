@@ -1,7 +1,7 @@
 # Smart City Sensor Coordinator
 
 **Author:** Atefeh Mohammadi Dinani  
-**Stage:** Phases 00–05 accepted; Phase 06 conditionally approved, acceptance gated on hosted CI.
+**Stage:** Phases 00–06 accepted; Phase 07 conditionally approved, acceptance gated on hosted CI.
 
 A local academic simulation of three synthetic urban sensors, with an approved
 [five-state FSM v1.0](docs/formal/fsm_specification.md) and
@@ -10,8 +10,9 @@ noise simulators exchange validated JSON through local Mosquitto. Three independ
 subscriber actors route validated readings through bounded internal queues. The
 coordinator now implements the five-state SR model and owner-side logical commit
 fence. Phase 06 adds an independent REST publisher and a loopback FastAPI service
-with actual MQTT-to-SR-to-HTTP tests. The operational watchdog and broader resilience
-evaluation remain later-phase work. See [API/run instructions](docs/rest_api.md),
+with actual MQTT-to-SR-to-HTTP tests. Phase 07 completes the same lifecycle actor's
+operational watchdog, with owner-computed readiness and real fault/recovery tests.
+See [resilience and executed traces](docs/resilience.md), [API/run instructions](docs/rest_api.md),
 [coordinator implementation/traceability](docs/coordinator_implementation.md) and
 [actor lifecycle/ownership](docs/actor_lifecycle.md).
 

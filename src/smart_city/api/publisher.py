@@ -6,7 +6,7 @@ from dataclasses import asdict, dataclass
 from itertools import count
 
 from smart_city.actors.lifecycle import CriticalDeliveryError, send_critical
-from smart_city.actors.messages import PublisherStatus
+from smart_city.actors.messages import HealthProbe, Heartbeat, PublisherStatus
 from smart_city.coordinator.messages import Event, Kind, Outcome, PublishOffer
 
 from .projections import project, unavailable
@@ -47,6 +47,9 @@ class RestPublisher:
 
     def close_admission(self):
         self._accepting = False
+
+    async def probe(self, message: HealthProbe):
+        await send_critical(self.inbox, (0, next(self._serial), message))
 
     async def request(self, kind, sensor_id=None):
         loop = asyncio.get_running_loop()
@@ -143,7 +146,22 @@ class RestPublisher:
                     while True:
                         _priority, _serial, message = await self.inbox.get()
                         try:
-                            if isinstance(message, PublishOffer):
+                            if isinstance(message, HealthProbe):
+                                # A new successful local preparation check is evidence of repair,
+                                # not a publication retry or an independent snapshot commit.
+                                json.dumps({"schema_version": "1.0"}, allow_nan=False)
+                                await send_critical(
+                                    self.health,
+                                    Heartbeat(
+                                        message.epoch,
+                                        self.name,
+                                        1,
+                                        message.sequence,
+                                        asyncio.get_running_loop().time(),
+                                        self._accepting,
+                                    ),
+                                )
+                            elif isinstance(message, PublishOffer):
                                 if self._publication and not self._publication.done():
                                     self._publication.cancel()
                                     await asyncio.gather(self._publication, return_exceptions=True)

@@ -9,7 +9,14 @@ from collections import Counter, OrderedDict, deque
 from collections.abc import Callable, Mapping
 from uuid import uuid4
 
-from smart_city.actors.messages import Diagnostic, Reason, ValidatedReading
+from smart_city.actors.messages import (
+    HEARTBEAT_TIMEOUT,
+    ComponentHealth,
+    Diagnostic,
+    HealthObservation,
+    Reason,
+    ValidatedReading,
+)
 from smart_city.sensors.protocol import TOPICS, Reading, decode
 
 from .messages import (
@@ -54,6 +61,7 @@ class CoordinatorCore:
         window: float = 0.8,
         epoch: str | None = None,
         readiness_sources: Mapping[str, int] | None = None,
+        health_required: bool = False,
     ):
         if not all(type(x) in (int, float) and math.isfinite(x) for x in (delta, window)):
             raise ValueError("Finite timing required")
@@ -97,6 +105,14 @@ class CoordinatorCore:
         self._rejections = Counter()
         self._overflows = dict.fromkeys(SENSORS, 0)
         self._boot_time = None
+        self._health_required = health_required
+        self._health_deadline = None
+        self._health_sequence = 0
+        self._health_observed_at = -math.inf
+        self._health_generations = {}
+        self._health_times = {}
+        self._health_floor_revision = 0
+        self._health_floor_time = -math.inf
 
     def claim(self):
         self._assert_owner()
@@ -141,6 +157,9 @@ class CoordinatorCore:
             reason,
         )
         self._transitions.append(transition)
+        if tid in ("T13", "T14", "T16", "T17"):
+            self._health_floor_revision = self._revision
+            self._health_floor_time = now
         return transition
 
     def _reject(self, event, now, reason):
@@ -153,6 +172,11 @@ class CoordinatorCore:
         self._failure_reason = reason
 
     def next_deadline(self):
+        due = self._calendar_deadline()
+        deadlines = [x for x in (due, self._health_deadline) if x is not None]
+        return min(deadlines) if deadlines else None
+
+    def _calendar_deadline(self):
         self._assert_owner()
         if self._session is None:
             return None
@@ -165,11 +189,15 @@ class CoordinatorCore:
     def advance(self, limit: int | None = None):
         """Calendar before external events; bounded batches may yield without skipping slots."""
         self._assert_owner()
-        return self._advance(self._now(), limit)
+        now = self._now()
+        done = self._advance(now, limit)
+        if done:
+            self._expire_health(now)
+        return done
 
     def _advance(self, now, limit=None):
         reactions = 0
-        while (due := self.next_deadline()) is not None and due <= now:
+        while (due := self._calendar_deadline()) is not None and due <= now:
             if limit is not None and reactions >= limit:
                 return False
             if self._open:
@@ -180,6 +208,68 @@ class CoordinatorCore:
                 self._open_slot(now, due)
             reactions += 1
         return True
+
+    def _expire_health(self, now):
+        if self._health_deadline is not None and now >= self._health_deadline:
+            self._health_deadline = None
+            if self._ready:
+                self._ready = False
+                if self._failure_reason is None:
+                    self._failure_reason = "HEALTH_TIMEOUT"
+                self._log("T18", "READINESS", self._state, now, "HEALTH_TIMEOUT")
+            return True
+        return False
+
+    def _health_value(self, value, now):
+        """Validate evidence and compute readiness here, never in the watchdog."""
+        required = {*SENSORS, "rest-publisher", "sr-coordinator"}
+        if (
+            type(value) is not HealthObservation
+            or type(value.sequence) is not int
+            or value.sequence <= self._health_sequence
+            or type(value.observed_at) not in (int, float)
+            or not math.isfinite(value.observed_at)
+            or value.observed_at < self._health_observed_at
+            or not 0 <= now - value.observed_at < HEARTBEAT_TIMEOUT
+            or type(value.owner_revision) is not int
+            or not 0 <= value.owner_revision <= self._revision
+            or type(value.components) is not tuple
+            or len(value.components) != len(required)
+        ):
+            raise ValueError("Invalid/outdated health observation")
+        found = {}
+        for component in value.components:
+            if (
+                type(component) is not ComponentHealth
+                or type(component.component) is not str
+                or component.component not in required
+                or component.component in found
+                or type(component.generation) is not int
+                or component.generation < 1
+                or component.generation < self._health_generations.get(component.component, 0)
+                or type(component.healthy) is not bool
+                or type(component.observed_at) not in (int, float)
+                or not math.isfinite(component.observed_at)
+                or component.observed_at > value.observed_at
+                or component.observed_at < self._health_times.get(component.component, -math.inf)
+            ):
+                raise ValueError("Invalid component evidence")
+            found[component.component] = component
+        self._health_sequence = value.sequence
+        self._health_observed_at = value.observed_at
+        self._health_generations = {key: item.generation for key, item in found.items()}
+        self._health_times = {key: item.observed_at for key, item in found.items()}
+        self._health_deadline = (
+            min(value.observed_at, *(c.observed_at for c in found.values())) + HEARTBEAT_TIMEOUT
+        )
+        return (
+            all(
+                item.healthy and now - item.observed_at < HEARTBEAT_TIMEOUT
+                for item in found.values()
+            )
+            and value.owner_revision >= self._health_floor_revision
+            and found["rest-publisher"].observed_at >= self._health_floor_time
+        )
 
     def _open_slot(self, now, due):
         source = self._state
@@ -302,6 +392,7 @@ class CoordinatorCore:
         self._assert_owner()
         now = self._now()
         self._advance(now)
+        self._expire_health(now)
         if isinstance(message, ValidatedReading):
             if type(message.generation) is not int or message.generation < 1:
                 return self._reject("READING", now, "MALFORMED")
@@ -328,6 +419,8 @@ class CoordinatorCore:
                 )
                 self._state = State.COLLECTING
                 self._failure_reason = None
+                if self._health_required:
+                    self._health_deadline = now + HEARTBEAT_TIMEOUT
                 return self._log("T01", kind, source, now)
             self._ready = False
             self._failure_reason = "STARTUP_FAILED"
@@ -345,10 +438,19 @@ class CoordinatorCore:
                 or type(event.source) is not str
                 or self._sources.get(event.source) != event.generation
                 or type(event.generation) is not int
-                or type(event.value) is not bool
             ):
                 return self._reject(kind, now, "READINESS_PROVENANCE")
-            self._ready = event.value
+            try:
+                ready = (
+                    self._health_value(event.value, now) if self._health_required else event.value
+                )
+                if type(ready) is not bool:
+                    raise ValueError("Boolean readiness required")
+            except ValueError:
+                return self._reject(kind, now, "READINESS_EVIDENCE")
+            self._ready = ready
+            if ready and self._failure_reason == "HEALTH_TIMEOUT":
+                self._failure_reason = None
             return self._log("T18", kind, source, now)
         # Timer events can only be emitted by advance(), never replayed externally.
         if kind in (Kind.OPEN, Kind.CUTOFF, Kind.EXPIRE):
@@ -413,6 +515,8 @@ class CoordinatorCore:
             if final >= self._end():
                 self._advance(final)
                 return self._reject(kind, final, "COMMIT_EXPIRED")
+            if self._expire_health(final):
+                return self._reject(kind, final, "COMMIT_NOT_READY")
             self._snapshot = Snapshot(self._session.epoch, self._slot, result.candidate, final)
             self._receipt(Outcome.SUCCEEDED, self._publication)
             self._publication = None
@@ -509,6 +613,7 @@ class CoordinatorCore:
         self._assert_owner()
         now = self._now()
         self._advance(now)
+        self._expire_health(now)
         health = (
             "STARTING"
             if self._state == State.INITIALISING

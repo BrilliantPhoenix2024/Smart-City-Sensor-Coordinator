@@ -16,6 +16,8 @@ from .messages import (
     Control,
     Diagnostic,
     DropCounts,
+    HealthProbe,
+    Heartbeat,
     RawEnvelope,
     Reason,
     Stop,
@@ -161,7 +163,24 @@ class Subscriber:
         self._stop_requested = True
         self._wake.set()
 
+    async def probe(self, message: HealthProbe):
+        await send_critical(self.control, message)
+        self._wake.set()
+
     async def _handle_control(self, message):
+        if isinstance(message, HealthProbe):
+            await send_critical(
+                self.ports.health,
+                Heartbeat(
+                    message.epoch,
+                    self.sensor,
+                    self.generation,
+                    message.sequence,
+                    asyncio.get_running_loop().time(),
+                    self.ready.is_set() and self.connected and not self._stop_requested,
+                ),
+            )
+            return True
         if isinstance(message, Stop):
             return False
         if isinstance(message, DropCounts):

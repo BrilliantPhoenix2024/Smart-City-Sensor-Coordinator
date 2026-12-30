@@ -112,22 +112,25 @@ dataset. Final latency origins/sample definitions and DEC-11 remain open.
 ## Actors, readiness, fencing and shutdown
 
 Six independent long-lived tasks: three existing subscribers, SR owner, REST
-publisher and a **limited lifecycle health observer**. The observer consumes
-SubscriberStatus/PublisherStatus/Diagnostic messages, validates subscriber generation
-and fixed local publisher provenance, and aggregates the startup/SUBACK barrier.
-New runtime queues scope evidence to one lifecycle; its T18 events carry the
-owner's current epoch and configured lifecycle source/generation. It never writes
-FSM state, miss counters or snapshots. The owner alone computes deadlines/misses.
-Full heartbeat polling, operational watchdog and resilience experiments remain
-Phase 07 work. No instantaneous physical-fault-detection guarantee is claimed.
+publisher and the **operational lifecycle/watchdog actor** extended in Phase 07.
+The observer consumes status, diagnostic and correlated heartbeat messages, polls
+every 0.25 seconds and uses the approved 1-second heartbeat expiry. The owner
+validates current-epoch, generation, sequence/time and post-failure evidence, then
+computes T18 readiness. New runtime queues scope evidence to one lifecycle. The
+watchdog never writes FSM state, miss counters or snapshots. See
+[resilience behavior and actual traces](resilience.md). No instantaneous physical
+fault detection or hard real-time guarantee is claimed.
 
 FastAPI lifespan starts the actors with TaskGroup and yields once local tasks are
 alive. HTTP can report STARTING while the 5-second broker/SUBACK barrier is pending.
 INIT_OK requires all three subscriptions, the REST publisher, validated policy and
 the lifecycle observer. A failed barrier has no automatic RETRY. Connection changes
 after startup yield ordered readiness evidence; T18(true) cannot clear recovery.
-Publication preparation failures keep publisher readiness false until restart;
-this phase has no automatic publisher-repair policy or control endpoint.
+After preparation failure, a subsequent successful mailbox/preparation probe can
+supply new publisher-health evidence. The owner also requires evidence after its
+failure fence; restoration cannot clear recovery or retry a consumed attempt.
+There is no HTTP repair/control endpoint and no new publication attempt for an
+already resolved slot. Persistent preparation failures prevent successful recovery.
 
 The REST priority inbox is 64; outstanding HTTP requests and active read waiters
 are each capped at 32. One offer/commit helper is live at a time; it is serviced
@@ -138,7 +141,7 @@ normal admission closes and actors terminate rather than relying on stale readin
 The existing bounded Paho bridge and reconnect/SUBACK contracts are reused.
 
 For PublishOffer the REST actor prepares JSON and sends the exact operation key.
-The unchanged owner T15 branch rechecks identity, fresh result, readiness and final
+The owner T15 fence rechecks identity, fresh result, readiness and final
 monotonic expiry, then installs snapshot/receipt/state atomically without await.
 This remains the linearization point. Precommit preparation failure is PUB_FAIL/T16;
 lifecycle cancellation is existing CANCEL/T16, expiry wins T17, postcommit/unmatched
@@ -147,7 +150,8 @@ never an independent commit, retry or forged PUB_FAIL. Read cancellation only dr
 reply interest, including after a known T15; serialization/network delivery failure
 cannot undo it. There is no exactly-once HTTP/MQTT or durable in-memory commit claim.
 
-Shutdown closes admission, cancels and joins bounded Paho producer calls off-loop,
+Shutdown closes admission, stops watchdog probes before sealing peer mailboxes,
+cancels and joins bounded Paho producer calls off-loop,
 stops the REST actor while the owner can still fence pending attempts, requests
 subscriber stops with the approved 2-second grace, then cancels/joins remaining
 actors/helpers. TaskGroup failure follows the approved fail-stop contract. The

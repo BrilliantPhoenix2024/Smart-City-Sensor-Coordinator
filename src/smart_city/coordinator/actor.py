@@ -6,7 +6,7 @@ from dataclasses import dataclass
 from itertools import count
 
 from smart_city.actors.lifecycle import CriticalDeliveryError, IngressPorts, send_critical
-from smart_city.actors.messages import ValidatedReading
+from smart_city.actors.messages import HealthProbe, Heartbeat, ValidatedReading
 
 from .core import CoordinatorCore
 from .messages import Event, Kind, OperationKey, PublishOffer
@@ -37,6 +37,7 @@ class Coordinator:
         window=0.8,
         epoch=None,
         readiness_sources=None,
+        health_required=False,
         evaluation_gate: Callable[[OperationKey], Awaitable[None]] | None = None,
     ):
         loop = asyncio.get_running_loop()
@@ -46,6 +47,7 @@ class Coordinator:
             window=window,
             epoch=epoch,
             readiness_sources=readiness_sources,
+            health_required=health_required,
         )
         self._clock = clock or loop.time
         self._ingress = ingress
@@ -82,6 +84,9 @@ class Coordinator:
         await self._enqueue(self._controls, (priority, next(self._serial), _Request(event, future)))
         async with asyncio.timeout(1):
             return await future
+
+    async def probe(self, message: HealthProbe):
+        await self._enqueue(self._controls, (0, next(self._serial), _Request(message, None)))
 
     async def _query(self, kind, value=None):
         future = asyncio.get_running_loop().create_future()
@@ -189,7 +194,22 @@ class Coordinator:
                     getters[0] = asyncio.create_task(self._controls.get())
                 for _priority, _serial, request in sorted(controls):
                     try:
-                        self._reply(request, self._core.consider(request.value))
+                        if isinstance(request.value, HealthProbe):
+                            view = self._core.view()
+                            await send_critical(
+                                self._ingress.health,
+                                Heartbeat(
+                                    view.session.epoch if view.session else None,
+                                    self.name,
+                                    1,
+                                    request.value.sequence,
+                                    self._clock(),
+                                    True,
+                                    view.revision,
+                                ),
+                            )
+                        else:
+                            self._reply(request, self._core.consider(request.value))
                     finally:
                         self._controls.task_done()
                 await self._sync_work()
