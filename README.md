@@ -1,7 +1,7 @@
 # Smart City Sensor Coordinator
 
 **Author:** Atefeh Mohammadi Dinani  
-**Stage:** Phases 00–06 accepted; Phase 07 conditionally approved, acceptance gated on hosted CI.
+**Stage:** Phases 00–07 accepted; Phase 08 conditionally approved, acceptance gated on hosted CI.
 
 A local academic simulation of three synthetic urban sensors, with an approved
 [five-state FSM v1.0](docs/formal/fsm_specification.md) and
@@ -15,6 +15,12 @@ operational watchdog, with owner-computed readiness and real fault/recovery test
 See [resilience and executed traces](docs/resilience.md), [API/run instructions](docs/rest_api.md),
 [coordinator implementation/traceability](docs/coordinator_implementation.md) and
 [actor lifecycle/ownership](docs/actor_lifecycle.md).
+
+Phase 08 consolidates bidirectional requirements/FSM/architecture/code/test
+traceability in the existing coordinator document, with a focused correction to
+control priority after awaited heartbeat delivery. See the
+[Phase 08 review report](reports/phases/phase_08_report.md). This is inspection and
+finite testing; performance and hyperproperty studies remain later-phase work.
 
 ## Setup and run
 

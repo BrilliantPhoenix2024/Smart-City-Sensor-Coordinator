@@ -1,5 +1,17 @@
 # Decision register
 
+## Phase 08 inspection boundary — 2026-12-30
+
+The user accepted Phase 07 and authorized bidirectional inspection/verification.
+[Consolidated mapping](../coordinator_implementation.md) records all formal rows,
+invariants, guards, reverse mutation paths and gap dispositions. G08-01 corrects
+live control ordering after a heartbeat-delivery await, preserving the approved
+readiness/cancellation priority and atomic owner fence. No normative FSM amendment
+or new scientific decision. G08-05 narrows error handling to preserve the approved
+owner-unavailable 503 versus unexpected-defect 500 contract. Measurement design/DEC-11 and full observational
+equivalence/DEC-12 remain OPEN for Phases 09/10. Phase 08 remains REVIEW PENDING;
+publication and Phase 09 require explicit authorization.
+
 ## Phase 07 implementation boundary — 2026-12-30
 
 The user accepted Phase 06 and authorized completing the existing watchdog under

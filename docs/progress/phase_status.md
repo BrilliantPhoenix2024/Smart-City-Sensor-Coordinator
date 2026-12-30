@@ -1,5 +1,36 @@
 # Phase status tracker
 
+## Phase 08 — closure approval and publication gate, 2026-12-30
+
+The user reviewed the report/consolidated mapping and conditionally approved
+publication. Scoped staging, the specified formal-verification commit, origin/main
+push and actual Windows/Ubuntu hosted verification are authorized. **Phase 08 becomes
+ACCEPTED when AC08-01–06 and all mandatory hosted gates pass for the published SHA.**
+The completion summary records the exact SHA/CI evidence after execution; this
+precommit checkpoint does not invent future success. The successful local 237-test
+result remains valid; only documentation status changed for publication. DEC-11/12
+remain open, and Phase 09 is not authorized. Earlier checkpoints retain their scope.
+
+## Phase 08 — bidirectional traceability and verification, 2026-12-30
+
+The user formally accepted Phase 07 at `510760ee8182285767b0b3766d2a45c98e72994c`.
+[Hosted run 52702675553](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52702675553)
+passed both Windows/Ubuntu with 220 tests in each clean/full cycle. Phase 08 covers
+implementation inspection/local verification only. The existing mapping is now
+consolidated across all 5 states, 19 transition rows, 10 invariants and reverse
+write paths. A post-await control-priority discrepancy was reproduced and corrected
+within the approved architecture; an API error-classification discrepancy was also
+corrected to preserve the approved 500/503 distinction. No model, protocol,
+membership or dependency change.
+Status: **REVIEW PENDING**. See [compliance/inspection](../coordinator_implementation.md)
+and [Phase 08 report](../../reports/phases/phase_08_report.md). Local evidence and
+limits are recorded there; Phase 08 hosted CI is NOT VERIFIED. No stage, commit,
+push or Phase 09 is authorized. Earlier checkpoints retain their original scope.
+The final retained clean-export result was reconciled with all 377 candidate bytes:
+237 passed, zero failures/errors/skips, including all 220 prior cases. Fresh focused
+checks passed all 17 added cases; negative controls independently reproduced the
+two corrected discrepancies on accepted-baseline code in child-process memory only.
+
 ## Phase 07 — closure approval and publication gate, 2026-12-30
 
 The user reviewed the report/resilience guide and conditionally approved publication.

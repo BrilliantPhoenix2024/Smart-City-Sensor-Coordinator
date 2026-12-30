@@ -184,15 +184,25 @@ class Coordinator:
                     raise CriticalDeliveryError(self._failure.result())
                 if not self._core.advance(limit=32):
                     continue
-                # Include a previously popped control and all currently queued controls.
-                # This keeps pending readiness/cancellation ahead of a popped commit.
-                controls = []
-                if getters[0].done():
-                    controls.append(getters[0].result())
-                    while not self._controls.empty():
-                        controls.append(self._controls.get_nowait())
-                    getters[0] = asyncio.create_task(self._controls.get())
-                for _priority, _serial, request in sorted(controls):
+                # Merge one prefetched control with the live priority queue before
+                # each reaction, including after an awaited heartbeat reply. Never
+                # freeze a commit ahead of newly pending readiness/cancellation.
+                for _ in range(32):
+                    if not getters[0].done():
+                        break
+                    item = getters[0].result()
+                    try:
+                        queued = self._controls.get_nowait()
+                    except asyncio.QueueEmpty:
+                        getters[0] = asyncio.create_task(self._controls.get())
+                    else:
+                        if queued < item:
+                            item = queued  # Keep the original prefetched item for the next turn.
+                        else:
+                            retained = asyncio.get_running_loop().create_future()
+                            retained.set_result(queued)
+                            getters[0] = retained
+                    _priority, _serial, request = item
                     try:
                         if isinstance(request.value, HealthProbe):
                             view = self._core.view()

@@ -73,9 +73,16 @@ class RestPublisher:
             if request.reply.done():
                 return
             async with asyncio.timeout_at(request.deadline):
-                view = await self.owner.view()
-                response = reply(*project(view, request.kind, request.sensor_id))
-        except (TimeoutError, RuntimeError, asyncio.QueueShutDown):
+                try:
+                    view = await self.owner.view()
+                except (RuntimeError, asyncio.QueueShutDown):
+                    response = reply(503, unavailable("QUERY_UNAVAILABLE"))
+                else:
+                    try:
+                        response = reply(*project(view, request.kind, request.sensor_id))
+                    except Exception:
+                        response = reply(500, {"error": "INTERNAL_ERROR"})
+        except TimeoutError:
             response = reply(503, unavailable("QUERY_UNAVAILABLE"))
         except Exception:
             response = reply(500, {"error": "INTERNAL_ERROR"})
