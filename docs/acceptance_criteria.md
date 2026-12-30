@@ -2,7 +2,10 @@
 
 Normative criterion text below is preserved from Master Prompt 02. Phase 00 actual
 results and evidence are in the phase report; this document defines the gates.
-Phases 01-13 are PLANNED and NOT STARTED; no acceptance or waiver is implied.
+Execution and acceptance status are maintained in the
+[active checkpoint](progress/phase_status.md#active-execution-checkpoint), not here.
+The 88 criterion identifiers and normative wording below remain unchanged;
+this documentation migration grants no waiver or next-phase execution permission.
 All criteria are mandatory unless explicitly amended. Hosted CI pending is not PASS.
 
 ## Phase 00 — Project Setup & Research Planning

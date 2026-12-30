@@ -1,7 +1,10 @@
 # Smart City Sensor Coordinator
 
 **Author:** Atefeh Mohammadi Dinani  
-**Stage:** Phases 00–07 accepted; Phase 08 conditionally approved, acceptance gated on hosted CI.
+**Stage:** Phases 00-08 accepted; Phase 09A experimental proposal REVIEW PENDING.
+See the [active checkpoint](docs/progress/phase_status.md#active-execution-checkpoint)
+for acceptance evidence and current authorization. DEC-11/DEC-12 remain OPEN;
+the documentation migration does not authorize experimental execution.
 
 A local academic simulation of three synthetic urban sensors, with an approved
 [five-state FSM v1.0](docs/formal/fsm_specification.md) and

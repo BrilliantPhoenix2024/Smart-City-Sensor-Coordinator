@@ -1,5 +1,34 @@
 # Phase 08 — Model-to-Code Traceability and Verification Review
 
+## Post-publication verification (2026-12-30)
+
+**Current status: ACCEPTED under the previously satisfied conditional acceptance.**
+The user's closure authorization recorded below and in the
+[phase tracker](../../docs/progress/phase_status.md#phase-08--closure-approval-and-publication-gate-2026-12-30)
+explicitly made acceptance conditional on AC08-01-06 and mandatory hosted success.
+All six criteria are PASS in the retained acceptance matrix.
+[Published revision fa40d7222b5dd34533ee69ca5f0339ed2fd337e1](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/commit/fa40d7222b5dd34533ee69ca5f0339ed2fd337e1)
+has successful [push run 52760970864](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52760970864).
+Read-only inspection of both job logs confirmed checkout of that exact SHA:
+
+| Hosted environment | Clean-checkout suite | Ordinary suite | Required gates |
+|---|---|---|---|
+| Windows / Python 3.13 | 237 passed; 0 failures/errors/skips | 237 passed | Ruff lint/format, dependency consistency, repository text/links and privacy/structured checks succeeded |
+| Ubuntu / Python 3.13 | 237 passed; 0 failures/errors/skips | 237 passed | Ruff lint/format, dependency consistency, repository text/links and privacy/structured checks succeeded |
+
+The broker extraction step for the other OS was conditionally skipped in each job;
+the applicable broker step and required verification steps succeeded. This note
+records fulfillment of the prior acceptance condition, not a new approval or test
+run. Historical staged-byte checks were not independently reconstructed during the
+migration assessment; hosted checks do not substitute for that historical evidence.
+The verified 237-test baseline is retained without rerunning accepted work.
+
+DEC-11 and DEC-12 remain OPEN; Phase 09A is REVIEW PENDING without execution authority.
+The current approval covers only the seven-file documentation migration, not Git
+actions or research execution. See the [active checkpoint](../../docs/progress/phase_status.md#active-execution-checkpoint).
+
+## Historical pre-publication report (preserved)
+
 **Status: CONDITIONALLY APPROVED; final acceptance authorized on hosted success.**
 Starting main baseline: `510760ee8182285767b0b3766d2a45c98e72994c`, reconfirmed
 locally and on origin/main before publication. The user reviewed this report and

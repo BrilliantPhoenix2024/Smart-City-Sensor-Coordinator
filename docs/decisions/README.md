@@ -1,5 +1,17 @@
 # Decision register
 
+## Current decision boundary - 2026-12-30
+
+Phase 08 is ACCEPTED under its previously approved conditional closure: AC08-01-06
+are PASS in the [report](../../reports/phases/phase_08_report.md), and
+[hosted push run 52760970864](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52760970864)
+passed both Windows/Ubuntu jobs for `fa40d7222b5dd34533ee69ca5f0339ed2fd337e1`.
+See the [active checkpoint](../progress/phase_status.md#active-execution-checkpoint).
+DEC-11 measurement planning and DEC-12 full equivalence remain OPEN; Phase 09A is
+REVIEW PENDING without execution permission. The seven-file documentation migration
+does not approve either decision or any Git action. Entries below preserve their
+historical scope and original approval/evidence records.
+
 ## Phase 08 inspection boundary — 2026-12-30
 
 The user accepted Phase 07 and authorized bidirectional inspection/verification.

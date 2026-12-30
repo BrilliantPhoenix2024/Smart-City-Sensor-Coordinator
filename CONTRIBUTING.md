@@ -27,6 +27,15 @@ The prospective process is NOT STARTED -> IN PROGRESS -> REVIEW PENDING -> ACCEP
 with BLOCKED or REVISION REQUIRED when appropriate. Keep technical results separate
 from user acceptance. Preserve earlier process states as dated history.
 
+CodeMitRad Engineering Development Standard v1.0 uses the existing Master Prompts,
+phase tracker, decision register and phase reports; do not copy competing templates.
+Keep one Active Execution Checkpoint at the top of `docs/progress/phase_status.md`.
+Record verified baseline, pre-existing changes, active authorization, evidence,
+pending decisions and exact next action after milestones and before handoff.
+After interruption reconcile actual files/Git state and revision-matched evidence
+before resuming the first unfinished or invalidated step. Do not repeat valid
+completed work or uncertain external operations. Read only relevant sections.
+
 ## Verification and concise evidence
 
 Run relevant targeted tests and the complete existing regression suite, Ruff
@@ -34,6 +43,9 @@ lint/format, dependency consistency and required real broker/HTTP integrations.
 Use isolated environments and hash-locked dependencies. Review scope, documentation,
 privacy, structured evidence and Git whitespace. Preserve failures, experimental
 raw data, units, seeds and missing observations; never invent metrics or results.
+For the approved documentation-only migration, retain the verified 237-test
+baseline; run documentation references, privacy/structured and whitespace checks.
+Do not rerun technical regression without a technical change or invalidated evidence.
 
 Write one concise English phase report with the unchanged criterion IDs, actual
 results/evidence, meaningful limitations, Git/CI status and next action; give a
@@ -52,7 +64,16 @@ Starting another phase, tags/releases and visibility changes need explicit permi
 
 ## Current authorization
 
-Phase 00 is ACCEPTED at `c410191bab0a4e93269bb77729699e08e562598d`.
-Do not repeat or reopen it because governance is changing. The approved eleven-file
-migration permits implementation and local verification only. No staging, commit,
-push, application logic, Phase 01 or visibility change is currently authorized.
+Phases 00-08 remain accepted; do not restart them for governance adoption. The
+active checkpoint records Phase 08's previously satisfied conditional acceptance
+and exact-SHA hosted evidence. Earlier phase/migration authorizations in historical
+records and Master Prompt transition text retain their dated scope, not current
+execution authority. Both Master Prompts and normative requirements remain unchanged.
+
+The user's controlled migration approval covers only AGENTS.md, CONTRIBUTING.md,
+docs/progress/phase_status.md, README.md, docs/acceptance_criteria.md,
+docs/decisions/README.md and reports/phases/phase_08_report.md, with local verification.
+Preserve `docs/experiments/` and all untracked files. DEC-11/DEC-12 remain OPEN and
+Phase 09A remains REVIEW PENDING; this approval does not authorize its execution.
+No staging, commit, push, branch change, publication, release or visibility change
+is authorized. Stop at REVIEW_PENDING for explicit user review.

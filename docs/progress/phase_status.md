@@ -1,5 +1,63 @@
 # Phase status tracker
 
+## Active Execution Checkpoint
+
+- Updated: 2026-12-30T22:10:34+03:30 (Asia/Tehran).
+- Workstream: CodeMitRad Engineering Development Standard v1.0 controlled
+  documentation migration; status **REVIEW_PENDING**. No new development phase.
+- Verified baseline: local Windows checkout, branch `main`, HEAD and cached
+  `origin/main` at `fa40d7222b5dd34533ee69ca5f0339ed2fd337e1`.
+  Native PowerShell status supplied by the user confirms tracking and the
+  pre-existing untracked `docs/experiments/`; sandbox discovery/status is blocked
+  by an ownership mismatch. Do not change Git security settings or ownership.
+- Accepted phases: 00-08. Phase 08's prior
+  [conditional acceptance](#phase-08--closure-approval-and-publication-gate-2026-12-30)
+  is satisfied by AC08-01-06 in the [report](../../reports/phases/phase_08_report.md)
+  and matching [hosted push run 52760970864](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52760970864)
+  for that SHA: Windows and Ubuntu jobs succeeded, each with 237 passing tests in
+  both clean-checkout and ordinary cycles, plus required quality/privacy gates.
+  This records the previously authorized acceptance condition, not a new waiver.
+- Active authorization: user message "APPROVAL: CodeMitRad Engineering Development
+  Standard v1.0 - Controlled Documentation Migration"; implementation and local
+  verification of exactly AGENTS.md, CONTRIBUTING.md, docs/progress/phase_status.md,
+  README.md, docs/acceptance_criteria.md, docs/decisions/README.md and
+  reports/phases/phase_08_report.md. No Git staging, commit, push, branch change or
+  publication; no Phase 09A execution, source/test/model/architecture/lock/CI change.
+- Preserved work: `docs/experiments/phase_09_experimental_plan.md` is an existing
+  untracked proposal; preserve it and all other pre-existing files. Both Master
+  Prompts, all 88 criterion IDs/text, scientific evidence and private originals
+  remain unchanged. Historical records below retain their original dated scope.
+- Last verified milestone: seven authorized documents updated and complete diff
+  reviewed. The 378-file pre-edit snapshot identifies only these seven changes;
+  both Master Prompts, all 88 criterion IDs/text, original tracker/decision/report
+  bodies, pre-existing experiment proposal and Git HEAD/index/refs are unchanged.
+- Validation: `python -B scripts/check_repository.py` passed (exit 0, 378 files,
+  zero text/link errors); `python -B scripts/evidence_privacy.py --validate-formats`
+  passed (exit 0, 378 working files, zero findings). In-memory before/after review
+  found no added-line whitespace issues. Prior local JSON/XML and exact-SHA hosted
+  237-test baseline are retained; no regression was rerun for documentation edits.
+  Existing validators succeeded using their explicit Git-directory commands;
+  ordinary sandbox Git discovery/status remains blocked. No security change or
+  staged validation was performed; staging and other Git mutations are unauthorized.
+- Pending decisions: DEC-11 and DEC-12 remain OPEN. Phase 09A experimental proposal
+  remains REVIEW PENDING; instrumentation, trials and data collection are not authorized.
+- Next action: wait for explicit user review and separate applicable Git approval.
+  Do not stage, publish, execute Phase 09A or retry prior publication.
+- Recovery: reconcile current bytes, Git identity/status where accessible, this
+  checkpoint and evidence before continuing. Reuse valid baseline results; do not
+  restart accepted phases or infer permission from a successful check or old approval.
+
+## Phase 08 - verified conditional acceptance, 2026-12-30
+
+**Phase 08: ACCEPTED.** The previously approved closure condition in the historical
+entry below required AC08-01-06 and all mandatory hosted gates for the published SHA.
+The report records all six criteria as PASS; push run 52760970864 for
+`fa40d7222b5dd34533ee69ca5f0339ed2fd337e1` passed both Windows/Ubuntu jobs, with
+237 tests in each clean/full cycle and required quality/privacy gates. See the
+[post-publication verification](../../reports/phases/phase_08_report.md#post-publication-verification-2026-12-30).
+Earlier pre-publication statuses remain historical; they do not reopen this phase
+or authorize another Git operation. DEC-11/12 remain OPEN and Phase 09A REVIEW PENDING.
+
 ## Phase 08 — closure approval and publication gate, 2026-12-30
 
 The user reviewed the report/consolidated mapping and conditionally approved
