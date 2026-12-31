@@ -2,14 +2,19 @@
 
 ## Active Execution Checkpoint
 
-- Updated: 2026-12-30T22:10:34+03:30 (Asia/Tehran).
+- Updated: 2026-12-31 (Asia/Tehran).
 - Workstream: CodeMitRad Engineering Development Standard v1.0 controlled
-  documentation migration; status **REVIEW_PENDING**. No new development phase.
-- Verified baseline: local Windows checkout, branch `main`, HEAD and cached
-  `origin/main` at `fa40d7222b5dd34533ee69ca5f0339ed2fd337e1`.
-  Native PowerShell status supplied by the user confirms tracking and the
-  pre-existing untracked `docs/experiments/`; sandbox discovery/status is blocked
-  by an ownership mismatch. Do not change Git security settings or ownership.
+  documentation migration; status **ACCEPTED** by explicit user acceptance.
+  No new development phase is authorized.
+- Verified GitHub revision: `e87300f8b41b4af5ab006078ea9459135dd5e3d5`;
+  migration branch `main` as supplied by the user. Matching
+  [hosted push run 52817108805](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52817108805)
+  completed successfully: Windows and Ubuntu, Python 3.13.
+- Local checkout: current branch, HEAD, index, working-tree cleanliness and
+  tracking status remain unverified inside the sandbox because Git reports an
+  ownership mismatch. The previous locally recorded baseline was
+  `fa40d7222b5dd34533ee69ca5f0339ed2fd337e1` on `main`; it is not a current
+  local-state claim. Do not change Git security settings or ownership.
 - Accepted phases: 00-08. Phase 08's prior
   [conditional acceptance](#phase-08--closure-approval-and-publication-gate-2026-12-30)
   is satisfied by AC08-01-06 in the [report](../../reports/phases/phase_08_report.md)
@@ -17,32 +22,40 @@
   for that SHA: Windows and Ubuntu jobs succeeded, each with 237 passing tests in
   both clean-checkout and ordinary cycles, plus required quality/privacy gates.
   This records the previously authorized acceptance condition, not a new waiver.
-- Active authorization: user message "APPROVAL: CodeMitRad Engineering Development
-  Standard v1.0 - Controlled Documentation Migration"; implementation and local
-  verification of exactly AGENTS.md, CONTRIBUTING.md, docs/progress/phase_status.md,
-  README.md, docs/acceptance_criteria.md, docs/decisions/README.md and
-  reports/phases/phase_08_report.md. No Git staging, commit, push, branch change or
-  publication; no Phase 09A execution, source/test/model/architecture/lock/CI change.
+- Active authorization: "APPROVAL: Active Execution Checkpoint Synchronization";
+  update only this checkpoint and perform targeted documentation validation/review.
+  Synchronization status: **REVIEW_PENDING** for user approval. The seven-file
+  governance migration is completed and accepted. No staging, commit, push, branch
+  change, publication or security-setting change; no Phase 09A execution,
+  source/test/model/architecture/lock/CI change.
 - Preserved work: `docs/experiments/phase_09_experimental_plan.md` is an existing
-  untracked proposal; preserve it and all other pre-existing files. Both Master
+  proposal, previously recorded as untracked; current tracking status is unverified.
+  Preserve it and all other pre-existing files. Both Master
   Prompts, all 88 criterion IDs/text, scientific evidence and private originals
   remain unchanged. Historical records below retain their original dated scope.
-- Last verified milestone: seven authorized documents updated and complete diff
-  reviewed. The 378-file pre-edit snapshot identifies only these seven changes;
-  both Master Prompts, all 88 criterion IDs/text, original tracker/decision/report
-  bodies, pre-existing experiment proposal and Git HEAD/index/refs are unchanged.
-- Validation: `python -B scripts/check_repository.py` passed (exit 0, 378 files,
+- Last verified milestone: GitHub confirms the migration commit contains exactly
+  the seven authorized documentation files; matching hosted CI succeeded and
+  the user explicitly accepted the migration. Earlier snapshot checks remain
+  pre-publication evidence, not proof of current local Git state.
+- Retained original sandbox pre-publication validation: `python -B scripts/check_repository.py` passed (exit 0, 378 files,
   zero text/link errors); `python -B scripts/evidence_privacy.py --validate-formats`
   passed (exit 0, 378 working files, zero findings). In-memory before/after review
   found no added-line whitespace issues. Prior local JSON/XML and exact-SHA hosted
   237-test baseline are retained; no regression was rerun for documentation edits.
   Existing validators succeeded using their explicit Git-directory commands;
-  ordinary sandbox Git discovery/status remains blocked. No security change or
-  staged validation was performed; staging and other Git mutations are unauthorized.
+  ordinary sandbox Git discovery/status remains blocked. That sandbox validation
+  did not include staged bytes. Subsequently, the user supplied successful native
+  PowerShell staged privacy and whitespace validation for the migration; retain
+  that evidence separately from the earlier sandbox checks. These staged results
+  were user-supplied, not independently rerun inside the sandbox, and do not verify
+  the current local working tree. No Git security settings were changed here.
 - Pending decisions: DEC-11 and DEC-12 remain OPEN. Phase 09A experimental proposal
   remains REVIEW PENDING; instrumentation, trials and data collection are not authorized.
-- Next action: wait for explicit user review and separate applicable Git approval.
-  Do not stage, publish, execute Phase 09A or retry prior publication.
+- Next action: wait for user review of this checkpoint synchronization, then an
+  explicit decision on the existing DEC-11 proposal. Instrumentation, pilots, trials
+  and data collection require explicit execution authorization in addition to
+  protocol approval. Any Git action requires separate applicable authorization;
+  do not repeat the completed migration publication.
 - Recovery: reconcile current bytes, Git identity/status where accessible, this
   checkpoint and evidence before continuing. Reuse valid baseline results; do not
   restart accepted phases or infer permission from a successful check or old approval.
