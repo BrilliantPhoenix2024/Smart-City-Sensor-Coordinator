@@ -68,6 +68,9 @@ def main():
             if name == "pytest"
             else None
         )
+        if environment is not None:
+            cache = Path(environment["PYTEST_DEBUG_TEMPROOT"]) / "pytest-cache"
+            command = [*command, "-o", f"cache_dir={cache}"]
         results[name] = record(command, output / f"{name}.json", cwd=ROOT, env=environment)
         if name == "pytest" and (output / "pytest.xml").exists():
             public_text((output / "pytest.xml").read_bytes(), output / "pytest.xml")

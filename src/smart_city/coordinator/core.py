@@ -17,6 +17,7 @@ from smart_city.actors.messages import (
     Reason,
     ValidatedReading,
 )
+from smart_city.experiments.capture import Capture
 from smart_city.sensors.protocol import TOPICS, Reading, decode
 
 from .messages import (
@@ -62,7 +63,10 @@ class CoordinatorCore:
         epoch: str | None = None,
         readiness_sources: Mapping[str, int] | None = None,
         health_required: bool = False,
+        capture=None,
     ):
+        if capture is not None and type(capture) is not Capture:
+            raise TypeError("Capture must be the fixed bounded recorder")
         if not all(type(x) in (int, float) and math.isfinite(x) for x in (delta, window)):
             raise ValueError("Finite timing required")
         if not 0 < window < delta:
@@ -113,6 +117,7 @@ class CoordinatorCore:
         self._health_times = {}
         self._health_floor_revision = 0
         self._health_floor_time = -math.inf
+        self._capture = capture
 
     def claim(self):
         self._assert_owner()
@@ -160,6 +165,19 @@ class CoordinatorCore:
         if tid in ("T13", "T14", "T16", "T17"):
             self._health_floor_revision = self._revision
             self._health_floor_time = now
+        if self._capture is not None:
+            self._capture.transition(
+                transition,
+                self._session,
+                self._frozen,
+                self._diagnostics,
+                tuple(self._misses.values()),
+                self._results.get(self._slot),
+                self._snapshot,
+                self._revision,
+                self._ready,
+                self._recovery,
+            )
         return transition
 
     def _reject(self, event, now, reason):
@@ -398,7 +416,10 @@ class CoordinatorCore:
                 return self._reject("READING", now, "MALFORMED")
             message = message.reading
         if isinstance(message, Reading):
-            return self._reading(message, now)
+            transition = self._reading(message, now)
+            if self._capture is not None:
+                self._capture.admission(message, now, transition)
+            return transition
         if not isinstance(message, Event) or not isinstance(message.kind, Kind):
             return self._reject("UNSUPPORTED", now, "MALFORMED_EVENT")
         event, source = message, self._state

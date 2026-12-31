@@ -6,3 +6,8 @@
 *.pptx binary
 *.zip binary
 *.whl binary
+# Preserve reviewed Matplotlib path-data whitespace; other whitespace checks remain.
+experiments/results/phase09_v1/analysis/ages_health.svg whitespace=-blank-at-eol
+experiments/results/phase09_v1/analysis/latency.svg whitespace=-blank-at-eol
+experiments/results/phase09_v1/analysis/ratios.svg whitespace=-blank-at-eol
+experiments/results/phase09_v1/analysis/recovery.svg whitespace=-blank-at-eol

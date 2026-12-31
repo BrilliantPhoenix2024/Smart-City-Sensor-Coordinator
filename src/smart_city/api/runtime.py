@@ -281,7 +281,7 @@ async def _blocking(call):
 class Runtime:
     """References and lifecycle only; no independently mutable snapshot/FSM state."""
 
-    def __init__(self, config: Config, *, publication_gate=None):
+    def __init__(self, config: Config, *, publication_gate=None, capture=None):
         self.config = config
         self.ports = IngressPorts()
         self.owner = Coordinator(
@@ -290,6 +290,7 @@ class Runtime:
             window=config.window,
             readiness_sources={"lifecycle": 1},
             health_required=True,
+            capture=capture,
         )
         self.publisher = RestPublisher(
             self.owner, self.ports.health, publication_gate=publication_gate
@@ -309,6 +310,7 @@ class Runtime:
             probers=probers,
         )
         self.producers_done = asyncio.Event()
+        self._capture = capture
 
     async def _sensors(self):
         try:
@@ -337,7 +339,14 @@ class Runtime:
                             return False
                         return True
 
-                    await simulate(sensor, session, self.config.scenario, publish, info.origin)
+                    await simulate(
+                        sensor,
+                        session,
+                        self.config.scenario,
+                        publish,
+                        info.origin,
+                        capture=self._capture,
+                    )
                 finally:
                     await _blocking(client.close)
 

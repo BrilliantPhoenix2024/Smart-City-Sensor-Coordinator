@@ -10,10 +10,10 @@ from .projections import unavailable
 from .runtime import Config, Runtime
 
 
-def create_app(config: Config | None = None, *, publication_gate=None):
+def create_app(config: Config | None = None, *, publication_gate=None, capture=None):
     @asynccontextmanager
     async def lifespan(app):
-        runtime = Runtime(config or Config(), publication_gate=publication_gate)
+        runtime = Runtime(config or Config(), publication_gate=publication_gate, capture=capture)
         app.state.runtime = runtime
         try:
             async with runtime.run():

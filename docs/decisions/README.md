@@ -1,5 +1,17 @@
 # Decision register
 
+## Current decision boundary - 2026-12-31
+
+DEC-11 is APPROVED by explicit user authorization of protocol v1.0 and Phase 09B
+execution. The primary latency estimand equally weights valid run-level means;
+administrative horizon censoring is distinct from execution FAILURE and telemetry
+UNKNOWN. Historical design, accepted execution baseline and actual instrumented
+source identity remain distinct. See the [approved protocol](../experiments/phase_09_experimental_plan.md).
+Phase 09B implementation, two pilots, 96 serial main runs and local analysis are
+authorized and now locally completed, REVIEW PENDING; final acceptance and Git
+publication are not granted. DEC-12 remains OPEN;
+Phase 10 is unauthorized. Earlier boundaries below retain their historical scope.
+
 ## Current decision boundary - 2026-12-30
 
 Phase 08 is ACCEPTED under its previously approved conditional closure: AC08-01-06
@@ -161,7 +173,7 @@ silently resolved by implementation.
 | DEC-08 | FastAPI recommended vs Flask; read API vs outbound HTTP; snapshot ownership and errors | APPROVED: Phase 02 read API and sole-owner design | Outbound/durable/multi-worker design not approved |
 | DEC-09 | Queue bounds/backpressure, watchdog event ownership, MQTT callback bridge, lifecycle/cancellation | APPROVED: Phase 02 design, including closure clarifications | Runtime implementation/races require later tests |
 | DEC-10 | Simulation distributions, thresholds/units, seeds and actual broker deployment approach | APPROVED: Phase 02 illustrative simulation/local-broker subset only | Phase 03 implementation/compatibility; later experiment design remains open |
-| DEC-11 | Measurement sample size, metrics, repetitions, warm-up/exclusions, uncertainty and metadata | OPEN | Approved before Phase 09 trials |
+| DEC-11 | Measurement sample size, metrics, repetitions, warm-up/exclusions, uncertainty and metadata | APPROVED: explicit Phase 09B authorization, protocol v1.0 | Equal-weight run-mean primary estimand; administrative censoring separate from FAILURE/UNKNOWN; preserve design/execution/source identities |
 | DEC-12 | Equivalent inputs, observable projection, fault/control events and admissibility assumptions | Phase 01 premise APPROVED; full equivalence/projection OPEN | Phase 10 must account for relevant readiness/control/failure events |
 | DEC-13 | Final report/slide/question counts, instructor template, timing and submission constraints | OPEN | Phase 12 |
 | DEC-14 | License, release assets/rights and portfolio audience/publication | OPEN | Explicit user decisions before distribution |

@@ -38,6 +38,7 @@ class Coordinator:
         epoch=None,
         readiness_sources=None,
         health_required=False,
+        capture=None,
         evaluation_gate: Callable[[OperationKey], Awaitable[None]] | None = None,
     ):
         loop = asyncio.get_running_loop()
@@ -48,6 +49,7 @@ class Coordinator:
             epoch=epoch,
             readiness_sources=readiness_sources,
             health_required=health_required,
+            capture=capture,
         )
         self._clock = clock or loop.time
         self._ingress = ingress
@@ -62,6 +64,7 @@ class Coordinator:
         self._evaluation_key = None
         self._offered = None
         self._used = False
+        self._capture = capture
 
     async def _enqueue(self, queue, value):
         if self.stopped.is_set():
@@ -115,7 +118,16 @@ class Coordinator:
         try:
             if self._gate:
                 await self._gate(operation)
-            candidate = demo_policy(readings)  # Sole successful policy invocation for this request.
+            if self._capture is not None:
+                self._capture.phase("F_START", operation, self._clock())
+            try:
+                candidate = demo_policy(readings)  # Sole policy invocation for this request.
+            except Exception:
+                if self._capture is not None:
+                    self._capture.phase("F_ERROR", operation, self._clock())
+                raise
+            if self._capture is not None:
+                self._capture.phase("F_END", operation, self._clock())
             event = Event(
                 Kind.EVAL_OK,
                 operation.epoch,

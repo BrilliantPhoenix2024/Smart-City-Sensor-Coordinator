@@ -70,7 +70,9 @@ class Scenario:
         return next((d for s, k, d in self.delays if (s, k) == (sensor, slot)), 0.0)
 
 
-async def simulate(sensor, session, scenario, publish, origin, *, now=None, sleep=asyncio.sleep):
+async def simulate(
+    sensor, session, scenario, publish, origin, *, now=None, sleep=asyncio.sleep, capture=None
+):
     """Draw even on silence/overrun. Delays retain original keys, never repair slots.
 
     A sensor is serial: a long injected delay/slow PUBACK can cause subsequent
@@ -102,4 +104,6 @@ async def simulate(sensor, session, scenario, publish, origin, *, now=None, slee
                 "release_offset": observed - origin,
             }
         )
+        if capture is not None:
+            capture.sensor(events[-1])
     return events

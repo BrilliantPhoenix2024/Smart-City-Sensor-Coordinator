@@ -15,6 +15,13 @@ from xml.sax.saxutils import escape, quoteattr
 ROOT = Path(__file__).resolve().parents[1]
 PUBLIC = ROOT / "evidence/public"
 EXCLUSIONS = {"evidence/public/candidate_manifest.json"}
+# Phase 09 publication approval: pin the existing, contextually reviewed dataset
+# summary. Only its exact PNG/ZIP bytes qualify; edits require renewed review.
+REVIEWED_BINARY_MANIFESTS = {
+    "experiments/results/phase09_v1/analysis/summary.json": (
+        "4ffcdb1b60e71b2582c36a621ec224477ca1e491fe123c2b46e05a5e6083b276"
+    ),
+}
 SECRET = re.compile(
     r"\bgh[pousr]_[A-Za-z0-9]{30,}\b|\bgithub_pat_[A-Za-z0-9_]{40,}\b|"
     r"\b(?:AKIA|ASIA)[A-Z0-9]{16}\b|-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----"
@@ -277,10 +284,35 @@ def candidate(staged=False):
     }
 
 
+def reviewed_binaries(files):
+    """Use only supplied working/index bytes, never an unstaged on-disk receipt."""
+    approved = set()
+    for name, digest in REVIEWED_BINARY_MANIFESTS.items():
+        data = files.get(name)
+        if data is None or sha256(data) != digest:
+            continue
+        manifest = json.loads(data)
+        root = Path(name).parent.parent
+        for section, prefix in (("raw_sha256", root), ("output_sha256", root / "analysis")):
+            for relative, expected in manifest[section].items():
+                path = (prefix / relative).as_posix()
+                if path.endswith((".png", ".zip")) and path in files:
+                    if sha256(files[path]) == expected:
+                        approved.add(path)
+    return approved
+
+
 def screen(files):
     findings = []
+    approved = reviewed_binaries(files)
     for name, data in files.items():
-        issues = json_violations(data) if name.endswith((".json", ".md.txt")) else violations(data)
+        issues = (
+            []
+            if name in approved
+            else json_violations(data)
+            if name.endswith((".json", ".md.txt"))
+            else violations(data)
+        )
         if any(
             part.startswith(".venv") or part in {".cache", "__pycache__", "build", "dist"}
             for part in Path(name).parts

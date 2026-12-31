@@ -2,63 +2,110 @@
 
 ## Active Execution Checkpoint
 
-- Updated: 2026-12-31 (Asia/Tehran).
-- Workstream: CodeMitRad Engineering Development Standard v1.0 controlled
-  documentation migration; status **ACCEPTED** by explicit user acceptance.
-  No new development phase is authorized.
-- Verified GitHub revision: `e87300f8b41b4af5ab006078ea9459135dd5e3d5`;
-  migration branch `main` as supplied by the user. Matching
-  [hosted push run 52817108805](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52817108805)
-  completed successfully: Windows and Ubuntu, Python 3.13.
-- Local checkout: current branch, HEAD, index, working-tree cleanliness and
-  tracking status remain unverified inside the sandbox because Git reports an
-  ownership mismatch. The previous locally recorded baseline was
-  `fa40d7222b5dd34533ee69ca5f0339ed2fd337e1` on `main`; it is not a current
-  local-state claim. Do not change Git security settings or ownership.
-- Accepted phases: 00-08. Phase 08's prior
-  [conditional acceptance](#phase-08--closure-approval-and-publication-gate-2026-12-30)
-  is satisfied by AC08-01-06 in the [report](../../reports/phases/phase_08_report.md)
-  and matching [hosted push run 52760970864](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52760970864)
-  for that SHA: Windows and Ubuntu jobs succeeded, each with 237 passing tests in
-  both clean-checkout and ordinary cycles, plus required quality/privacy gates.
-  This records the previously authorized acceptance condition, not a new waiver.
-- Active authorization: "APPROVAL: Active Execution Checkpoint Synchronization";
-  update only this checkpoint and perform targeted documentation validation/review.
-  Synchronization status: **REVIEW_PENDING** for user approval. The seven-file
-  governance migration is completed and accepted. No staging, commit, push, branch
-  change, publication or security-setting change; no Phase 09A execution,
-  source/test/model/architecture/lock/CI change.
-- Preserved work: `docs/experiments/phase_09_experimental_plan.md` is an existing
-  proposal, previously recorded as untracked; current tracking status is unverified.
-  Preserve it and all other pre-existing files. Both Master
-  Prompts, all 88 criterion IDs/text, scientific evidence and private originals
-  remain unchanged. Historical records below retain their original dated scope.
-- Last verified milestone: GitHub confirms the migration commit contains exactly
-  the seven authorized documentation files; matching hosted CI succeeded and
-  the user explicitly accepted the migration. Earlier snapshot checks remain
-  pre-publication evidence, not proof of current local Git state.
-- Retained original sandbox pre-publication validation: `python -B scripts/check_repository.py` passed (exit 0, 378 files,
-  zero text/link errors); `python -B scripts/evidence_privacy.py --validate-formats`
-  passed (exit 0, 378 working files, zero findings). In-memory before/after review
-  found no added-line whitespace issues. Prior local JSON/XML and exact-SHA hosted
-  237-test baseline are retained; no regression was rerun for documentation edits.
-  Existing validators succeeded using their explicit Git-directory commands;
-  ordinary sandbox Git discovery/status remains blocked. That sandbox validation
-  did not include staged bytes. Subsequently, the user supplied successful native
-  PowerShell staged privacy and whitespace validation for the migration; retain
-  that evidence separately from the earlier sandbox checks. These staged results
-  were user-supplied, not independently rerun inside the sandbox, and do not verify
-  the current local working tree. No Git security settings were changed here.
-- Pending decisions: DEC-11 and DEC-12 remain OPEN. Phase 09A experimental proposal
-  remains REVIEW PENDING; instrumentation, trials and data collection are not authorized.
-- Next action: wait for user review of this checkpoint synchronization, then an
-  explicit decision on the existing DEC-11 proposal. Instrumentation, pilots, trials
-  and data collection require explicit execution authorization in addition to
-  protocol approval. Any Git action requires separate applicable authorization;
-  do not repeat the completed migration publication.
-- Recovery: reconcile current bytes, Git identity/status where accessible, this
-  checkpoint and evidence before continuing. Reuse valid baseline results; do not
-  restart accepted phases or infer permission from a successful check or old approval.
+- Updated: 2026-12-31 (Asia/Tehran). Workstream: Phase 09B COMPLETE,
+  **CONDITIONALLY APPROVED — publication/CI pending** by the latest user request.
+  DEC-11 APPROVED, frozen protocol v1.0; DEC-12 OPEN.
+- Accepted starting baseline: `915a704986430f614d88cc2414ff67f07a97f715` on main
+  (user-accepted remote evidence; governance push run 52868110806 SUCCESS).
+  Governance migration and phases 00-08 remain ACCEPTED; no earlier phase reopened.
+- Sandbox Git ownership protection remains active; no workaround/security change.
+  Native Windows user-supplied results verify main, local HEAD and remote main all
+  `915a704986430f614d88cc2414ff67f07a97f715`; approved origin matched. Index was
+  empty, 9 tracked modifications and 11 new text/source files match intended scope;
+  dataset Git eligibility is 509 files. Native evidence, not sandbox verification.
+  The FSMonitor deprecation hint is informational; configuration was not changed.
+- Existing work was preserved. Historical design baseline fa40d722 remains distinct
+  from execution baseline 915a7049 and actual uncommitted instrumented source.
+- Completed run IDs: P-N and P-L (pilots, separately retained/excluded); all IDs
+  B00-B11 x {N,B,F,C,L,M,R,A} (96 main runs). Ledger has zero PLANNED/RUNNING
+  main attempts; 96 COMPLETE; campaign exit 0. Do not repeat acquisition.
+  Exact realized order, seeds, UTC times and every result are retained in
+  `experiments/results/phase09_v1/metadata.json`.
+- Main acquisition: 62.020 min; pilots plus main: 64.836 min. Main scored evidence:
+  2,880 cutoffs, 8,640 sensor-cutoffs; 2,584 commits, 284 suppressed results,
+  12 programmed publication failures, zero unconfirmed outcomes/capture loss.
+  All 60 runs requiring recovery achieved T15; F non-degradation is administratively
+  right-censored, not zero latency or execution failure.
+- Pilot bookkeeping defect: RUNNING overwrote final COMPLETE, producing false gate
+  FAIL. Original result.json files/source remain unchanged; dated result_review.json
+  and ledger erratum record independent raw review PASS, the runner-only correction
+  and both source identities. No protocol amendment or pilot rerun was needed.
+- Pilot source SHA-256:
+  `98b4f0c2f24f2e2893bed434fc4d71e3c6d65c38175dcf456590d23aaeb4e865`.
+  Main source SHA-256:
+  `83bb39034a09ded919903e1637d09d99d57e764a65e464defc3ad3d63758ad2c`.
+  Both archives are retained; only runner bookkeeping differs. All 28 installed
+  package source files matched the measured source; runtime locks unchanged.
+- Verification: full 247-test cycle PASS (237 existing + 10 initial new cases),
+  131.12 s, exit 0; pre-recovery expanded targeted suite 15 PASS, 0.79 s, exit 0.
+  Together these cover 252 distinct cases; no claim of a repeated 252-test full run.
+  Ruff lint/format (56 files), application/analysis pip checks PASS. Analysis-only
+  Matplotlib 3.10.8 and 11 required wheels hash-verified/installed in isolation;
+  interrupted confirmation was completed after acquisition with exit 0.
+- Analysis: 96 raw-run checks, zero failures. All 14 final CSV/JSON/PNG/SVG artifacts
+  regenerated byte-identically; raw hashes unchanged. Four initial SVG CRLF errors
+  were corrected in the serializer; final SVGs are LF. Original failed check and
+  final corrective result remain under `evidence/local/phase09/`.
+- Privacy/docs: initial 897-file filesystem inventory, zero privacy findings,
+  60,314 JSONL records parsed; six PNG/ZIP artifacts contextually reviewed.
+  Corrected text/link/structured check passed on 10 changed/invalidated files;
+  18 known Phase 09 text files had no trailing whitespace. Git-eligible/staged scope
+  and hosted CI for this unpublished source are NOT VERIFIED, not bypassed.
+- Deliverables: [measurement report](../../reports/phase_09_measurement_report.md),
+  [Phase 09 acceptance report](../../reports/phases/phase_09_report.md),
+  [approved protocol](../experiments/phase_09_experimental_plan.md), raw dataset and
+  reproducible analysis in `experiments/results/phase09_v1/analysis/`.
+- Final-only recovery: interrupted handoff recovered as exit 0; no surviving Python
+  process observed. Current source/archive/installed identities match; 495 raw and
+  13 derived hashes verified read-only, with final analysis-source identity matching
+  the retained 14-artifact reproduction. No trial/output regenerated. Collection
+  confirms 237 existing + 15 Phase 09 cases (252); final source-qualified focused
+  check: 15 passed, 0.80 s, exit 0. Retained full 247-test result remains applicable.
+  Intermediate 233-case Phase 08 cache XML was not relabelled as the accepted 237
+  baseline. Ordinary Git status reconfirmed exit 128; no security/ownership bypass.
+- Publication authorization: scoped staging, specified evaluation commit,
+  origin/main push and exact-SHA Windows/Ubuntu hosted CI are explicitly authorized.
+  Ownership protection still prevents sandbox Git; native Windows user-assisted
+  baseline/scope verification passed from actual user results. Staging and index-byte
+  gates are next; no staging/commit/push performed by the agent.
+- Dataset eligibility review: 509 files, 92,927,653 bytes, largest 819,032 bytes;
+  all 98 run directories and every approved hash preserved. Six reviewed binary
+  bytes are now bound to the existing approved summary SHA in the existing privacy
+  CLI; no generic exemption, new manifest or policy relaxation. Five new gate tests;
+  relevant suite 30 PASS (0.43 s), Ruff on both changed files PASS. Expected hosted
+  suite: all existing 252 plus 5 added cases = 257; never run campaign in CI.
+- Intended scope: 22 listed text/source/configuration paths plus the 509-file dataset, enumerated
+  in the existing Phase 09 report's conditional-publication section. Preserve other
+  work and all private originals. Initial native scope verified; the two declared
+  .gitattributes/runner additions and all actual staged bytes await final index checks.
+- Format-specific publication correction: four approved Matplotlib SVGs contain
+  4,812 trailing-space path-data lines. Preserve all bytes/hashes. Existing
+  .gitattributes is extended only for these four exact paths with
+  whitespace=-blank-at-eol; other whitespace/LF/data-hash/privacy checks remain.
+  This adds .gitattributes to intended scope (22 text/config paths + 509 data files).
+  Actual native staged whitespace verification remains mandatory and pending.
+- Native pre-commit attempt publication-f7756b3c23b64600b989777c219a5f67:
+  collected/executed 257 cases, but pytest exited 1 during session-finish cache
+  write (WinError 5 on the pre-existing .pytest_cache). Do not report this as PASS.
+  Ruff lint/format (106 files), pip, repository and unstaged whitespace checks all
+  exited 0. Script stopped before working privacy and staging; first evidence kept.
+- Scoped correction: shared scripts/verify_phase00.py now directs pytest cache_dir
+  to a child of the existing fresh/probed temporary root. Cache plugin and strict
+  warnings remain enabled; no old cache/ACL/security setting changed. Added this
+  existing script to intended scope: 22 text/config paths + 509 data files = 531.
+- Failed-check retry COMPLETE: 257 passed, zero failures/errors/skips, 127.22 s,
+  exit 0; JUnit and command JSON verified in
+  evidence/local/phase09/pytest-cache-retry-4143a8a485254690b3db7b9433fa3ce5/.
+  Cache provider/strict warnings enabled, new cache under fresh/probed temp root.
+  Initial failed summary remains unchanged. Reuse its five successful checks and
+  the passed retry; changed-runner Ruff lint/format PASS. No experiments repeated.
+- Next action: native remaining working privacy gate, stage exactly 22 listed paths
+  plus 509 dataset files (531 changes), verify actual index scope/privacy/structured/
+  dataset hashes/source archive/whitespace, then commit with the authorized message
+  and push origin/main if all gates pass. Return actual SHA/remote results for
+  independent Windows/Ubuntu hosted CI verification. Do not rerun successful tests.
+  No trial/output regeneration, security change, force push, tag/release or Phase 10.
+  Phase 09 remains CONDITIONALLY APPROVED until all publication/CI gates pass.
 
 ## Phase 08 - verified conditional acceptance, 2026-12-30
 
