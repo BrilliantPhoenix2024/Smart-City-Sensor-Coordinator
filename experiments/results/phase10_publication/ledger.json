@@ -1,0 +1,2454 @@
+{
+  "version": "DEC12-v1.0",
+  "frozen_utc": "2026-12-31T19:21:09.841472+00:00",
+  "accepted_baseline": "9a82d11c55081ab98aae6acdcf7de6c76fc4ff01",
+  "source_identity": "7b8dd1b866823a29d137eb30a206c6434cea8903c18d3e2bcd59647048a44143",
+  "plan_sha256": "e98acca79bb96c11cc00a8364733b9073d72046e23fbcbfa08be5c5e89e77832",
+  "specification_sha256": "95bfa7bd24320a3fcdad8d9b534c29d61ac71c97db63acf0f71e83824145b80b",
+  "environment": {
+    "os": "Windows-10-10.0.19045-SP0",
+    "python": "3.13.16 (tags/v3.13.16:cbc944f, Sep 30 2026, 19:17:50) [MSC v.1944 64 bit (AMD64)]"
+  },
+  "runs": [
+    {
+      "run_id": "core-normal-10400-TAN",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:09.867533+00:00",
+      "ended_utc": "2026-12-31T19:21:10.060263+00:00"
+    },
+    {
+      "run_id": "core-normal-10400-TNA",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10400,
+      "order": "TNA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:10.063311+00:00",
+      "ended_utc": "2026-12-31T19:21:10.219792+00:00"
+    },
+    {
+      "run_id": "core-normal-10400-ATN",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10400,
+      "order": "ATN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:10.222447+00:00",
+      "ended_utc": "2026-12-31T19:21:10.361223+00:00"
+    },
+    {
+      "run_id": "core-normal-10400-ANT",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10400,
+      "order": "ANT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:10.363758+00:00",
+      "ended_utc": "2026-12-31T19:21:10.500672+00:00"
+    },
+    {
+      "run_id": "core-normal-10400-NTA",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10400,
+      "order": "NTA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:10.503345+00:00",
+      "ended_utc": "2026-12-31T19:21:10.695163+00:00"
+    },
+    {
+      "run_id": "core-normal-10400-NAT",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:10.699546+00:00",
+      "ended_utc": "2026-12-31T19:21:10.882916+00:00"
+    },
+    {
+      "run_id": "core-normal-10500-TAN",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:10.885945+00:00",
+      "ended_utc": "2026-12-31T19:21:11.111069+00:00"
+    },
+    {
+      "run_id": "core-normal-10500-TNA",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10500,
+      "order": "TNA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:11.114626+00:00",
+      "ended_utc": "2026-12-31T19:21:11.255146+00:00"
+    },
+    {
+      "run_id": "core-normal-10500-ATN",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10500,
+      "order": "ATN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:11.258237+00:00",
+      "ended_utc": "2026-12-31T19:21:11.401767+00:00"
+    },
+    {
+      "run_id": "core-normal-10500-ANT",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10500,
+      "order": "ANT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:11.404228+00:00",
+      "ended_utc": "2026-12-31T19:21:11.565764+00:00"
+    },
+    {
+      "run_id": "core-normal-10500-NTA",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10500,
+      "order": "NTA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:11.568443+00:00",
+      "ended_utc": "2026-12-31T19:21:11.707365+00:00"
+    },
+    {
+      "run_id": "core-normal-10500-NAT",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:11.710950+00:00",
+      "ended_utc": "2026-12-31T19:21:11.877994+00:00"
+    },
+    {
+      "run_id": "core-normal-10600-TAN",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:11.880704+00:00",
+      "ended_utc": "2026-12-31T19:21:12.017679+00:00"
+    },
+    {
+      "run_id": "core-normal-10600-TNA",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10600,
+      "order": "TNA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:12.020137+00:00",
+      "ended_utc": "2026-12-31T19:21:12.164298+00:00"
+    },
+    {
+      "run_id": "core-normal-10600-ATN",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10600,
+      "order": "ATN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:12.166735+00:00",
+      "ended_utc": "2026-12-31T19:21:12.304472+00:00"
+    },
+    {
+      "run_id": "core-normal-10600-ANT",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10600,
+      "order": "ANT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:12.307133+00:00",
+      "ended_utc": "2026-12-31T19:21:12.444846+00:00"
+    },
+    {
+      "run_id": "core-normal-10600-NTA",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10600,
+      "order": "NTA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:12.447318+00:00",
+      "ended_utc": "2026-12-31T19:21:12.594964+00:00"
+    },
+    {
+      "run_id": "core-normal-10600-NAT",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:12.597398+00:00",
+      "ended_utc": "2026-12-31T19:21:12.737748+00:00"
+    },
+    {
+      "run_id": "core-alert-10400-TAN",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:12.740747+00:00",
+      "ended_utc": "2026-12-31T19:21:12.900355+00:00"
+    },
+    {
+      "run_id": "core-alert-10400-TNA",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10400,
+      "order": "TNA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:12.903902+00:00",
+      "ended_utc": "2026-12-31T19:21:13.055087+00:00"
+    },
+    {
+      "run_id": "core-alert-10400-ATN",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10400,
+      "order": "ATN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:13.057908+00:00",
+      "ended_utc": "2026-12-31T19:21:13.227724+00:00"
+    },
+    {
+      "run_id": "core-alert-10400-ANT",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10400,
+      "order": "ANT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:13.231978+00:00",
+      "ended_utc": "2026-12-31T19:21:13.377513+00:00"
+    },
+    {
+      "run_id": "core-alert-10400-NTA",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10400,
+      "order": "NTA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:13.380651+00:00",
+      "ended_utc": "2026-12-31T19:21:13.529989+00:00"
+    },
+    {
+      "run_id": "core-alert-10400-NAT",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:13.532556+00:00",
+      "ended_utc": "2026-12-31T19:21:13.671740+00:00"
+    },
+    {
+      "run_id": "core-alert-10500-TAN",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:13.674315+00:00",
+      "ended_utc": "2026-12-31T19:21:13.959826+00:00"
+    },
+    {
+      "run_id": "core-alert-10500-TNA",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10500,
+      "order": "TNA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:13.963212+00:00",
+      "ended_utc": "2026-12-31T19:21:14.126940+00:00"
+    },
+    {
+      "run_id": "core-alert-10500-ATN",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10500,
+      "order": "ATN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:14.130082+00:00",
+      "ended_utc": "2026-12-31T19:21:14.268521+00:00"
+    },
+    {
+      "run_id": "core-alert-10500-ANT",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10500,
+      "order": "ANT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:14.271478+00:00",
+      "ended_utc": "2026-12-31T19:21:14.411347+00:00"
+    },
+    {
+      "run_id": "core-alert-10500-NTA",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10500,
+      "order": "NTA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:14.413958+00:00",
+      "ended_utc": "2026-12-31T19:21:14.551974+00:00"
+    },
+    {
+      "run_id": "core-alert-10500-NAT",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:14.554740+00:00",
+      "ended_utc": "2026-12-31T19:21:14.710040+00:00"
+    },
+    {
+      "run_id": "core-alert-10600-TAN",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:14.712842+00:00",
+      "ended_utc": "2026-12-31T19:21:14.851113+00:00"
+    },
+    {
+      "run_id": "core-alert-10600-TNA",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10600,
+      "order": "TNA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:14.853700+00:00",
+      "ended_utc": "2026-12-31T19:21:15.040320+00:00"
+    },
+    {
+      "run_id": "core-alert-10600-ATN",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10600,
+      "order": "ATN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:15.043613+00:00",
+      "ended_utc": "2026-12-31T19:21:15.195927+00:00"
+    },
+    {
+      "run_id": "core-alert-10600-ANT",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10600,
+      "order": "ANT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:15.198365+00:00",
+      "ended_utc": "2026-12-31T19:21:15.337447+00:00"
+    },
+    {
+      "run_id": "core-alert-10600-NTA",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10600,
+      "order": "NTA",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:15.340276+00:00",
+      "ended_utc": "2026-12-31T19:21:15.522081+00:00"
+    },
+    {
+      "run_id": "core-alert-10600-NAT",
+      "layer": "core",
+      "profile": "alert",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:15.525303+00:00",
+      "ended_utc": "2026-12-31T19:21:15.664933+00:00"
+    },
+    {
+      "run_id": "core-first_miss-10400-TAN",
+      "layer": "core",
+      "profile": "first_miss",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:15.667433+00:00",
+      "ended_utc": "2026-12-31T19:21:15.799690+00:00"
+    },
+    {
+      "run_id": "core-first_miss-10400-NAT",
+      "layer": "core",
+      "profile": "first_miss",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:15.802287+00:00",
+      "ended_utc": "2026-12-31T19:21:15.934018+00:00"
+    },
+    {
+      "run_id": "core-first_miss-10500-TAN",
+      "layer": "core",
+      "profile": "first_miss",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:15.936581+00:00",
+      "ended_utc": "2026-12-31T19:21:16.066736+00:00"
+    },
+    {
+      "run_id": "core-first_miss-10500-NAT",
+      "layer": "core",
+      "profile": "first_miss",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:16.069569+00:00",
+      "ended_utc": "2026-12-31T19:21:16.216959+00:00"
+    },
+    {
+      "run_id": "core-first_miss-10600-TAN",
+      "layer": "core",
+      "profile": "first_miss",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:16.219730+00:00",
+      "ended_utc": "2026-12-31T19:21:16.366034+00:00"
+    },
+    {
+      "run_id": "core-first_miss-10600-NAT",
+      "layer": "core",
+      "profile": "first_miss",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:16.368868+00:00",
+      "ended_utc": "2026-12-31T19:21:16.499128+00:00"
+    },
+    {
+      "run_id": "core-continued-10400-TAN",
+      "layer": "core",
+      "profile": "continued",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:16.501857+00:00",
+      "ended_utc": "2026-12-31T19:21:16.617983+00:00"
+    },
+    {
+      "run_id": "core-continued-10400-NAT",
+      "layer": "core",
+      "profile": "continued",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:16.620851+00:00",
+      "ended_utc": "2026-12-31T19:21:16.738015+00:00"
+    },
+    {
+      "run_id": "core-continued-10500-TAN",
+      "layer": "core",
+      "profile": "continued",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:16.740824+00:00",
+      "ended_utc": "2026-12-31T19:21:16.870397+00:00"
+    },
+    {
+      "run_id": "core-continued-10500-NAT",
+      "layer": "core",
+      "profile": "continued",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:16.873516+00:00",
+      "ended_utc": "2026-12-31T19:21:16.991780+00:00"
+    },
+    {
+      "run_id": "core-continued-10600-TAN",
+      "layer": "core",
+      "profile": "continued",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:16.995154+00:00",
+      "ended_utc": "2026-12-31T19:21:17.121389+00:00"
+    },
+    {
+      "run_id": "core-continued-10600-NAT",
+      "layer": "core",
+      "profile": "continued",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:17.123960+00:00",
+      "ended_utc": "2026-12-31T19:21:17.245636+00:00"
+    },
+    {
+      "run_id": "core-multiple-10400-TAN",
+      "layer": "core",
+      "profile": "multiple",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:17.248329+00:00",
+      "ended_utc": "2026-12-31T19:21:17.367109+00:00"
+    },
+    {
+      "run_id": "core-multiple-10400-NAT",
+      "layer": "core",
+      "profile": "multiple",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:17.370716+00:00",
+      "ended_utc": "2026-12-31T19:21:17.499527+00:00"
+    },
+    {
+      "run_id": "core-multiple-10500-TAN",
+      "layer": "core",
+      "profile": "multiple",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:17.501973+00:00",
+      "ended_utc": "2026-12-31T19:21:17.610599+00:00"
+    },
+    {
+      "run_id": "core-multiple-10500-NAT",
+      "layer": "core",
+      "profile": "multiple",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:17.613299+00:00",
+      "ended_utc": "2026-12-31T19:21:17.735282+00:00"
+    },
+    {
+      "run_id": "core-multiple-10600-TAN",
+      "layer": "core",
+      "profile": "multiple",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:17.737809+00:00",
+      "ended_utc": "2026-12-31T19:21:17.843678+00:00"
+    },
+    {
+      "run_id": "core-multiple-10600-NAT",
+      "layer": "core",
+      "profile": "multiple",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:17.846670+00:00",
+      "ended_utc": "2026-12-31T19:21:17.955036+00:00"
+    },
+    {
+      "run_id": "core-duplicates-10400-TAN",
+      "layer": "core",
+      "profile": "duplicates",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:17.957857+00:00",
+      "ended_utc": "2026-12-31T19:21:18.135527+00:00"
+    },
+    {
+      "run_id": "core-duplicates-10400-NAT",
+      "layer": "core",
+      "profile": "duplicates",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:18.138631+00:00",
+      "ended_utc": "2026-12-31T19:21:18.282419+00:00"
+    },
+    {
+      "run_id": "core-duplicates-10500-TAN",
+      "layer": "core",
+      "profile": "duplicates",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:18.285002+00:00",
+      "ended_utc": "2026-12-31T19:21:18.430249+00:00"
+    },
+    {
+      "run_id": "core-duplicates-10500-NAT",
+      "layer": "core",
+      "profile": "duplicates",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:18.434413+00:00",
+      "ended_utc": "2026-12-31T19:21:18.587482+00:00"
+    },
+    {
+      "run_id": "core-duplicates-10600-TAN",
+      "layer": "core",
+      "profile": "duplicates",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:18.591932+00:00",
+      "ended_utc": "2026-12-31T19:21:18.750567+00:00"
+    },
+    {
+      "run_id": "core-duplicates-10600-NAT",
+      "layer": "core",
+      "profile": "duplicates",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:18.753273+00:00",
+      "ended_utc": "2026-12-31T19:21:18.893431+00:00"
+    },
+    {
+      "run_id": "core-conflict-10400-TAN",
+      "layer": "core",
+      "profile": "conflict",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:18.896209+00:00",
+      "ended_utc": "2026-12-31T19:21:19.027033+00:00"
+    },
+    {
+      "run_id": "core-conflict-10400-NAT",
+      "layer": "core",
+      "profile": "conflict",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:19.029873+00:00",
+      "ended_utc": "2026-12-31T19:21:19.575981+00:00"
+    },
+    {
+      "run_id": "core-conflict-10500-TAN",
+      "layer": "core",
+      "profile": "conflict",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:19.578907+00:00",
+      "ended_utc": "2026-12-31T19:21:19.715014+00:00"
+    },
+    {
+      "run_id": "core-conflict-10500-NAT",
+      "layer": "core",
+      "profile": "conflict",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:19.717850+00:00",
+      "ended_utc": "2026-12-31T19:21:19.887060+00:00"
+    },
+    {
+      "run_id": "core-conflict-10600-TAN",
+      "layer": "core",
+      "profile": "conflict",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:19.889975+00:00",
+      "ended_utc": "2026-12-31T19:21:20.016737+00:00"
+    },
+    {
+      "run_id": "core-conflict-10600-NAT",
+      "layer": "core",
+      "profile": "conflict",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:20.019703+00:00",
+      "ended_utc": "2026-12-31T19:21:20.150085+00:00"
+    },
+    {
+      "run_id": "core-readiness-10400-TAN",
+      "layer": "core",
+      "profile": "readiness",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:20.152594+00:00",
+      "ended_utc": "2026-12-31T19:21:20.286239+00:00"
+    },
+    {
+      "run_id": "core-readiness-10400-NAT",
+      "layer": "core",
+      "profile": "readiness",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:20.289061+00:00",
+      "ended_utc": "2026-12-31T19:21:20.425880+00:00"
+    },
+    {
+      "run_id": "core-readiness-10500-TAN",
+      "layer": "core",
+      "profile": "readiness",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:20.429006+00:00",
+      "ended_utc": "2026-12-31T19:21:20.565291+00:00"
+    },
+    {
+      "run_id": "core-readiness-10500-NAT",
+      "layer": "core",
+      "profile": "readiness",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:20.568047+00:00",
+      "ended_utc": "2026-12-31T19:21:20.713621+00:00"
+    },
+    {
+      "run_id": "core-readiness-10600-TAN",
+      "layer": "core",
+      "profile": "readiness",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:20.716235+00:00",
+      "ended_utc": "2026-12-31T19:21:20.870932+00:00"
+    },
+    {
+      "run_id": "core-readiness-10600-NAT",
+      "layer": "core",
+      "profile": "readiness",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:20.874480+00:00",
+      "ended_utc": "2026-12-31T19:21:21.065880+00:00"
+    },
+    {
+      "run_id": "core-eval_fail-10400-TAN",
+      "layer": "core",
+      "profile": "eval_fail",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:21.068636+00:00",
+      "ended_utc": "2026-12-31T19:21:21.209705+00:00"
+    },
+    {
+      "run_id": "core-eval_fail-10400-NAT",
+      "layer": "core",
+      "profile": "eval_fail",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:21.213399+00:00",
+      "ended_utc": "2026-12-31T19:21:21.357816+00:00"
+    },
+    {
+      "run_id": "core-eval_fail-10500-TAN",
+      "layer": "core",
+      "profile": "eval_fail",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:21.362393+00:00",
+      "ended_utc": "2026-12-31T19:21:21.504612+00:00"
+    },
+    {
+      "run_id": "core-eval_fail-10500-NAT",
+      "layer": "core",
+      "profile": "eval_fail",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:21.507644+00:00",
+      "ended_utc": "2026-12-31T19:21:21.672666+00:00"
+    },
+    {
+      "run_id": "core-eval_fail-10600-TAN",
+      "layer": "core",
+      "profile": "eval_fail",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:21.675853+00:00",
+      "ended_utc": "2026-12-31T19:21:22.275608+00:00"
+    },
+    {
+      "run_id": "core-eval_fail-10600-NAT",
+      "layer": "core",
+      "profile": "eval_fail",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:22.280072+00:00",
+      "ended_utc": "2026-12-31T19:21:22.438612+00:00"
+    },
+    {
+      "run_id": "core-eval_expiry-10400-TAN",
+      "layer": "core",
+      "profile": "eval_expiry",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:22.441846+00:00",
+      "ended_utc": "2026-12-31T19:21:22.578006+00:00"
+    },
+    {
+      "run_id": "core-eval_expiry-10400-NAT",
+      "layer": "core",
+      "profile": "eval_expiry",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:22.580800+00:00",
+      "ended_utc": "2026-12-31T19:21:22.716624+00:00"
+    },
+    {
+      "run_id": "core-eval_expiry-10500-TAN",
+      "layer": "core",
+      "profile": "eval_expiry",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:22.719369+00:00",
+      "ended_utc": "2026-12-31T19:21:22.854497+00:00"
+    },
+    {
+      "run_id": "core-eval_expiry-10500-NAT",
+      "layer": "core",
+      "profile": "eval_expiry",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:22.857503+00:00",
+      "ended_utc": "2026-12-31T19:21:22.997733+00:00"
+    },
+    {
+      "run_id": "core-eval_expiry-10600-TAN",
+      "layer": "core",
+      "profile": "eval_expiry",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:23.000638+00:00",
+      "ended_utc": "2026-12-31T19:21:23.135945+00:00"
+    },
+    {
+      "run_id": "core-eval_expiry-10600-NAT",
+      "layer": "core",
+      "profile": "eval_expiry",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:23.138765+00:00",
+      "ended_utc": "2026-12-31T19:21:23.275321+00:00"
+    },
+    {
+      "run_id": "core-pub_fail-10400-TAN",
+      "layer": "core",
+      "profile": "pub_fail",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:23.278941+00:00",
+      "ended_utc": "2026-12-31T19:21:23.426896+00:00"
+    },
+    {
+      "run_id": "core-pub_fail-10400-NAT",
+      "layer": "core",
+      "profile": "pub_fail",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:23.429793+00:00",
+      "ended_utc": "2026-12-31T19:21:23.588331+00:00"
+    },
+    {
+      "run_id": "core-pub_fail-10500-TAN",
+      "layer": "core",
+      "profile": "pub_fail",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:23.591445+00:00",
+      "ended_utc": "2026-12-31T19:21:23.735076+00:00"
+    },
+    {
+      "run_id": "core-pub_fail-10500-NAT",
+      "layer": "core",
+      "profile": "pub_fail",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:23.737593+00:00",
+      "ended_utc": "2026-12-31T19:21:23.896114+00:00"
+    },
+    {
+      "run_id": "core-pub_fail-10600-TAN",
+      "layer": "core",
+      "profile": "pub_fail",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:23.898892+00:00",
+      "ended_utc": "2026-12-31T19:21:24.041634+00:00"
+    },
+    {
+      "run_id": "core-pub_fail-10600-NAT",
+      "layer": "core",
+      "profile": "pub_fail",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:24.045206+00:00",
+      "ended_utc": "2026-12-31T19:21:24.186858+00:00"
+    },
+    {
+      "run_id": "core-pub_expiry-10400-TAN",
+      "layer": "core",
+      "profile": "pub_expiry",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:24.189868+00:00",
+      "ended_utc": "2026-12-31T19:21:24.330952+00:00"
+    },
+    {
+      "run_id": "core-pub_expiry-10400-NAT",
+      "layer": "core",
+      "profile": "pub_expiry",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:24.333762+00:00",
+      "ended_utc": "2026-12-31T19:21:24.471037+00:00"
+    },
+    {
+      "run_id": "core-pub_expiry-10500-TAN",
+      "layer": "core",
+      "profile": "pub_expiry",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:24.474014+00:00",
+      "ended_utc": "2026-12-31T19:21:24.873426+00:00"
+    },
+    {
+      "run_id": "core-pub_expiry-10500-NAT",
+      "layer": "core",
+      "profile": "pub_expiry",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:24.877539+00:00",
+      "ended_utc": "2026-12-31T19:21:25.426366+00:00"
+    },
+    {
+      "run_id": "core-pub_expiry-10600-TAN",
+      "layer": "core",
+      "profile": "pub_expiry",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:25.429413+00:00",
+      "ended_utc": "2026-12-31T19:21:25.576781+00:00"
+    },
+    {
+      "run_id": "core-pub_expiry-10600-NAT",
+      "layer": "core",
+      "profile": "pub_expiry",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:25.579989+00:00",
+      "ended_utc": "2026-12-31T19:21:25.737120+00:00"
+    },
+    {
+      "run_id": "core-cancel_before-10400-TAN",
+      "layer": "core",
+      "profile": "cancel_before",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:25.740245+00:00",
+      "ended_utc": "2026-12-31T19:21:25.928915+00:00"
+    },
+    {
+      "run_id": "core-cancel_before-10400-NAT",
+      "layer": "core",
+      "profile": "cancel_before",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:25.931734+00:00",
+      "ended_utc": "2026-12-31T19:21:26.115556+00:00"
+    },
+    {
+      "run_id": "core-cancel_before-10500-TAN",
+      "layer": "core",
+      "profile": "cancel_before",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:26.118277+00:00",
+      "ended_utc": "2026-12-31T19:21:26.261477+00:00"
+    },
+    {
+      "run_id": "core-cancel_before-10500-NAT",
+      "layer": "core",
+      "profile": "cancel_before",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:26.264308+00:00",
+      "ended_utc": "2026-12-31T19:21:26.408112+00:00"
+    },
+    {
+      "run_id": "core-cancel_before-10600-TAN",
+      "layer": "core",
+      "profile": "cancel_before",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:26.411544+00:00",
+      "ended_utc": "2026-12-31T19:21:26.553963+00:00"
+    },
+    {
+      "run_id": "core-cancel_before-10600-NAT",
+      "layer": "core",
+      "profile": "cancel_before",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:26.556993+00:00",
+      "ended_utc": "2026-12-31T19:21:26.704429+00:00"
+    },
+    {
+      "run_id": "core-cancel_after-10400-TAN",
+      "layer": "core",
+      "profile": "cancel_after",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:26.707444+00:00",
+      "ended_utc": "2026-12-31T19:21:26.872369+00:00"
+    },
+    {
+      "run_id": "core-cancel_after-10400-NAT",
+      "layer": "core",
+      "profile": "cancel_after",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:26.876618+00:00",
+      "ended_utc": "2026-12-31T19:21:27.035116+00:00"
+    },
+    {
+      "run_id": "core-cancel_after-10500-TAN",
+      "layer": "core",
+      "profile": "cancel_after",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:27.037923+00:00",
+      "ended_utc": "2026-12-31T19:21:27.179871+00:00"
+    },
+    {
+      "run_id": "core-cancel_after-10500-NAT",
+      "layer": "core",
+      "profile": "cancel_after",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:27.182705+00:00",
+      "ended_utc": "2026-12-31T19:21:27.326765+00:00"
+    },
+    {
+      "run_id": "core-cancel_after-10600-TAN",
+      "layer": "core",
+      "profile": "cancel_after",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:27.329715+00:00",
+      "ended_utc": "2026-12-31T19:21:27.472143+00:00"
+    },
+    {
+      "run_id": "core-cancel_after-10600-NAT",
+      "layer": "core",
+      "profile": "cancel_after",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:27.475401+00:00",
+      "ended_utc": "2026-12-31T19:21:27.618668+00:00"
+    },
+    {
+      "run_id": "core-stale_operations-10400-TAN",
+      "layer": "core",
+      "profile": "stale_operations",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:27.621760+00:00",
+      "ended_utc": "2026-12-31T19:21:27.786388+00:00"
+    },
+    {
+      "run_id": "core-stale_operations-10400-NAT",
+      "layer": "core",
+      "profile": "stale_operations",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:27.790566+00:00",
+      "ended_utc": "2026-12-31T19:21:27.938631+00:00"
+    },
+    {
+      "run_id": "core-stale_operations-10500-TAN",
+      "layer": "core",
+      "profile": "stale_operations",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:27.942540+00:00",
+      "ended_utc": "2026-12-31T19:21:28.104406+00:00"
+    },
+    {
+      "run_id": "core-stale_operations-10500-NAT",
+      "layer": "core",
+      "profile": "stale_operations",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:28.107450+00:00",
+      "ended_utc": "2026-12-31T19:21:28.261040+00:00"
+    },
+    {
+      "run_id": "core-stale_operations-10600-TAN",
+      "layer": "core",
+      "profile": "stale_operations",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:28.264336+00:00",
+      "ended_utc": "2026-12-31T19:21:28.415339+00:00"
+    },
+    {
+      "run_id": "core-stale_operations-10600-NAT",
+      "layer": "core",
+      "profile": "stale_operations",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:28.418144+00:00",
+      "ended_utc": "2026-12-31T19:21:28.581664+00:00"
+    },
+    {
+      "run_id": "core-cutoff_before-10400-TAN",
+      "layer": "core",
+      "profile": "cutoff_before",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:28.584226+00:00",
+      "ended_utc": "2026-12-31T19:21:28.722525+00:00"
+    },
+    {
+      "run_id": "core-cutoff_before-10400-NAT",
+      "layer": "core",
+      "profile": "cutoff_before",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:28.726441+00:00",
+      "ended_utc": "2026-12-31T19:21:28.897917+00:00"
+    },
+    {
+      "run_id": "core-cutoff_before-10500-TAN",
+      "layer": "core",
+      "profile": "cutoff_before",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:28.900795+00:00",
+      "ended_utc": "2026-12-31T19:21:29.071127+00:00"
+    },
+    {
+      "run_id": "core-cutoff_before-10500-NAT",
+      "layer": "core",
+      "profile": "cutoff_before",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:29.079199+00:00",
+      "ended_utc": "2026-12-31T19:21:29.268176+00:00"
+    },
+    {
+      "run_id": "core-cutoff_before-10600-TAN",
+      "layer": "core",
+      "profile": "cutoff_before",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:29.271128+00:00",
+      "ended_utc": "2026-12-31T19:21:29.447556+00:00"
+    },
+    {
+      "run_id": "core-cutoff_before-10600-NAT",
+      "layer": "core",
+      "profile": "cutoff_before",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:29.450176+00:00",
+      "ended_utc": "2026-12-31T19:21:29.599990+00:00"
+    },
+    {
+      "run_id": "core-cutoff_exact-10400-TAN",
+      "layer": "core",
+      "profile": "cutoff_exact",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:29.602580+00:00",
+      "ended_utc": "2026-12-31T19:21:29.759399+00:00"
+    },
+    {
+      "run_id": "core-cutoff_exact-10400-NAT",
+      "layer": "core",
+      "profile": "cutoff_exact",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:29.761975+00:00",
+      "ended_utc": "2026-12-31T19:21:29.970256+00:00"
+    },
+    {
+      "run_id": "core-cutoff_exact-10500-TAN",
+      "layer": "core",
+      "profile": "cutoff_exact",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:29.973974+00:00",
+      "ended_utc": "2026-12-31T19:21:30.134909+00:00"
+    },
+    {
+      "run_id": "core-cutoff_exact-10500-NAT",
+      "layer": "core",
+      "profile": "cutoff_exact",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:30.137888+00:00",
+      "ended_utc": "2026-12-31T19:21:30.301118+00:00"
+    },
+    {
+      "run_id": "core-cutoff_exact-10600-TAN",
+      "layer": "core",
+      "profile": "cutoff_exact",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:30.304808+00:00",
+      "ended_utc": "2026-12-31T19:21:30.484783+00:00"
+    },
+    {
+      "run_id": "core-cutoff_exact-10600-NAT",
+      "layer": "core",
+      "profile": "cutoff_exact",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:31.204195+00:00",
+      "ended_utc": "2026-12-31T19:21:31.356378+00:00"
+    },
+    {
+      "run_id": "core-cutoff_after-10400-TAN",
+      "layer": "core",
+      "profile": "cutoff_after",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:31.359978+00:00",
+      "ended_utc": "2026-12-31T19:21:31.548100+00:00"
+    },
+    {
+      "run_id": "core-cutoff_after-10400-NAT",
+      "layer": "core",
+      "profile": "cutoff_after",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:31.553042+00:00",
+      "ended_utc": "2026-12-31T19:21:31.780572+00:00"
+    },
+    {
+      "run_id": "core-cutoff_after-10500-TAN",
+      "layer": "core",
+      "profile": "cutoff_after",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:31.783617+00:00",
+      "ended_utc": "2026-12-31T19:21:31.915101+00:00"
+    },
+    {
+      "run_id": "core-cutoff_after-10500-NAT",
+      "layer": "core",
+      "profile": "cutoff_after",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:31.918461+00:00",
+      "ended_utc": "2026-12-31T19:21:32.052695+00:00"
+    },
+    {
+      "run_id": "core-cutoff_after-10600-TAN",
+      "layer": "core",
+      "profile": "cutoff_after",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:32.055897+00:00",
+      "ended_utc": "2026-12-31T19:21:32.189387+00:00"
+    },
+    {
+      "run_id": "core-cutoff_after-10600-NAT",
+      "layer": "core",
+      "profile": "cutoff_after",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:32.192906+00:00",
+      "ended_utc": "2026-12-31T19:21:32.324159+00:00"
+    },
+    {
+      "run_id": "core-invalid-10400-TAN",
+      "layer": "core",
+      "profile": "invalid",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:32.327217+00:00",
+      "ended_utc": "2026-12-31T19:21:32.470112+00:00"
+    },
+    {
+      "run_id": "core-invalid-10400-NAT",
+      "layer": "core",
+      "profile": "invalid",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:32.473158+00:00",
+      "ended_utc": "2026-12-31T19:21:32.618980+00:00"
+    },
+    {
+      "run_id": "core-invalid-10500-TAN",
+      "layer": "core",
+      "profile": "invalid",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:32.622087+00:00",
+      "ended_utc": "2026-12-31T19:21:32.772876+00:00"
+    },
+    {
+      "run_id": "core-invalid-10500-NAT",
+      "layer": "core",
+      "profile": "invalid",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:32.777390+00:00",
+      "ended_utc": "2026-12-31T19:21:32.967430+00:00"
+    },
+    {
+      "run_id": "core-invalid-10600-TAN",
+      "layer": "core",
+      "profile": "invalid",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:32.970891+00:00",
+      "ended_utc": "2026-12-31T19:21:33.121398+00:00"
+    },
+    {
+      "run_id": "core-invalid-10600-NAT",
+      "layer": "core",
+      "profile": "invalid",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:33.125525+00:00",
+      "ended_utc": "2026-12-31T19:21:33.280613+00:00"
+    },
+    {
+      "run_id": "core-repeat-10400",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:33.283308+00:00",
+      "ended_utc": "2026-12-31T19:21:33.430207+00:00"
+    },
+    {
+      "run_id": "core-repeat-10500",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:33.433103+00:00",
+      "ended_utc": "2026-12-31T19:21:33.574935+00:00"
+    },
+    {
+      "run_id": "core-repeat-10600",
+      "layer": "core",
+      "profile": "normal",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:33.578082+00:00",
+      "ended_utc": "2026-12-31T19:21:33.719321+00:00"
+    },
+    {
+      "run_id": "core-threshold_low-10400-TAN",
+      "layer": "core",
+      "profile": "threshold_low",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:33.722484+00:00",
+      "ended_utc": "2026-12-31T19:21:33.898377+00:00"
+    },
+    {
+      "run_id": "core-threshold_high-10400-TAN",
+      "layer": "core",
+      "profile": "threshold_high",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:33.901258+00:00",
+      "ended_utc": "2026-12-31T19:21:34.050679+00:00"
+    },
+    {
+      "run_id": "core-within_low-10400-TAN",
+      "layer": "core",
+      "profile": "within_low",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.053437+00:00",
+      "ended_utc": "2026-12-31T19:21:34.200934+00:00"
+    },
+    {
+      "run_id": "core-within_high-10400-TAN",
+      "layer": "core",
+      "profile": "within_high",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.204397+00:00",
+      "ended_utc": "2026-12-31T19:21:34.344629+00:00"
+    },
+    {
+      "run_id": "actor-not_ready-10400-TAN",
+      "layer": "actor",
+      "profile": "not_ready",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.347474+00:00",
+      "ended_utc": "2026-12-31T19:21:34.367365+00:00"
+    },
+    {
+      "run_id": "actor-not_ready-10400-NAT",
+      "layer": "actor",
+      "profile": "not_ready",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.370000+00:00",
+      "ended_utc": "2026-12-31T19:21:34.388799+00:00"
+    },
+    {
+      "run_id": "actor-not_ready-10500-TAN",
+      "layer": "actor",
+      "profile": "not_ready",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.391853+00:00",
+      "ended_utc": "2026-12-31T19:21:34.409356+00:00"
+    },
+    {
+      "run_id": "actor-not_ready-10500-NAT",
+      "layer": "actor",
+      "profile": "not_ready",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.412122+00:00",
+      "ended_utc": "2026-12-31T19:21:34.429126+00:00"
+    },
+    {
+      "run_id": "actor-not_ready-10600-TAN",
+      "layer": "actor",
+      "profile": "not_ready",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.431943+00:00",
+      "ended_utc": "2026-12-31T19:21:34.450195+00:00"
+    },
+    {
+      "run_id": "actor-not_ready-10600-NAT",
+      "layer": "actor",
+      "profile": "not_ready",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.452858+00:00",
+      "ended_utc": "2026-12-31T19:21:34.471343+00:00"
+    },
+    {
+      "run_id": "actor-cancel-10400-TAN",
+      "layer": "actor",
+      "profile": "cancel",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.474196+00:00",
+      "ended_utc": "2026-12-31T19:21:34.491322+00:00"
+    },
+    {
+      "run_id": "actor-cancel-10400-NAT",
+      "layer": "actor",
+      "profile": "cancel",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.494213+00:00",
+      "ended_utc": "2026-12-31T19:21:34.510677+00:00"
+    },
+    {
+      "run_id": "actor-cancel-10500-TAN",
+      "layer": "actor",
+      "profile": "cancel",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.513371+00:00",
+      "ended_utc": "2026-12-31T19:21:34.530276+00:00"
+    },
+    {
+      "run_id": "actor-cancel-10500-NAT",
+      "layer": "actor",
+      "profile": "cancel",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.532854+00:00",
+      "ended_utc": "2026-12-31T19:21:34.548956+00:00"
+    },
+    {
+      "run_id": "actor-cancel-10600-TAN",
+      "layer": "actor",
+      "profile": "cancel",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.553754+00:00",
+      "ended_utc": "2026-12-31T19:21:34.570537+00:00"
+    },
+    {
+      "run_id": "actor-cancel-10600-NAT",
+      "layer": "actor",
+      "profile": "cancel",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.573696+00:00",
+      "ended_utc": "2026-12-31T19:21:34.590830+00:00"
+    },
+    {
+      "run_id": "actor-fifo-10400-TAN",
+      "layer": "actor",
+      "profile": "fifo",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.593542+00:00",
+      "ended_utc": "2026-12-31T19:21:34.614153+00:00"
+    },
+    {
+      "run_id": "actor-fifo-10400-NAT",
+      "layer": "actor",
+      "profile": "fifo",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.616896+00:00",
+      "ended_utc": "2026-12-31T19:21:34.635262+00:00"
+    },
+    {
+      "run_id": "actor-fifo-10500-TAN",
+      "layer": "actor",
+      "profile": "fifo",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.637804+00:00",
+      "ended_utc": "2026-12-31T19:21:34.655208+00:00"
+    },
+    {
+      "run_id": "actor-fifo-10500-NAT",
+      "layer": "actor",
+      "profile": "fifo",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.657924+00:00",
+      "ended_utc": "2026-12-31T19:21:34.675960+00:00"
+    },
+    {
+      "run_id": "actor-fifo-10600-TAN",
+      "layer": "actor",
+      "profile": "fifo",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.679682+00:00",
+      "ended_utc": "2026-12-31T19:21:34.698472+00:00"
+    },
+    {
+      "run_id": "actor-fifo-10600-NAT",
+      "layer": "actor",
+      "profile": "fifo",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.701064+00:00",
+      "ended_utc": "2026-12-31T19:21:34.718500+00:00"
+    },
+    {
+      "run_id": "actor-stale-10400-TAN",
+      "layer": "actor",
+      "profile": "stale",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.721570+00:00",
+      "ended_utc": "2026-12-31T19:21:34.738452+00:00"
+    },
+    {
+      "run_id": "actor-stale-10400-NAT",
+      "layer": "actor",
+      "profile": "stale",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.742277+00:00",
+      "ended_utc": "2026-12-31T19:21:34.759417+00:00"
+    },
+    {
+      "run_id": "actor-stale-10500-TAN",
+      "layer": "actor",
+      "profile": "stale",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.762222+00:00",
+      "ended_utc": "2026-12-31T19:21:34.779649+00:00"
+    },
+    {
+      "run_id": "actor-stale-10500-NAT",
+      "layer": "actor",
+      "profile": "stale",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.782285+00:00",
+      "ended_utc": "2026-12-31T19:21:34.803184+00:00"
+    },
+    {
+      "run_id": "actor-stale-10600-TAN",
+      "layer": "actor",
+      "profile": "stale",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.806034+00:00",
+      "ended_utc": "2026-12-31T19:21:34.823571+00:00"
+    },
+    {
+      "run_id": "actor-stale-10600-NAT",
+      "layer": "actor",
+      "profile": "stale",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.826803+00:00",
+      "ended_utc": "2026-12-31T19:21:34.843522+00:00"
+    },
+    {
+      "run_id": "actor-lease-10400-TAN",
+      "layer": "actor",
+      "profile": "lease",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.846301+00:00",
+      "ended_utc": "2026-12-31T19:21:34.864272+00:00"
+    },
+    {
+      "run_id": "actor-lease-10400-NAT",
+      "layer": "actor",
+      "profile": "lease",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.867105+00:00",
+      "ended_utc": "2026-12-31T19:21:34.883734+00:00"
+    },
+    {
+      "run_id": "actor-lease-10500-TAN",
+      "layer": "actor",
+      "profile": "lease",
+      "seed": 10500,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.886308+00:00",
+      "ended_utc": "2026-12-31T19:21:34.903783+00:00"
+    },
+    {
+      "run_id": "actor-lease-10500-NAT",
+      "layer": "actor",
+      "profile": "lease",
+      "seed": 10500,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.906573+00:00",
+      "ended_utc": "2026-12-31T19:21:34.923414+00:00"
+    },
+    {
+      "run_id": "actor-lease-10600-TAN",
+      "layer": "actor",
+      "profile": "lease",
+      "seed": 10600,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.926630+00:00",
+      "ended_utc": "2026-12-31T19:21:34.945041+00:00"
+    },
+    {
+      "run_id": "actor-lease-10600-NAT",
+      "layer": "actor",
+      "profile": "lease",
+      "seed": 10600,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:21:34.948051+00:00",
+      "ended_utc": "2026-12-31T19:21:34.964742+00:00"
+    },
+    {
+      "run_id": "live-normal-TAN",
+      "layer": "live",
+      "profile": "normal",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:22:09.053277+00:00",
+      "ended_utc": "2026-12-31T19:22:20.062532+00:00"
+    },
+    {
+      "run_id": "live-normal-NAT",
+      "layer": "live",
+      "profile": "normal",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:22:20.065527+00:00",
+      "ended_utc": "2026-12-31T19:22:30.446221+00:00"
+    },
+    {
+      "run_id": "live-silence_recovery-TAN",
+      "layer": "live",
+      "profile": "silence_recovery",
+      "seed": 10400,
+      "order": "TAN",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:22:30.452030+00:00",
+      "ended_utc": "2026-12-31T19:22:40.838417+00:00"
+    },
+    {
+      "run_id": "live-silence_recovery-NAT",
+      "layer": "live",
+      "profile": "silence_recovery",
+      "seed": 10400,
+      "order": "NAT",
+      "status": "COMPLETE",
+      "started_utc": "2026-12-31T19:22:40.841218+00:00",
+      "ended_utc": "2026-12-31T19:22:51.314990+00:00"
+    }
+  ],
+  "pairs": [
+    {
+      "pair_id": "positive-core-normal-10400-TNA",
+      "left": "core-normal-10400-TAN",
+      "right": "core-normal-10400-TNA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10400-ATN",
+      "left": "core-normal-10400-TAN",
+      "right": "core-normal-10400-ATN",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10400-ANT",
+      "left": "core-normal-10400-TAN",
+      "right": "core-normal-10400-ANT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10400-NTA",
+      "left": "core-normal-10400-TAN",
+      "right": "core-normal-10400-NTA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10400-NAT",
+      "left": "core-normal-10400-TAN",
+      "right": "core-normal-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10500-TNA",
+      "left": "core-normal-10500-TAN",
+      "right": "core-normal-10500-TNA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10500-ATN",
+      "left": "core-normal-10500-TAN",
+      "right": "core-normal-10500-ATN",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10500-ANT",
+      "left": "core-normal-10500-TAN",
+      "right": "core-normal-10500-ANT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10500-NTA",
+      "left": "core-normal-10500-TAN",
+      "right": "core-normal-10500-NTA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10500-NAT",
+      "left": "core-normal-10500-TAN",
+      "right": "core-normal-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10600-TNA",
+      "left": "core-normal-10600-TAN",
+      "right": "core-normal-10600-TNA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10600-ATN",
+      "left": "core-normal-10600-TAN",
+      "right": "core-normal-10600-ATN",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10600-ANT",
+      "left": "core-normal-10600-TAN",
+      "right": "core-normal-10600-ANT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10600-NTA",
+      "left": "core-normal-10600-TAN",
+      "right": "core-normal-10600-NTA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-normal-10600-NAT",
+      "left": "core-normal-10600-TAN",
+      "right": "core-normal-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10400-TNA",
+      "left": "core-alert-10400-TAN",
+      "right": "core-alert-10400-TNA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10400-ATN",
+      "left": "core-alert-10400-TAN",
+      "right": "core-alert-10400-ATN",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10400-ANT",
+      "left": "core-alert-10400-TAN",
+      "right": "core-alert-10400-ANT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10400-NTA",
+      "left": "core-alert-10400-TAN",
+      "right": "core-alert-10400-NTA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10400-NAT",
+      "left": "core-alert-10400-TAN",
+      "right": "core-alert-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10500-TNA",
+      "left": "core-alert-10500-TAN",
+      "right": "core-alert-10500-TNA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10500-ATN",
+      "left": "core-alert-10500-TAN",
+      "right": "core-alert-10500-ATN",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10500-ANT",
+      "left": "core-alert-10500-TAN",
+      "right": "core-alert-10500-ANT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10500-NTA",
+      "left": "core-alert-10500-TAN",
+      "right": "core-alert-10500-NTA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10500-NAT",
+      "left": "core-alert-10500-TAN",
+      "right": "core-alert-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10600-TNA",
+      "left": "core-alert-10600-TAN",
+      "right": "core-alert-10600-TNA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10600-ATN",
+      "left": "core-alert-10600-TAN",
+      "right": "core-alert-10600-ATN",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10600-ANT",
+      "left": "core-alert-10600-TAN",
+      "right": "core-alert-10600-ANT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10600-NTA",
+      "left": "core-alert-10600-TAN",
+      "right": "core-alert-10600-NTA",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-alert-10600-NAT",
+      "left": "core-alert-10600-TAN",
+      "right": "core-alert-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-first_miss-10400-NAT",
+      "left": "core-first_miss-10400-TAN",
+      "right": "core-first_miss-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-first_miss-10500-NAT",
+      "left": "core-first_miss-10500-TAN",
+      "right": "core-first_miss-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-first_miss-10600-NAT",
+      "left": "core-first_miss-10600-TAN",
+      "right": "core-first_miss-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-continued-10400-NAT",
+      "left": "core-continued-10400-TAN",
+      "right": "core-continued-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-continued-10500-NAT",
+      "left": "core-continued-10500-TAN",
+      "right": "core-continued-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-continued-10600-NAT",
+      "left": "core-continued-10600-TAN",
+      "right": "core-continued-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-multiple-10400-NAT",
+      "left": "core-multiple-10400-TAN",
+      "right": "core-multiple-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-multiple-10500-NAT",
+      "left": "core-multiple-10500-TAN",
+      "right": "core-multiple-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-multiple-10600-NAT",
+      "left": "core-multiple-10600-TAN",
+      "right": "core-multiple-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-duplicates-10400-NAT",
+      "left": "core-duplicates-10400-TAN",
+      "right": "core-duplicates-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-duplicates-10500-NAT",
+      "left": "core-duplicates-10500-TAN",
+      "right": "core-duplicates-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-duplicates-10600-NAT",
+      "left": "core-duplicates-10600-TAN",
+      "right": "core-duplicates-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-conflict-10400-NAT",
+      "left": "core-conflict-10400-TAN",
+      "right": "core-conflict-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-conflict-10500-NAT",
+      "left": "core-conflict-10500-TAN",
+      "right": "core-conflict-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-conflict-10600-NAT",
+      "left": "core-conflict-10600-TAN",
+      "right": "core-conflict-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-readiness-10400-NAT",
+      "left": "core-readiness-10400-TAN",
+      "right": "core-readiness-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-readiness-10500-NAT",
+      "left": "core-readiness-10500-TAN",
+      "right": "core-readiness-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-readiness-10600-NAT",
+      "left": "core-readiness-10600-TAN",
+      "right": "core-readiness-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-eval_fail-10400-NAT",
+      "left": "core-eval_fail-10400-TAN",
+      "right": "core-eval_fail-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-eval_fail-10500-NAT",
+      "left": "core-eval_fail-10500-TAN",
+      "right": "core-eval_fail-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-eval_fail-10600-NAT",
+      "left": "core-eval_fail-10600-TAN",
+      "right": "core-eval_fail-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-eval_expiry-10400-NAT",
+      "left": "core-eval_expiry-10400-TAN",
+      "right": "core-eval_expiry-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-eval_expiry-10500-NAT",
+      "left": "core-eval_expiry-10500-TAN",
+      "right": "core-eval_expiry-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-eval_expiry-10600-NAT",
+      "left": "core-eval_expiry-10600-TAN",
+      "right": "core-eval_expiry-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-pub_fail-10400-NAT",
+      "left": "core-pub_fail-10400-TAN",
+      "right": "core-pub_fail-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-pub_fail-10500-NAT",
+      "left": "core-pub_fail-10500-TAN",
+      "right": "core-pub_fail-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-pub_fail-10600-NAT",
+      "left": "core-pub_fail-10600-TAN",
+      "right": "core-pub_fail-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-pub_expiry-10400-NAT",
+      "left": "core-pub_expiry-10400-TAN",
+      "right": "core-pub_expiry-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-pub_expiry-10500-NAT",
+      "left": "core-pub_expiry-10500-TAN",
+      "right": "core-pub_expiry-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-pub_expiry-10600-NAT",
+      "left": "core-pub_expiry-10600-TAN",
+      "right": "core-pub_expiry-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cancel_before-10400-NAT",
+      "left": "core-cancel_before-10400-TAN",
+      "right": "core-cancel_before-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cancel_before-10500-NAT",
+      "left": "core-cancel_before-10500-TAN",
+      "right": "core-cancel_before-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cancel_before-10600-NAT",
+      "left": "core-cancel_before-10600-TAN",
+      "right": "core-cancel_before-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cancel_after-10400-NAT",
+      "left": "core-cancel_after-10400-TAN",
+      "right": "core-cancel_after-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cancel_after-10500-NAT",
+      "left": "core-cancel_after-10500-TAN",
+      "right": "core-cancel_after-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cancel_after-10600-NAT",
+      "left": "core-cancel_after-10600-TAN",
+      "right": "core-cancel_after-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-stale_operations-10400-NAT",
+      "left": "core-stale_operations-10400-TAN",
+      "right": "core-stale_operations-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-stale_operations-10500-NAT",
+      "left": "core-stale_operations-10500-TAN",
+      "right": "core-stale_operations-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-stale_operations-10600-NAT",
+      "left": "core-stale_operations-10600-TAN",
+      "right": "core-stale_operations-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cutoff_before-10400-NAT",
+      "left": "core-cutoff_before-10400-TAN",
+      "right": "core-cutoff_before-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cutoff_before-10500-NAT",
+      "left": "core-cutoff_before-10500-TAN",
+      "right": "core-cutoff_before-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cutoff_before-10600-NAT",
+      "left": "core-cutoff_before-10600-TAN",
+      "right": "core-cutoff_before-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cutoff_exact-10400-NAT",
+      "left": "core-cutoff_exact-10400-TAN",
+      "right": "core-cutoff_exact-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cutoff_exact-10500-NAT",
+      "left": "core-cutoff_exact-10500-TAN",
+      "right": "core-cutoff_exact-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cutoff_exact-10600-NAT",
+      "left": "core-cutoff_exact-10600-TAN",
+      "right": "core-cutoff_exact-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cutoff_after-10400-NAT",
+      "left": "core-cutoff_after-10400-TAN",
+      "right": "core-cutoff_after-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cutoff_after-10500-NAT",
+      "left": "core-cutoff_after-10500-TAN",
+      "right": "core-cutoff_after-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-cutoff_after-10600-NAT",
+      "left": "core-cutoff_after-10600-TAN",
+      "right": "core-cutoff_after-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-invalid-10400-NAT",
+      "left": "core-invalid-10400-TAN",
+      "right": "core-invalid-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-invalid-10500-NAT",
+      "left": "core-invalid-10500-TAN",
+      "right": "core-invalid-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "positive-core-invalid-10600-NAT",
+      "left": "core-invalid-10600-TAN",
+      "right": "core-invalid-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "repeat-10400",
+      "left": "core-normal-10400-TAN",
+      "right": "core-repeat-10400",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "repeat-10500",
+      "left": "core-normal-10500-TAN",
+      "right": "core-repeat-10500",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "repeat-10600",
+      "left": "core-normal-10600-TAN",
+      "right": "core-repeat-10600",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "negative-0",
+      "left": "core-threshold_low-10400-TAN",
+      "right": "core-threshold_high-10400-TAN",
+      "expected": "CHANGED_INPUT"
+    },
+    {
+      "pair_id": "negative-1",
+      "left": "core-within_low-10400-TAN",
+      "right": "core-within_high-10400-TAN",
+      "expected": "CHANGED_INPUT"
+    },
+    {
+      "pair_id": "negative-2",
+      "left": "core-normal-10400-TAN",
+      "right": "core-first_miss-10400-TAN",
+      "expected": "CHANGED_INPUT"
+    },
+    {
+      "pair_id": "negative-3",
+      "left": "core-cutoff_before-10400-TAN",
+      "right": "core-cutoff_exact-10400-TAN",
+      "expected": "CHANGED_INPUT"
+    },
+    {
+      "pair_id": "negative-4",
+      "left": "core-normal-10400-TAN",
+      "right": "core-readiness-10400-TAN",
+      "expected": "CHANGED_INPUT"
+    },
+    {
+      "pair_id": "negative-5",
+      "left": "core-normal-10400-TAN",
+      "right": "core-pub_fail-10400-TAN",
+      "expected": "CHANGED_INPUT"
+    },
+    {
+      "pair_id": "negative-6",
+      "left": "core-cancel_before-10400-TAN",
+      "right": "core-cancel_after-10400-TAN",
+      "expected": "CHANGED_INPUT"
+    },
+    {
+      "pair_id": "actor-not_ready-10400",
+      "left": "actor-not_ready-10400-TAN",
+      "right": "actor-not_ready-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-not_ready-10500",
+      "left": "actor-not_ready-10500-TAN",
+      "right": "actor-not_ready-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-not_ready-10600",
+      "left": "actor-not_ready-10600-TAN",
+      "right": "actor-not_ready-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-cancel-10400",
+      "left": "actor-cancel-10400-TAN",
+      "right": "actor-cancel-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-cancel-10500",
+      "left": "actor-cancel-10500-TAN",
+      "right": "actor-cancel-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-cancel-10600",
+      "left": "actor-cancel-10600-TAN",
+      "right": "actor-cancel-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-fifo-10400",
+      "left": "actor-fifo-10400-TAN",
+      "right": "actor-fifo-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-fifo-10500",
+      "left": "actor-fifo-10500-TAN",
+      "right": "actor-fifo-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-fifo-10600",
+      "left": "actor-fifo-10600-TAN",
+      "right": "actor-fifo-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-stale-10400",
+      "left": "actor-stale-10400-TAN",
+      "right": "actor-stale-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-stale-10500",
+      "left": "actor-stale-10500-TAN",
+      "right": "actor-stale-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-stale-10600",
+      "left": "actor-stale-10600-TAN",
+      "right": "actor-stale-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-lease-10400",
+      "left": "actor-lease-10400-TAN",
+      "right": "actor-lease-10400-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-lease-10500",
+      "left": "actor-lease-10500-TAN",
+      "right": "actor-lease-10500-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "actor-lease-10600",
+      "left": "actor-lease-10600-TAN",
+      "right": "actor-lease-10600-NAT",
+      "expected": "MATCH"
+    },
+    {
+      "pair_id": "live-normal",
+      "left": "live-normal-TAN",
+      "right": "live-normal-NAT",
+      "expected": "UNKNOWN"
+    },
+    {
+      "pair_id": "live-silence_recovery",
+      "left": "live-silence_recovery-TAN",
+      "right": "live-silence_recovery-NAT",
+      "expected": "UNKNOWN"
+    }
+  ]
+}

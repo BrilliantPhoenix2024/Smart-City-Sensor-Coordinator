@@ -1,0 +1,17 @@
+{
+  "runs": 179,
+  "planned_runs": 179,
+  "comparisons": 108,
+  "classifications": {
+    "MATCH": 99,
+    "CHANGED_INPUT": 7,
+    "UNKNOWN": 2
+  },
+  "independent_conformance": {
+    "PASS": 175,
+    "UNKNOWN": 4
+  },
+  "failed_checks": [],
+  "synthetic_controls_detected": 2,
+  "run_failures": {}
+}

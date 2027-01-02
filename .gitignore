@@ -16,3 +16,7 @@ htmlcov/
 evidence/local/
 *.log
 !evidence/phase00/*.log
+
+# Phase 10 originals and verified archive: retain locally; Release asset in Phase 13.
+/experiments/results/phase10_v1/
+/release-staging/phase10/

@@ -1,13 +1,15 @@
 # Phase 09 — Performance Measurement & Experimental Evaluation
 
-Status: **CONDITIONALLY APPROVED — publication/CI pending**, 2026-12-31
-(Asia/Tehran). DEC-11 APPROVED, protocol v1.0;
-DEC-12 OPEN. The user authorized the scoped commit/push; final acceptance requires all publication/CI gates. Phases 00-08 remain
-accepted; no earlier verification was reopened.
+Status: **ACCEPTED**, by explicit user closure on 2026-12-31 (Asia/Tehran).
+Published commit: `9a82d11c55081ab98aae6acdcf7de6c76fc4ff01`.
+DEC-11 APPROVED, protocol v1.0; DEC-12 remains OPEN. Earlier pending/conditional
+statements below retain their dated scope; the post-publication closure supersedes
+them. Phases 00-08 remain accepted; no earlier verification was reopened.
 
 ## Acceptance results
 
-These are local empirical achievements, not mathematical proof or user acceptance.
+These are accepted empirical achievements, not mathematical proof. Local and
+hosted verification remain distinguished below.
 The frozen protocol's planned-evidence statuses remain its pre-acquisition snapshot.
 
 | Criterion (original wording preserved) | Actual evidence and result |
@@ -233,3 +235,44 @@ experiments/results/phase09_v1/  (509 retained dataset/analysis files)
 Authorized commit message:
 `feat(evaluation): measure coordination latency staleness and recovery performance`.
 No tag/release, public deployment or Phase 10 is authorized. DEC-12 remains OPEN.
+
+## Post-publication verification and acceptance — 2026-12-31
+
+The user formally accepted Phase 09 after its conditional closure requirements
+were satisfied. All six AC09-01–06 are PASS. Accepted published commit:
+[9a82d11c55081ab98aae6acdcf7de6c76fc4ff01](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/commit/9a82d11c55081ab98aae6acdcf7de6c76fc4ff01),
+with the authorized message and sole parent 915a704986430f614d88cc2414ff67f07a97f715.
+GitHub independently confirmed remote main, the commit parent and the complete
+untruncated trees: 531 changed paths, no deletions, 509 dataset files plus 22
+source/configuration/document paths. All 531 remote Git blob IDs matched the
+reviewed local bytes before post-publication documentation updates. All 98 run
+directories, pilot errata, source snapshots and approved analysis outputs remain.
+The native gated sequence completed commit/push; the user screenshot records the
+exact PublishedCommit and clean main...origin/main. No sandbox ownership bypass,
+security change, visibility change, force push, release or public deployment.
+
+[Hosted push run 52980781696](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52980781696)
+completed SUCCESS, attempt 1, for that exact SHA on main. Job metadata, final logs,
+trigger and head SHA were read independently through the GitHub connector.
+
+| Hosted job | Mosquitto | Clean-checkout suite | Ordinary regression suite | Quality/publication gates |
+|---|---|---|---|---|
+| [Windows / Python 3.13](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52980781696/job/164039142386) | 2.1.4 | 257 passed, 0 failures/errors/skips; 125.22 s | 257 passed; 124.57 s | SUCCESS |
+| [Ubuntu / Python 3.13](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52980781696/job/164039142829) | 2.0.22 | 257 passed, 0 failures/errors/skips; 82.99 s | 257 passed; 83.00 s | SUCCESS |
+
+Both jobs successfully performed pinned/hash-locked installation, byte-verified
+clean export, actual MQTT/HTTP integration and resilience tests, Ruff lint/format
+(106 files), pip consistency, repository text/local links, Git whitespace and
+working-candidate privacy/structured checks (no findings). Platform-inapplicable
+broker setup steps were skipped as designed; no tests were skipped. The 96-run
+experimental campaign and analysis were not rerun in CI or for this closure.
+
+Windows/Ubuntu functional CI does not turn the single-host Windows synthetic
+measurements into cross-platform performance evidence. RQ2 limits, conditional
+latency/NA rules, finite sample uncertainty and DEC-12's unresolved scope remain.
+No universal correctness, exactly-once delivery or mathematical proof is claimed.
+
+This acceptance entry and rolling-checkpoint closure are local post-publication
+documentation updates; the accepted implementation/data SHA above is unchanged.
+No standalone checkpoint commit or additional push is created. Phase 10A design
+is separately authorized; Phase 10 implementation/execution is not.

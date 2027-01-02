@@ -1,5 +1,15 @@
 # Decision register
 
+## Current decision boundary — Phase 10A, 2026-12-31
+
+Phase 09 is ACCEPTED at `9a82d11c55081ab98aae6acdcf7de6c76fc4ff01`;
+[push run 52980781696](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/52980781696)
+passed Windows/Ubuntu, 257 cases in each clean/full cycle. DEC-11 remains APPROVED.
+Only Phase 10A design is authorized. The [DEC-12 proposal v0.1](../formal/observational_determinism_proposal.md)
+is REVIEW PENDING; full DEC-12 remains OPEN and its Phase 01 premise remains
+approved. No implementation, comparison execution, experiments, staging, commit or
+push is authorized. Earlier boundaries below retain their historical scope.
+
 ## Current decision boundary - 2026-12-31
 
 DEC-11 is APPROVED by explicit user authorization of protocol v1.0 and Phase 09B
@@ -174,7 +184,7 @@ silently resolved by implementation.
 | DEC-09 | Queue bounds/backpressure, watchdog event ownership, MQTT callback bridge, lifecycle/cancellation | APPROVED: Phase 02 design, including closure clarifications | Runtime implementation/races require later tests |
 | DEC-10 | Simulation distributions, thresholds/units, seeds and actual broker deployment approach | APPROVED: Phase 02 illustrative simulation/local-broker subset only | Phase 03 implementation/compatibility; later experiment design remains open |
 | DEC-11 | Measurement sample size, metrics, repetitions, warm-up/exclusions, uncertainty and metadata | APPROVED: explicit Phase 09B authorization, protocol v1.0 | Equal-weight run-mean primary estimand; administrative censoring separate from FAILURE/UNKNOWN; preserve design/execution/source identities |
-| DEC-12 | Equivalent inputs, observable projection, fault/control events and admissibility assumptions | Phase 01 premise APPROVED; full equivalence/projection OPEN | Phase 10 must account for relevant readiness/control/failure events |
+| DEC-12 | Equivalent inputs, observable projection, fault/control events and admissibility assumptions | APPROVED: explicit Phase 10B authorization, specification v1.0 | Bounded evaluation authorized; preserve I/P, control ordering, independent conformance and honest UNKNOWN; no universal proof |
 | DEC-13 | Final report/slide/question counts, instructor template, timing and submission constraints | OPEN | Phase 12 |
 | DEC-14 | License, release assets/rights and portfolio audience/publication | OPEN | Explicit user decisions before distribution |
 | DEC-15 | Evidence retention limits and eventual distribution selection | PROPOSED in evidence index | Phase 00 review; revisit before large datasets |

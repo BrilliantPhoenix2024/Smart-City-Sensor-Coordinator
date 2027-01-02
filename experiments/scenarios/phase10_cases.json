@@ -1,0 +1,189 @@
+{
+  "version": "DEC12-v1.0",
+  "frozen_before_execution_utc": "2026-12-31T19:13:41.308286+00:00",
+  "baseline": "9a82d11c55081ab98aae6acdcf7de6c76fc4ff01",
+  "projection": "DEC12-P-v1",
+  "input_relation": "DEC12-I-v1",
+  "seeds": [
+    10400,
+    10500,
+    10600
+  ],
+  "slots": 8,
+  "delta": 1,
+  "window": 0.8,
+  "epsilon": 0.001,
+  "orders": [
+    "TAN",
+    "TNA",
+    "ATN",
+    "ANT",
+    "NTA",
+    "NAT"
+  ],
+  "positive_orders_faults": [
+    "TAN",
+    "NAT"
+  ],
+  "reading_offsets": [
+    0.15,
+    0.3,
+    0.45
+  ],
+  "evaluation_offset": 0.85,
+  "publication_offset": 0.9,
+  "restore_readiness_offset": 0.1,
+  "boundary_end": 8,
+  "value_profiles": "Draw all eight values from existing sensor generators at seed+0/1/2. NORMAL clips traffic to 19, air to 34 and noise to 69; ALERT sets traffic to 20. These are controlled fixtures, not a new measurement distribution.",
+  "profiles": {
+    "normal": {},
+    "alert": {
+      "alert": true
+    },
+    "first_miss": {
+      "silence": {
+        "air_quality": [
+          2
+        ]
+      }
+    },
+    "continued": {
+      "silence": {
+        "air_quality": [
+          2,
+          3,
+          4
+        ]
+      },
+      "restore": 5
+    },
+    "multiple": {
+      "silence": {
+        "air_quality": [
+          2,
+          3
+        ],
+        "noise": [
+          3,
+          4
+        ],
+        "traffic": [
+          4,
+          5
+        ]
+      },
+      "restore": 6
+    },
+    "duplicates": {
+      "duplicate_slots": [
+        2,
+        3
+      ]
+    },
+    "conflict": {
+      "conflict_slots": [
+        2,
+        3
+      ],
+      "restore": 4
+    },
+    "readiness": {
+      "unready": 2,
+      "restore": 3
+    },
+    "eval_fail": {
+      "eval_failure": 2,
+      "restore": 3
+    },
+    "eval_expiry": {
+      "eval_expiry": 2,
+      "restore": 3
+    },
+    "pub_fail": {
+      "publication_failure": 2,
+      "restore": 3
+    },
+    "pub_expiry": {
+      "publication_expiry": 2,
+      "restore": 3
+    },
+    "cancel_before": {
+      "cancel_before": 2,
+      "restore": 3
+    },
+    "cancel_after": {
+      "cancel_after": 2
+    },
+    "stale_operations": {
+      "stale_operations": [
+        2,
+        3
+      ]
+    },
+    "cutoff_before": {
+      "boundary_air": -0.001
+    },
+    "cutoff_exact": {
+      "boundary_air": 0
+    },
+    "cutoff_after": {
+      "boundary_air": 0.001
+    },
+    "invalid": {
+      "invalid_slot": 2
+    }
+  },
+  "expected_rule": "Independent fixture oracle: unique valid in-window sensor values -> FRESH, none -> MISSING, distinct values -> CONFLICT; one cutoff update; two misses/unready/failure -> DEGRADED (miss breach preserves readiness); complete ready successful evaluation/commit -> SUCCEEDED, only T15 clears recovery. Independently validate canonical readings, policy thresholds, immutable result/receipt distinction, unique fresh commits and rejection reasons.",
+  "actor_modes": [
+    "not_ready",
+    "cancel",
+    "fifo",
+    "stale",
+    "lease"
+  ],
+  "actor_expected": {
+    "not_ready": "queued valid unhealthy observation precedes commit; T18 then T90; T17 at E; no snapshot",
+    "cancel": "queued cancellation precedes commit; T16 then T90; no snapshot",
+    "fifo": "false then true readiness FIFO before commit; T18,T18,T15",
+    "stale": "duplicate health sequence rejected T90; normal T15 still commits",
+    "lease": "health lease exactly .90 expires before attempted .90 commit; T18 then T90; T17 at E"
+  },
+  "negative_controls": [
+    "threshold_19_vs_20",
+    "within_normal_12_vs_13",
+    "required_reading_removed",
+    "inside_vs_exact_cutoff",
+    "ready_vs_unready",
+    "publication_success_vs_failure",
+    "cancel_before_vs_after_commit"
+  ],
+  "synthetic_controls": [
+    "delete_commit",
+    "change_miss_count"
+  ],
+  "live": {
+    "pairs": [
+      "normal",
+      "silence_recovery"
+    ],
+    "runs_per_pair": 2,
+    "orders": [
+      "TAN",
+      "NAT"
+    ],
+    "seed": 10400,
+    "slots": 8,
+    "poll_target": 0.1,
+    "run_deadline": 45,
+    "silence_recovery": {
+      "air_quality": [
+        2,
+        3
+      ]
+    },
+    "expected_equivalence": "UNKNOWN unless full health/provenance/control/timing evidence is available. Existing Capture lacks full health input payloads; do not infer them from ready outputs.",
+    "no_retry_or_replacement": true
+  },
+  "ledger_policy": "Retain every attempted run and comparison, no overwrite. Classify independent conformance separately; implementation-caused failures cannot be PREMISE_VIOLATION. No post-hoc projection tuning.",
+  "fixture_clarification_before_execution": "A missed-input breach enters DEGRADED and sets recovery_pending, without changing abstract readiness; operation failures clear readiness as specified. This corrects fixture prose, not FSM semantics; no acquisition has started."
+}

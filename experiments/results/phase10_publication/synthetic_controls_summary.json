@@ -1,0 +1,21 @@
+{
+  "derived_from": "phase10_v1/synthetic_controls.json",
+  "original_sha256": "b94fc59dcd9f3ab0640e9891a89a0485831462c9dcebe6a6238ec100910992c0",
+  "classification": "Lossless source preserved in ZIP; compact control outcomes only",
+  "controls": [
+    {
+      "name": "delete_commit",
+      "synthetic": true,
+      "original_run": "core-normal-10400-TAN",
+      "detected": true,
+      "first_difference": "P.transitions.length"
+    },
+    {
+      "name": "change_miss_count",
+      "synthetic": true,
+      "original_run": "core-normal-10400-TAN",
+      "detected": true,
+      "first_difference": "P.transitions[0].misses[0]"
+    }
+  ]
+}
