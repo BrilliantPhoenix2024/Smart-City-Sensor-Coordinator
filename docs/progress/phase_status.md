@@ -6,8 +6,10 @@
   results/DEC-12 v1.0/DEL-06/all six AC10 approved. Final ACCEPTED requires revised
   distribution, actual publication and successful Windows/Ubuntu hosted CI.
 - Accepted baseline main 9a82d11c55081ab98aae6acdcf7de6c76fc4ff01 reconfirmed
-  through GitHub branch API today. Local ownership protection still blocks status
-  (exit 128). No bypass, security change, staging, commit or push occurred here.
+  through GitHub branch API before publication. Native user-owned Git then published
+  b506046f8c0bc1d739fdf392bd5b0042d6b217ec to origin/main; independently verified
+  through GitHub branch API. One normal commit, 15 intended files, no raw/archive
+  content or unrelated change. Sandbox protection and Execution Policy preserved.
 - All 183 originals (278,651,908 bytes) preserved unchanged at ignored
   experiments/results/phase10_v1/. Verified immutable archive retained at ignored
   release-staging/phase10/smart-city-phase10-v1-dataset.zip (4,656,880 bytes), SHA-256
@@ -45,12 +47,26 @@
 - Native user-supplied read-only results: branch main; HEAD and remote main both
   9a82d11c55081ab98aae6acdcf7de6c76fc4ff01; intended status only; index empty;
   git ls-files for raw dataset/release-staging empty. Baseline reconciliation PASS.
-- Next: direct native staging of exactly 15 files, then actual staged scope,
-  privacy/structured, documentation and whitespace gates. Wait for their actual
-  results before the already-authorized commit/push; no repeated baseline audit.
-  Existing authorized origin/main commit message:
-  test(determinism): evaluate order-independent synchronous-reactive behaviour.
-  Verify exact remote SHA and actual Windows/Ubuntu CI before marking ACCEPTED.
+- Native staged gates PASS: 908 files, zero documentation/link/privacy/structured
+  findings and staged whitespace exit 0; exact 15-file index. Commit/push succeeded;
+  user native status clean at published SHA. Exact remote compare independently
+  confirms one commit ahead, 11 added/four modified, no deletions or data upload.
+- First hosted run 53336464850 for b506046: Ubuntu job 165178743681 FAILED only
+  Ruff formatting of the newly published README Python code block. Both Ubuntu
+  clean/full test cycles passed 291 tests (85.36/89.77 s), zero test skips/failures.
+  Lint/pip/docs/whitespace PASS; final privacy step skipped after format failure.
+  Windows job 165178744059 also FAILED only the same README format check;
+  clean/full both passed 291 tests (126.16/125.79 s), zero test skips/failures.
+  Its remaining quality gates passed; final privacy step skipped, not verified.
+- Root cause: affected formatting checks omitted the new Markdown code block.
+  Scoped correction applied only to experiments/results/phase10_publication/README.md;
+  full Ruff format now PASS (111 files), lint PASS. Original failed run/commit retained.
+  Dataset, ZIP, inventory/checksum, source identity and scientific results unchanged;
+  no local full regression or acquisition repeated. Phase 10 is NOT yet ACCEPTED.
+- Next: native narrow corrective commit for README + this tracker + Phase 10 report,
+  after exact staged privacy/whitespace gates; push without rewriting b506046.
+  Verify both hosted jobs/all gates for corrective exact SHA before acceptance.
+  No security bypass, release/tag, standalone checkpoint commit or Phase 11.
 - Preserve all 98 accepted Phase 09 directories and history; no Phase 09 rerun or
   analysis regeneration. No standalone checkpoint commit, release, tag or Phase 11.
 

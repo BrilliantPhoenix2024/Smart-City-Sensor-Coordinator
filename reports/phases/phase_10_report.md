@@ -194,3 +194,37 @@ branch `main`; local HEAD and remote main both match the approved starting SHA;
 index is empty; raw dataset/release-staging have no tracked files. Status matches
 the intended publication scope. Proceed to direct native staged-byte gates under
 the existing authorization; commit, push and exact-SHA hosted CI remain pending.
+
+
+## Published revision and first hosted CI finding - 2027-01-02
+
+Native staged gates passed for exactly 15 files (908 index files, no privacy/
+structured findings, documentation/link errors zero, whitespace exit 0). The user
+committed/pushed `b506046f8c0bc1d739fdf392bd5b0042d6b217ec`; native HEAD and remote
+SHA matched and native status was clean. GitHub independently confirmed remote
+main and a one-commit comparison against the approved baseline: 11 added/four
+modified, no deletions, raw dataset/archive excluded. No security bypass occurred.
+
+Exact-SHA push [run 53336464850](https://github.com/BrilliantPhoenix2024/Smart-City-Sensor-Coordinator/actions/runs/53336464850)
+found a documentation-only formatting defect. Ubuntu job 165178743681 completed
+clean-checkout **291 passed, zero failures/errors/skips, 85.36 s**, and ordinary
+regression **291 passed, zero failures/errors/skips, 89.77 s**. Ruff lint, pip check,
+repository links/text and Git whitespace passed. Ruff formatting failed only on
+the Python reproduction block in the new dataset-publication README; therefore
+that job FAILED and the final privacy step was skipped, not verified. Windows
+job 165178744059 also completed: clean-checkout **291 passed, zero failures/errors/
+skips, 126.16 s**, ordinary **291 passed, zero failures/errors/skips, 125.79 s**;
+the same sole README-formatting failure occurred. Other quality checks passed;
+final privacy was skipped. Both job failures and complete original logs are retained.
+
+Root cause: packaging verification checked the edited Python test's format but
+omitted the newly added Markdown code block from its affected-file formatting
+scope. Correction: apply Ruff's formatter to that block only. The original commit
+and failed hosted run remain preserved. No application/evaluator code, scientific
+result, source identity, original dataset, ZIP or checksum changed. Local Ruff
+0.17.8 now reports **111 files already formatted**, exit 0, and lint PASS.
+Only related documentation/privacy/whitespace checks are repeated; full local
+regression/acquisition is not repeated for this formatting correction. Publish a
+narrow follow-up commit under the existing authorization, preserving history,
+then require both full hosted jobs and privacy gates for the new exact SHA.
+Phase 10 remains CONDITIONALLY ACCEPTED - PUBLICATION/CI PENDING.

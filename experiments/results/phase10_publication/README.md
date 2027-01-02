@@ -52,8 +52,9 @@ import json
 from pathlib import Path
 from zipfile import ZipFile
 
-record = json.loads(Path("experiments/results/phase10_publication/distribution.json")
-                    .read_text(encoding="utf-8"))
+record = json.loads(
+    Path("experiments/results/phase10_publication/distribution.json").read_text(encoding="utf-8")
+)
 archive = Path(record["archive_local_relative_path"])
 assert hashlib.sha256(archive.read_bytes()).hexdigest() == record["archive_sha256"]
 target = Path("release-staging/phase10/replay-inputs")
